@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Menu Admin — Legacy Sales Co.</title>
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<style>
+  :root{--navy:#14213D;--navy2:#22345C;--gold:#C9A227;--cream:#FAF7F0;--paper:#fff;--ink:#1B1F2A;--muted:#6B7280;--line:#ECE7DB;
+        --ok:#2F9460;--bad:#C0392B;--sale:#C2410C}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:90px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  a{color:var(--navy)}
+  .site-head{background:var(--paper);border-bottom:3px solid var(--gold)}
+  .site-head .wrap{display:flex;align-items:center;gap:20px;padding-top:18px;padding-bottom:16px;flex-wrap:wrap}
+  .site-head img{height:56px}
+  .site-head h1{margin:0;font:700 24px Georgia,serif;color:var(--navy);flex:1}
+  .tabs{display:flex;gap:4px;background:#F1EEE6;border-radius:999px;padding:4px}
+  .tabs a{padding:6px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:13px;color:var(--navy)}
+  .tabs a.on{background:var(--navy);color:#fff}
+  .btn{border:0;border-radius:8px;padding:9px 15px;background:var(--navy);color:#fff;font-weight:600;font-size:13px;cursor:pointer}
+  .btn:hover{background:var(--navy2)} .btn:disabled{opacity:.45;cursor:default}
+  .btn.ghost{background:#fff;color:var(--navy);border:1px solid #D9D3C4}
+  .btn.small{padding:6px 10px;font-size:12px}
+  input[type=text],input[type=password],input[type=search],input[type=number]{border:1px solid #D9D3C4;border-radius:7px;padding:8px 10px;font-size:14px;background:#fff;font-family:inherit}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:22px}
+  .card h2{margin:0 0 6px;font:700 19px Georgia,serif;color:var(--navy)}
+  .muted{color:var(--muted)}
+  .msg{margin-top:12px;padding:10px 12px;border-radius:8px;font-size:13px}
+  .msg.err{background:#FDECEA;color:var(--bad)} .msg.ok{background:#E8F5EE;color:var(--ok)} .msg.info{background:#FFF4D6;color:#6B5310}
+  .connect-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .connect-row input{flex:1;min-width:260px}
+  details{margin-top:12px;font-size:13px} details li{margin:3px 0}
+
+  .toolbar{position:sticky;top:0;z-index:10;background:rgba(250,247,240,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin-top:18px}
+  .toolbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  .toolbar select,.toolbar input[type=search]{border:1px solid #D9D3C4;border-radius:7px;padding:7px 10px;font-size:13px;background:#fff}
+  .toolbar label{font-size:13px;display:flex;gap:5px;align-items:center;white-space:nowrap}
+  .whoami{margin-left:auto;font-size:12px;color:var(--muted)}
+
+  .brand{margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+  .bhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;color:#fff;background:linear-gradient(115deg,var(--b-dark) 40%,var(--b))}
+  .bhead h2{margin:0;font:700 20px Georgia,serif;flex:1}
+  .bulk{display:flex;gap:6px;align-items:center;font-size:12.5px;background:rgba(255,255,255,.14);padding:6px 8px;border-radius:8px}
+  .bulk input{width:62px;padding:5px 7px;font-size:13px}
+  .bulk select{border-radius:6px;border:0;padding:5px;font-size:12.5px;max-width:170px}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);text-align:left;padding:8px 12px;background:#FBFAF6;border-bottom:1px solid var(--line)}
+  th.r,td.r{text-align:right}
+  td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:middle}
+  tr.cat td{background:var(--b-tint);font-weight:700;font-size:13px;color:var(--b-dark)}
+  tr.changed td{background:#FFFBEA}
+  tr.hidden-row td:not(:last-child){opacity:.45}
+  .pname{font-weight:700} .sub{font-size:12px;color:var(--muted)}
+  td.sale input{width:96px;text-align:right}
+  td.sale input.bad{border-color:var(--bad);color:var(--bad)}
+  .off{font-size:12px;font-weight:700;color:var(--sale);min-width:52px;display:inline-block}
+  .tableWrap{overflow-x:auto}
+  .empty{padding:20px;text-align:center;color:var(--muted)}
+
+  .savebar{position:fixed;left:0;right:0;bottom:0;background:var(--navy);color:#fff;z-index:30;transform:translateY(100%);transition:transform .2s}
+  .savebar.show{transform:none}
+  .savebar .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  .savebar .grow{flex:1}
+  .savebar .btn{background:var(--gold);color:var(--navy)} .savebar .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <img src="logo.svg" alt="Legacy Sales Co.">
+    <h1>Menu Admin</h1>
+    <nav class="tabs"><a href="./">Public menu</a><a href="admin.html" class="on">Admin</a></nav>
+  </div>
+</header>
+
+<!-- Step 1: connect -->
+<main class="wrap" id="connectView">
+  <div class="card">
+    <h2>Connect to edit prices</h2>
+    <div class="muted">Paste your GitHub access key. It's the password for this page: without it, nobody can save changes. It stays in this browser only.</div>
+    <div class="connect-row">
+      <input type="password" id="tokenInput" placeholder="github_pat_…" autocomplete="off">
+      <button class="btn" id="connectBtn">Connect</button>
+      <button class="btn ghost" id="demoBtn" title="Look around without saving">Try without saving</button>
+    </div>
+    <label style="display:flex;gap:6px;align-items:center;margin-top:10px;font-size:13px"><input type="checkbox" id="remember" checked> Remember me on this computer</label>
+    <div id="connectMsg"></div>
+    <details>
+      <summary>How to get your access key (one time, about 3 minutes)</summary>
+      <ol>
+        <li>On github.com, click your profile picture (top right) → <b>Settings</b>.</li>
+        <li>At the bottom of the left menu, click <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b>.</li>
+        <li>Click <b>Generate new token</b>. Name it <code>Menu admin</code>. Pick an expiration date.</li>
+        <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> → pick <b>legacy-wholesale-menu</b>.</li>
+        <li>Under <b>Permissions → Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
+        <li>Click <b>Generate token</b>, copy it, and paste it above.</li>
+      </ol>
+    </details>
+  </div>
+</main>
+
+<!-- Step 2: edit -->
+<div id="editView" hidden>
+  <div class="toolbar">
+    <div class="wrap">
+      <select id="brandFilter"></select>
+      <input type="search" id="search" placeholder="Search product or SKU…">
+      <label><input type="checkbox" id="onlySale"> On sale only</label>
+      <label><input type="checkbox" id="showOut"> Include out of stock</label>
+      <span class="whoami" id="whoami"></span>
+      <button class="btn ghost small" id="signOut">Sign out</button>
+    </div>
+  </div>
+  <main class="wrap" id="brands"></main>
+</div>
+
+<div class="savebar" id="savebar">
+  <div class="wrap">
+    <div class="grow" id="saveText"></div>
+    <button class="btn ghost" id="discardBtn">Discard</button>
+    <button class="btn" id="saveBtn">Save &amp; publish</button>
+  </div>
+</div>
+
+<script src="brands.js"></script>
+<script>
+{
+const BRANDS = window.MENU_BRANDS;
+const REPO = window.MENU_REPO;
+const FILE = 'menu-settings.json';
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => n == null || isNaN(n) ? '—' : '$' + Number(n).toFixed(2);
+const titleCase = s => String(s||'Other').replace(/_+/g,' ').toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+const STORE = 'legacyMenuAdminKey';
+
+let token = '', demo = false, sha = null;
+let INV = null, saved = { promos:{}, hide:[] }, draft = null;
+const filt = { brand:'all', q:'', onlySale:false, showOut:false };
+
+function storeGet(){ try { return localStorage.getItem(STORE) || sessionStorage.getItem(STORE) || ''; } catch { return ''; } }
+function storeSet(v, remember){ try { localStorage.removeItem(STORE); sessionStorage.removeItem(STORE); if (v) (remember ? localStorage : sessionStorage).setItem(STORE, v); } catch {} }
+
+// ---- GitHub helpers: read and write menu-settings.json in the repository
+async function gh(path, opts = {}){
+  const r = await fetch('https://api.github.com' + path, { ...opts, headers:{ Authorization:'Bearer ' + token, Accept:'application/vnd.github+json', 'X-GitHub-Api-Version':'2022-11-28', ...(opts.headers||{}) } });
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok){ const e = new Error(body.message || ('HTTP ' + r.status)); e.status = r.status; throw e; }
+  return body;
+}
+const b64encode = str => btoa(unescape(encodeURIComponent(str)));
+const b64decode = b64 => decodeURIComponent(escape(atob(b64.replace(/\n/g,''))));
+async function readSettings(){
+  const f = await gh(`/repos/${REPO.owner}/${REPO.name}/contents/${FILE}?ref=${REPO.branch}`);
+  return { sha: f.sha, data: JSON.parse(b64decode(f.content)) };
+}
+
+function friendly(e){
+  if (e.status === 401) return 'That access key was not accepted. Check you copied all of it, or make a new one.';
+  if (e.status === 403) return 'That key can read but not save. Edit the key on GitHub and set Contents to "Read and write".';
+  if (e.status === 404) return `That key can't see the ${REPO.name} repository. Edit the key on GitHub and add this repository under "Repository access".`;
+  if (e.status === 409) return 'Someone saved changes at the same time. Reload the page and make your changes again.';
+  return 'Something went wrong: ' + e.message;
+}
+
+// ---- Start-up
+async function loadInventory(){
+  const r = await fetch('data/inventory.json?v=' + Date.now());
+  if (!r.ok) throw new Error('Could not load inventory (HTTP ' + r.status + ')');
+  INV = await r.json();
+}
+
+async function connect(t, remember){
+  const msg = $('#connectMsg');
+  msg.innerHTML = '<div class="msg info">Connecting…</div>';
+  token = t.trim(); demo = false;
+  try {
+    const [, s] = await Promise.all([loadInventory(), readSettings()]);
+    sha = s.sha; saved = normalizeSettings(s.data);
+    storeSet(token, remember);
+    $('#whoami').textContent = `Saving to ${REPO.owner}/${REPO.name}`;
+    showEditor();
+  } catch (e){ token = ''; msg.innerHTML = `<div class="msg err">${esc(friendly(e))}</div>`; }
+}
+
+async function startDemo(){
+  demo = true;
+  try {
+    await loadInventory();
+    const r = await fetch(FILE + '?v=' + Date.now()); saved = normalizeSettings(r.ok ? await r.json() : {});
+  } catch (e){ $('#connectMsg').innerHTML = `<div class="msg err">${esc(e.message)}</div>`; return; }
+  $('#whoami').textContent = 'Practice mode — changes will not be saved';
+  showEditor();
+}
+
+function normalizeSettings(d){
+  return { ...d, promos: { ...(d.promos||{}) }, hide: [...(d.hide||[])] };
+}
+
+function showEditor(){
+  draft = normalizeSettings(saved);
+  $('#connectView').hidden = true; $('#editView').hidden = false;
+  $('#brandFilter').innerHTML = `<option value="all">All brands</option>` + BRANDS.map(b => `<option value="${b.id}">${esc(b.name)}</option>`).join('');
+  render(); updateBar();
+}
+
+// ---- Products
+const H = window.MENU_HELPERS;
+function prep(sku, brand){
+  const secs = brand.sections || [], sec = H.sectionFor(brand, sku);
+  const excluded = window.MENU_EXCLUDE && window.MENU_EXCLUDE.test(sku.skuCode);
+  const group = sec ? (sec.header === sec.category ? sec.header : `${sec.header} — ${sec.category}`)
+    : excluded || sku.isSample || (sku.listPrice != null && sku.listPrice < 0.05) ? 'Never on menu (samples, SB34, under 5¢)' : 'Other products';
+  return { ...sku, _display: H.strainName(sku.name), _group: group, _order: sec ? secs.indexOf(sec) : group === 'Other products' ? 900 : 999 };
+}
+
+function rowsFor(brand){
+  const b = INV.brands?.[brand.id]; if (!b) return [];
+  return (b.skus||[]).filter(s => s.active !== false).map(s => prep(s, brand)).filter(s => {
+    const inStock = (s.availableUnits||0) > 0 || (s.incomingUnits||0) > 0;
+    if (!filt.showOut && !inStock && !(s.skuCode in draft.promos)) return false;
+    if (filt.onlySale && !(s.skuCode in draft.promos)) return false;
+    if (filt.q){ const hay = (s._display + ' ' + s.name + ' ' + s.skuCode + ' ' + s._group).toLowerCase(); if (!filt.q.split(/\s+/).every(w => hay.includes(w))) return false; }
+    return true;
+  }).sort((a,b) => a._order - b._order || a._display.localeCompare(b._display));
+}
+
+function pctOff(list, sale){ return list && sale != null && sale < list ? Math.round((1 - sale/list) * 100) + '% off' : ''; }
+
+function render(){
+  const brands = filt.brand === 'all' ? BRANDS : BRANDS.filter(b => b.id === filt.brand);
+  $('#brands').innerHTML = brands.map(brand => {
+    const c = brand.colors, rows = rowsFor(brand);
+    const cats = [...new Set(rows.map(r => r._group))];
+    let body = '', lastCat = null;
+    for (const s of rows){
+      if (s._group !== lastCat){ lastCat = s._group; body += `<tr class="cat"><td colspan="6">${esc(s._group)}</td></tr>`; }
+      const sale = draft.promos[s.skuCode], hidden = draft.hide.includes(s.skuCode);
+      const changed = sale !== saved.promos[s.skuCode] || hidden !== saved.hide.includes(s.skuCode);
+      const bad = sale != null && s.listPrice != null && sale >= s.listPrice;
+      body += `<tr data-sku="${esc(s.skuCode)}" class="${changed?'changed':''} ${hidden?'hidden-row':''}">
+        <td><div class="pname">${esc(s._display)}</div><div class="sub">${esc(s.skuCode)}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
+        <td class="r">${(s.availableUnits||0).toLocaleString()}${s.incomingUnits ? `<div class="sub">+${s.incomingUnits.toLocaleString()} incoming</div>` : ''}</td>
+        <td class="r">${money(s.listPrice)}</td>
+        <td class="r sale"><input type="number" min="0" step="0.01" inputmode="decimal" class="${bad?'bad':''}" value="${sale ?? ''}" placeholder="—" aria-label="Sale price for ${esc(s._display)}"></td>
+        <td><span class="off">${pctOff(s.listPrice, sale)}</span></td>
+        <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="hideBox" ${hidden?'checked':''}> Hide</label></td>
+      </tr>`;
+    }
+    const catOpts = `<option value="">all shown</option>` + cats.map(ct => `<option value="${esc(ct)}">${esc(ct)}</option>`).join('');
+    return `<section class="brand" data-brand="${brand.id}" style="--b:${c.main};--b-dark:${c.dark};--b-tint:${c.tint}">
+      <div class="bhead"><h2>${esc(brand.name)}</h2>
+        <div class="bulk">Sale: <input type="number" min="1" max="95" step="1" class="bulkPct" placeholder="30"> % off <select class="bulkCat">${catOpts}</select>
+          <button class="btn small bulkApply">Apply</button><button class="btn small ghost bulkClear">Clear sales</button></div>
+      </div>
+      <div class="tableWrap">${rows.length ? `<table><thead><tr><th>Product</th><th class="r">In stock</th><th class="r">Standard price</th><th class="r">Sale price</th><th></th><th class="r">Menu</th></tr></thead><tbody>${body}</tbody></table>`
+        : `<div class="empty">No products to show${(INV.brands?.[brand.id]?.skus||[]).length ? ' with these filters' : ' yet — waiting for the first sync'}.</div>`}</div>
+    </section>`;
+  }).join('');
+}
+
+// ---- Changes
+function changeCount(){
+  const keys = new Set([...Object.keys(saved.promos), ...Object.keys(draft.promos)]);
+  let n = 0; for (const k of keys) if (saved.promos[k] !== draft.promos[k]) n++;
+  const hs = new Set(saved.hide), hd = new Set(draft.hide);
+  for (const k of new Set([...hs, ...hd])) if (hs.has(k) !== hd.has(k)) n++;
+  return n;
+}
+function updateBar(){
+  const n = changeCount();
+  $('#savebar').classList.toggle('show', n > 0);
+  $('#saveText').textContent = `${n} unsaved change${n===1?'':'s'}` + (demo ? ' (practice mode — saving is off)' : '');
+  $('#saveBtn').disabled = demo;
+}
+function findSku(code){ for (const b of Object.values(INV.brands||{})) { const s = (b.skus||[]).find(x => x.skuCode === code); if (s) return s; } return null; }
+
+document.addEventListener('input', e => {
+  const tr = e.target.closest('tr[data-sku]');
+  if (tr && e.target.type === 'number'){
+    const code = tr.dataset.sku, v = e.target.value.trim();
+    if (v === '' || isNaN(Number(v)) || Number(v) <= 0) delete draft.promos[code]; else draft.promos[code] = Math.round(Number(v) * 100) / 100;
+    const sku = findSku(code), sale = draft.promos[code];
+    e.target.classList.toggle('bad', sale != null && sku?.listPrice != null && sale >= sku.listPrice);
+    tr.querySelector('.off').textContent = pctOff(sku?.listPrice, sale);
+    tr.classList.toggle('changed', sale !== saved.promos[code] || draft.hide.includes(code) !== saved.hide.includes(code));
+    updateBar();
+  }
+});
+document.addEventListener('change', e => {
+  const tr = e.target.closest('tr[data-sku]');
+  if (tr && e.target.classList.contains('hideBox')){
+    const code = tr.dataset.sku;
+    draft.hide = draft.hide.filter(x => x !== code); if (e.target.checked) draft.hide.push(code);
+    tr.classList.toggle('hidden-row', e.target.checked);
+    tr.classList.toggle('changed', draft.promos[code] !== saved.promos[code] || e.target.checked !== saved.hide.includes(code));
+    updateBar();
+  }
+});
+document.addEventListener('click', e => {
+  const sec = e.target.closest('section.brand'); if (!sec) return;
+  const brand = BRANDS.find(b => b.id === sec.dataset.brand);
+  const cat = sec.querySelector('.bulkCat').value;
+  const shown = rowsFor(brand).filter(s => !cat || s._group === cat);
+  if (e.target.classList.contains('bulkApply')){
+    const pct = Number(sec.querySelector('.bulkPct').value);
+    if (!(pct > 0 && pct < 100)) { sec.querySelector('.bulkPct').focus(); return; }
+    for (const s of shown) if (s.listPrice) draft.promos[s.skuCode] = Math.round(s.listPrice * (1 - pct/100) * 100) / 100;
+    render(); updateBar();
+  }
+  if (e.target.classList.contains('bulkClear')){ for (const s of shown) delete draft.promos[s.skuCode]; render(); updateBar(); }
+});
+
+$('#discardBtn').addEventListener('click', () => { draft = normalizeSettings(saved); render(); updateBar(); });
+$('#saveBtn').addEventListener('click', async () => {
+  if (demo) return;
+  const n = changeCount(), btn = $('#saveBtn');
+  btn.disabled = true; btn.textContent = 'Saving…';
+  try {
+    const latest = await readSettings();
+    if (latest.sha !== sha) throw Object.assign(new Error('changed'), { status:409 });
+    const out = { _how_to_use: saved._how_to_use || 'Edited from the admin page. promos = sale prices by SKU code; hide = SKU codes hidden from the menu.', ...draft };
+    const res = await gh(`/repos/${REPO.owner}/${REPO.name}/contents/${FILE}`, { method:'PUT', headers:{ 'Content-Type':'application/json' },
+      body: JSON.stringify({ message:`Menu prices updated from admin page (${n} change${n===1?'':'s'})`, content: b64encode(JSON.stringify(out, null, 2) + '\n'), sha, branch: REPO.branch }) });
+    sha = res.content.sha; saved = normalizeSettings(out); draft = normalizeSettings(out);
+    render(); updateBar();
+    toast(`Saved ${n} change${n===1?'':'s'}. The public menu updates in about 2 minutes.`, 'ok');
+  } catch (err){ toast(friendly(err), 'err'); }
+  btn.textContent = 'Save & publish'; btn.disabled = demo;
+});
+function toast(text, kind){
+  const d = document.createElement('div'); d.className = 'msg ' + kind; d.textContent = text;
+  d.style.cssText = 'position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:40;box-shadow:0 6px 24px rgba(0,0,0,.15);max-width:90vw';
+  document.body.appendChild(d); setTimeout(() => d.remove(), 6000);
+}
+
+$('#brandFilter').addEventListener('change', e => { filt.brand = e.target.value; render(); });
+let t; $('#search').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { filt.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
+$('#onlySale').addEventListener('change', e => { filt.onlySale = e.target.checked; render(); });
+$('#showOut').addEventListener('change', e => { filt.showOut = e.target.checked; render(); });
+$('#connectBtn').addEventListener('click', () => { const v = $('#tokenInput').value; if (v.trim()) connect(v, $('#remember').checked); });
+$('#tokenInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#connectBtn').click(); });
+$('#demoBtn').addEventListener('click', startDemo);
+$('#signOut').addEventListener('click', () => {
+  try { if (changeCount() && !window.confirm('You have unsaved changes. Sign out anyway?')) return; } catch {}
+  storeSet(''); location.reload();
+});
+window.addEventListener('beforeunload', e => { if (draft && changeCount() && !demo) { e.preventDefault(); e.returnValue = ''; } });
+
+const remembered = storeGet();
+if (remembered) connect(remembered, true);
+}
+</script>
+</body>
+</html>
