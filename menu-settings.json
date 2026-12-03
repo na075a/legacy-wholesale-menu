@@ -1,0 +1,10 @@
+{
+  "_how_to_use": "promos = sale prices. Put the SKU code, a colon, and the sale price. The menu shows the sale price with the regular price in brackets. hide = SKU codes you never want on the menu. Keep the quote marks and commas exactly like the examples.",
+  "promos": {
+    "D-AIO-AK": 14.00,
+    "D-AIO-BA": 14.00
+  },
+  "hide": [
+    "EXAMPLE-SKU-TO-HIDE"
+  ]
+}

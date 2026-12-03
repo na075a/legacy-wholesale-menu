@@ -1,0 +1,73 @@
+# The robot's schedule. GitHub runs this automatically:
+#   - every 2 hours (times below are UTC; 17 */2 = 17 minutes past every 2nd hour)
+#   - whenever you press "Run workflow" on the Actions tab
+#   - whenever you save a change to the site files
+# Each run: pull fresh inventory from Nabis -> save it -> republish the website.
+name: Sync Nabis inventory and publish menu
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      inspect:
+        description: 'Print the field names Nabis sends (for troubleshooting)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: menu-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Get the site files
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Pull inventory from Nabis (all brands)
+        run: node fetch_inventory.js
+        env:
+          NABIS_API_KEY_1: ${{ secrets.NABIS_API_KEY_1 }}
+          NABIS_API_KEY_2: ${{ secrets.NABIS_API_KEY_2 }}
+          NABIS_API_KEY_3: ${{ secrets.NABIS_API_KEY_3 }}
+          NABIS_API_KEY_5: ${{ secrets.NABIS_API_KEY_5 }}
+          NABIS_INVENTORY_PATH: ${{ vars.NABIS_INVENTORY_PATH }}
+          INSPECT: ${{ inputs.inspect && '1' || '0' }}
+
+      - name: Save the new inventory file
+        run: |
+          git config user.name "inventory-robot"
+          git config user.email "inventory-robot@users.noreply.github.com"
+          git add data/inventory.json
+          git diff --cached --quiet || git commit -m "Inventory sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+
+      - name: Prepare website
+        uses: actions/configure-pages@v5
+
+      - name: Package website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Publish website
+        id: deploy
+        uses: actions/deploy-pages@v4

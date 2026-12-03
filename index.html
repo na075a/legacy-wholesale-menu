@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy Sales Co. — Wholesale Menu</title>
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<style>
+  :root{
+    --navy:#14213D; --navy2:#22345C; --gold:#C9A227; --gold-dk:#A8851C;
+    --cream:#FAF7F0; --paper:#FFFFFF; --ink:#1B1F2A; --muted:#6B7280; --line:#ECE7DB;
+    --indica:#7C5CD6; --hybrid:#2F9460; --sativa:#DD7124; --cbd:#2F7FBF;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+       font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+
+  /* ---------- Legacy main header ---------- */
+  .site-head{background:var(--paper);border-bottom:3px solid var(--gold)}
+  .site-head .wrap{display:flex;align-items:center;gap:24px;padding-top:22px;padding-bottom:20px;flex-wrap:wrap}
+  .site-head img.logo{height:68px;width:auto;display:block}
+  .head-text{flex:1;min-width:240px}
+  .head-text h1{margin:0;font:700 28px/1.1 Georgia,serif;color:var(--navy);letter-spacing:.2px}
+  .head-text .meta{color:var(--muted);margin-top:6px;font-size:13px}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:8px;padding:10px 16px;
+       background:var(--navy);color:#fff;font-weight:600;font-size:13px;cursor:pointer;text-decoration:none}
+  .btn:hover{background:var(--navy2)}
+  .sample-banner{background:#FFF4D6;border-bottom:1px solid #EAD38A;color:#6B5310;font-size:13px;text-align:center;padding:8px 12px}
+
+  /* ---------- Toolbar ---------- */
+  .toolbar{position:sticky;top:0;z-index:20;background:rgba(250,247,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .toolbar .wrap{display:flex;gap:10px;align-items:center;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+  .chip{border:1.5px solid var(--c,var(--navy));color:var(--c,var(--navy));background:#fff;border-radius:999px;
+        padding:6px 13px;font-weight:600;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+  .chip .dot{width:9px;height:9px;border-radius:50%;background:var(--c,var(--navy))}
+  .chip[aria-pressed="true"]{background:var(--c,var(--navy));color:#fff}
+  .chip[aria-pressed="true"] .dot{background:#fff}
+  .search{border:1px solid #D9D3C4;border-radius:8px;padding:8px 11px;font-size:13px;min-width:210px;background:#fff}
+  .toggle{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);white-space:nowrap;cursor:pointer}
+
+  /* ---------- Brand section ---------- */
+  .brand{margin:26px 0 34px}
+  .brand-head{border-radius:14px;padding:20px 22px;display:flex;align-items:center;gap:18px;color:#fff;
+              background:linear-gradient(115deg,var(--b-dark) 0%,var(--b-dark) 35%,var(--b) 100%);position:relative;overflow:hidden}
+  .brand-head::after{content:"";position:absolute;right:-40px;top:-60px;width:220px;height:220px;border-radius:50%;
+              border:28px solid var(--b-accent);opacity:.22}
+  .brand-logo{width:62px;height:62px;border-radius:14px;flex:none;background:#fff;display:grid;place-items:center;overflow:hidden;
+              box-shadow:0 0 0 3px var(--b-accent)}
+  .brand-logo img{width:100%;height:100%;object-fit:contain}
+  .brand-logo span{font:700 22px Georgia,serif;color:var(--b-dark)}
+  .brand-title{flex:1;min-width:0;position:relative;z-index:1}
+  .brand-title h2{margin:0;font:700 26px/1.1 Georgia,serif;letter-spacing:.3px}
+  .brand-title .tag{opacity:.85;font-size:13px;margin-top:4px}
+  .brand-stats{text-align:right;font-size:12.5px;position:relative;z-index:1}
+  .brand-stats b{display:block;font-size:20px;font-weight:700}
+  .warn{margin-top:6px;background:rgba(255,255,255,.18);border-radius:6px;padding:3px 8px;display:inline-block}
+
+  /* ---------- Category card ---------- */
+  .cat{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-top:16px;overflow:hidden}
+  .cat-head{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;
+            background:var(--b-dark);color:#fff;font-weight:700;letter-spacing:.6px;text-transform:uppercase;font-size:12.5px}
+  .count{background:var(--b-accent);color:var(--b-dark);border-radius:999px;padding:2px 10px;font-size:11.5px;letter-spacing:0;text-transform:none}
+
+  .row{display:grid;grid-template-columns:1fr 92px 130px 92px;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+  .row:first-of-type{border-top:0}
+  .row:nth-child(even){background:var(--b-tint)}
+  .pname{font-weight:700;font-size:14.5px}
+  .sub{color:var(--muted);font-size:12px;margin-top:2px}
+  .pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600;
+        background:#F3F1EC;color:#374151;justify-self:start}
+  .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sc,#9CA3AF)}
+  .qty{font-size:12px;color:var(--muted);text-align:right}
+  .qty b{color:var(--ink)}
+  .price{text-align:right}
+  .price .now{font-weight:800;font-size:16px;color:var(--ink);display:block}
+  .price.promo .now{color:var(--b-promo,#C2410C)}
+  .price .was{font-size:11.5px;color:var(--muted);display:block}
+
+  /* size-column table (flower etc.) */
+  .tbl-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:560px}
+  th{font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:700;text-align:right;padding:9px 12px;
+     background:#FBFAF6;border-bottom:1px solid var(--line);vertical-align:bottom}
+  th:first-child,th:nth-child(2){text-align:left}
+  th:first-child{width:30%}th:nth-child(2){width:110px}
+  th small{display:block;font-size:13px;color:var(--ink);text-transform:none;letter-spacing:0}
+  td{padding:11px 12px;border-top:1px solid var(--line);text-align:right;vertical-align:middle}
+  tbody tr:nth-child(even){background:var(--b-tint)}
+  td:first-child,td:nth-child(2){text-align:left}
+  td .now{font-weight:800;font-size:14.5px;display:block}
+  td.promo .now{color:var(--b-promo,#C2410C)}
+  td .was,td .q{font-size:11px;color:var(--muted);display:block}
+  td .q.out{color:#B45309}
+
+  .empty{padding:22px;text-align:center;color:var(--muted)}
+  .nores{padding:40px;text-align:center;color:var(--muted)}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:30px 0 40px}
+
+  @media (max-width:640px){
+    .row{grid-template-columns:1fr auto;grid-template-areas:"n p" "s q"}
+    .row>div:nth-child(1){grid-area:n}.row>.pill{grid-area:s}.row>.qty{grid-area:q}.row>.price{grid-area:p}
+    .brand-stats{display:none}
+    .chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.chip{flex:none}
+    .search{flex:1;min-width:0}
+    .site-head img.logo{height:54px}
+  }
+  @media print{
+    .toolbar,.btn,.sample-banner{display:none!important}
+    body{background:#fff}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .brand{break-before:page;margin-top:0}
+    .brand:first-of-type{break-before:auto}
+    .row,tr{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<div id="sampleBanner" class="sample-banner" hidden>Preview with SAMPLE data — the live site fills in from Nabis automatically.</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <img class="logo" src="logo.svg" alt="Legacy Sales Co.">
+    <div class="head-text">
+      <h1>Wholesale Menu</h1>
+      <div class="meta" id="headMeta">Loading inventory…</div>
+    </div>
+    <button class="btn" onclick="window.print()">⤓ Download menu PDF</button>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="chips" id="chips"></div>
+    <input class="search" id="search" type="search" placeholder="Search strain, SKU, batch…">
+    <label class="toggle"><input type="checkbox" id="instock"> In stock only</label>
+  </div>
+</div>
+
+<main class="wrap" id="menu"></main>
+<footer class="wrap" id="foot">Legacy Sales Co. · Wholesale pricing for licensed retailers only.</footer>
+
+<script>
+/* =====================================================================
+   SETTINGS YOU CAN CHANGE
+   - name / tagline: what shows in each brand's header
+   - logo: put a logo file in the "logos" folder and type its name here,
+           e.g. 'logos/microbar.png'. Leave '' to show the initials badge.
+   - colors: main = bright brand color, dark = header/bars,
+             tint = light row stripe, accent = highlight ring, promo = sale price
+   The order here is the order brands appear on the page.
+   ===================================================================== */
+const BRANDS = [
+  { id:'microbar',    name:'Micro Bar',   tagline:'Wholesale menu', logo:'',
+    colors:{ main:'#6E56CF', dark:'#2B2165', tint:'#F5F2FE', accent:'#F5C542', promo:'#6E56CF' } },
+  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'',
+    colors:{ main:'#3FB6C9', dark:'#0D4757', tint:'#EEF9FB', accent:'#F2A541', promo:'#D9822B' } },
+  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'',
+    colors:{ main:'#E0A458', dark:'#45260F', tint:'#FDF6EC', accent:'#D2553B', promo:'#C2452D' } },
+  { id:'delighted',   name:'Delighted',   tagline:'Wholesale menu', logo:'',
+    colors:{ main:'#D96A9A', dark:'#561C39', tint:'#FDF1F6', accent:'#8ED6BF', promo:'#C2457A' } },
+];
+
+const HIDE_SAMPLES   = true;   // hide SKUs Nabis marks as samples
+const MIN_PRICE      = 0.05;   // hide anything priced below this (e.g. $0.01 samplers)
+const STRAIN_ORDER   = ['Indica','Hybrid','Sativa','CBD',''];
+const STRAIN_COLORS  = { Indica:'var(--indica)', Hybrid:'var(--hybrid)', Sativa:'var(--sativa)', CBD:'var(--cbd)' };
+
+/* ===================================================================== */
+const $ = s => document.querySelector(s);
+const money = n => n == null ? '' : '$' + Number(n).toFixed(2);
+const fmtN  = n => Number(n || 0).toLocaleString('en-US');
+const esc   = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const when  = iso => iso ? new Date(iso).toLocaleString('en-US',{month:'numeric',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}) : '—';
+const titleCase = s => String(s||'Other').replace(/[_]+/g,' ').toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+
+let DATA = null, SETTINGS = { promos:{}, hide:[] };
+const state = { brand:'all', q:'', inStock:false };
+
+function grams(label){
+  const m = String(label).match(/(\d+(?:\.\d+)?)\s*(mg|g|oz|ml)\b/i);
+  if (!m) return 1e9;
+  const v = parseFloat(m[1]), u = m[2].toLowerCase();
+  return u==='mg' ? v/1000 : u==='oz' ? v*28.35 : v;
+}
+
+// Prepare one SKU for display
+function prep(sku, brand){
+  const parts = String(sku.name).split(/\s+-\s+/).map(p => p.trim()).filter(Boolean);
+  const strain = sku.strainName || '';
+  const isBrand = p => p.toLowerCase() === brand.name.toLowerCase() || p.toLowerCase().replace(/\s/g,'') === brand.name.toLowerCase().replace(/\s/g,'');
+  const rest = parts.filter(p => !isBrand(p) && p.toLowerCase() !== strain.toLowerCase());
+  const display = strain || rest[rest.length-1] || sku.name;
+  const variant = (strain ? rest : rest.slice(0,-1)).join(' ');
+  const promo = SETTINGS.promos?.[sku.skuCode];
+  return { ...sku, _display:display, _variant:variant, _promo: typeof promo === 'number' ? promo : null };
+}
+
+function visible(s){
+  if (s.active === false) return false;
+  if (HIDE_SAMPLES && s.isSample) return false;
+  if (s.listPrice != null && s.listPrice < MIN_PRICE) return false;
+  if ((SETTINGS.hide||[]).includes(s.skuCode)) return false;
+  if (!s.batches || !s.batches.length) return false;
+  if (state.inStock && !(s.availableUnits > 0)) return false;
+  if (state.q){
+    const hay = [s.name,s.skuCode,s.strainName,s.strainType,s.category,...s.batches.map(b=>b.batchCode)].join(' ').toLowerCase();
+    if (!state.q.split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function priceHTML(s, cls){
+  if (s._promo != null && s.listPrice != null && s._promo < s.listPrice)
+    return `<div class="${cls} promo"><span class="now">${money(s._promo)}</span><span class="was">(${money(s.listPrice)})</span></div>`;
+  return `<div class="${cls}"><span class="now">${money(s.listPrice)}</span></div>`;
+}
+function qtyText(avail, inc){
+  if (avail > 0) return `Qty <b>${fmtN(avail)}</b>` + (inc>0 ? ` · ${fmtN(inc)} incoming` : '');
+  return `Qty 0${inc>0 ? ` · ${fmtN(inc)} incoming` : ''}`;
+}
+const strainPill = t => t ? `<span class="pill" style="--sc:${STRAIN_COLORS[t]||'#9CA3AF'}">${esc(t)}</span>` : '<span></span>';
+const byStrain = (a,b) => (STRAIN_ORDER.indexOf(a.strainType||'') - STRAIN_ORDER.indexOf(b.strainType||'')) || a._display.localeCompare(b._display);
+
+function listCategory(skus, variantInHeader){
+  return skus.sort(byStrain).map(s => {
+    const thcs = s.batches.map(b=>b.thc).filter(v=>v!=null);
+    const thc = thcs.length ? ` · THC ${Math.min(...thcs)}${thcs.length>1 && Math.max(...thcs)!==Math.min(...thcs) ? '–'+Math.max(...thcs) : ''}%` : '';
+    const sub = [s.skuCode, variantInHeader ? '' : s._variant, s.casePackSize ? `case of ${s.casePackSize}` : ''].filter(Boolean).join(' · ') + thc;
+    return `<div class="row">
+      <div><div class="pname">${esc(s._display)}</div><div class="sub">${esc(sub)}</div></div>
+      ${strainPill(s.strainType)}
+      <div class="qty">${qtyText(s.availableUnits, s.incomingUnits)}</div>
+      ${priceHTML(s,'price')}
+    </div>`;
+  }).join('');
+}
+
+function pivotCategory(skus){
+  const cols = [...new Set(skus.map(s => s._variant))].sort((a,b) => grams(a)-grams(b) || a.localeCompare(b));
+  const rows = new Map();
+  for (const s of skus) for (const b of s.batches){
+    if (state.inStock && !(b.availableUnits>0)) continue;
+    const key = s._display + '|' + b.batchCode;
+    if (!rows.has(key)) rows.set(key, { _display:s._display, strainType:s.strainType, batch:b.batchCode, thc:b.thc, cells:{} });
+    rows.get(key).cells[s._variant] = { s, b };
+  }
+  const head = cols.map(c => {
+    const m = c.match(/^(.*?)\s*(\d+(?:\.\d+)?\s*(?:mg|g|oz|ml))\s*$/i);
+    return m ? `<th>${esc(m[1]||'')}<small>${esc(m[2])}</small></th>` : `<th><small>${esc(c)}</small></th>`;
+  }).join('');
+  const body = [...rows.values()].sort(byStrain).map(r => `<tr>
+      <td><div class="pname">${esc(r._display)}</div><div class="sub">${r.batch ? 'Batch '+esc(r.batch) : ''}${r.thc!=null ? (r.batch?' · ':'')+'THC '+r.thc+'%' : ''}</div></td>
+      <td>${strainPill(r.strainType)}</td>
+      ${cols.map(c => {
+        const cell = r.cells[c]; if (!cell) return '<td></td>';
+        const { s, b } = cell; const promo = s._promo!=null && s.listPrice!=null && s._promo < s.listPrice;
+        return `<td class="${promo?'promo':''}"><span class="now">${money(promo ? s._promo : s.listPrice)}</span>${promo?`<span class="was">(${money(s.listPrice)})</span>`:''}<span class="q ${b.availableUnits>0?'':'out'}">${qtyText(b.availableUnits,b.incomingUnits).replace(/<\/?b>/g,'')}</span></td>`;
+      }).join('')}
+    </tr>`).join('');
+  return { count: rows.size, html: `<div class="tbl-wrap"><table><thead><tr><th>Strain</th><th>Class.</th>${head}</tr></thead><tbody>${body}</tbody></table></div>` };
+}
+
+function renderBrand(brand){
+  const b = DATA.brands?.[brand.id] || { skus:[], status:'missing' };
+  const c = brand.colors;
+  const all = (b.skus||[]).map(s => prep(s, brand));
+  const shown = all.filter(visible);
+  const promoCount = shown.filter(s => s._promo!=null).length;
+
+  const cats = {};
+  for (const s of shown) (cats[s.category] ||= []).push(s);
+  const catHTML = Object.keys(cats).sort().map(cat => {
+    const list = cats[cat];
+    const variants = new Set(list.map(s=>s._variant));
+    const pivot = variants.size >= 2 && list.every(s => s.strainName);
+    if (pivot){
+      const p = pivotCategory(list);
+      return `<section class="cat"><div class="cat-head"><span>${esc(titleCase(cat))}</span><span class="count">${p.count} products</span></div>${p.html}</section>`;
+    }
+    return `<section class="cat"><div class="cat-head"><span>${esc(titleCase(cat))}${variants.size===1 && [...variants][0] ? ' · '+esc([...variants][0]) : ''}</span><span class="count">${list.length} products</span></div>${listCategory(list, variants.size===1)}</section>`;
+  }).join('');
+
+  const initials = brand.name.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  const warn = b.status && b.status !== 'ok' && b.status !== 'missing'
+    ? `<div class="warn">⚠ Last refresh failed — showing data from ${when(b.syncedAt)}</div>` : '';
+  const body = shown.length ? catHTML
+    : `<section class="cat"><div class="empty">${all.length ? 'No products match your filters.' : 'No inventory loaded yet for this brand.'}</div></section>`;
+
+  return { count: shown.length, promos: promoCount, html: `
+  <section class="brand" id="${brand.id}" style="--b:${c.main};--b-dark:${c.dark};--b-tint:${c.tint};--b-accent:${c.accent};--b-promo:${c.promo}">
+    <div class="brand-head">
+      <div class="brand-logo">${brand.logo ? `<img src="${esc(brand.logo)}" alt="${esc(brand.name)} logo">` : `<span>${initials}</span>`}</div>
+      <div class="brand-title"><h2>${esc(brand.name)}</h2><div class="tag">${esc(brand.tagline||'')}</div>${warn}</div>
+      <div class="brand-stats"><b>${shown.length}</b>products<br>synced ${when(b.syncedAt)}</div>
+    </div>
+    ${body}
+  </section>`};
+}
+
+function render(){
+  const brands = state.brand === 'all' ? BRANDS : BRANDS.filter(b => b.id === state.brand);
+  let total = 0, promos = 0;
+  const html = brands.map(br => { const r = renderBrand(br); total += r.count; promos += r.promos; return r.html; }).join('');
+  $('#menu').innerHTML = html || '<div class="nores">Nothing to show.</div>';
+  $('#headMeta').textContent = `${brands.length} brand${brands.length>1?'s':''} · ${total} products` +
+    (promos ? ` · ${promos} with promotional pricing` : '') + ` · Inventory as of ${when(DATA.generatedAt)}`;
+  document.querySelectorAll('.chip').forEach(ch => ch.setAttribute('aria-pressed', ch.dataset.id === state.brand));
+}
+
+function buildChips(){
+  const all = [{ id:'all', name:'All brands', colors:{ main:'#14213D' } }, ...BRANDS];
+  $('#chips').innerHTML = all.map(b => `<button class="chip" data-id="${b.id}" style="--c:${b.colors.main}"><span class="dot"></span>${esc(b.name)}</button>`).join('');
+  $('#chips').addEventListener('click', e => {
+    const btn = e.target.closest('.chip'); if (!btn) return;
+    state.brand = btn.dataset.id;
+    history.replaceState(null, '', state.brand === 'all' ? location.pathname : '#' + state.brand);
+    render(); window.scrollTo({ top: 0 });
+  });
+}
+
+async function start(){
+  buildChips();
+  const hash = location.hash.slice(1);
+  if (BRANDS.some(b => b.id === hash)) state.brand = hash;
+  try {
+    const [inv, set] = await Promise.all([
+      fetch('data/inventory.json?v=' + Date.now()).then(r => { if (!r.ok) throw new Error('HTTP '+r.status); return r.json(); }),
+      fetch('menu-settings.json?v=' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    ]);
+    DATA = inv; SETTINGS = { promos:{}, hide:[], ...set };
+  } catch (e) {
+    $('#headMeta').textContent = 'Could not load inventory (' + e.message + '). Try refreshing in a minute.';
+    return;
+  }
+  if (DATA.sample) $('#sampleBanner').hidden = false;
+  render();
+  let t; $('#search').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
+  $('#instock').addEventListener('change', e => { state.inStock = e.target.checked; render(); });
+}
+start();
+</script>
+</body>
+</html>
