@@ -152,16 +152,16 @@ function normalize(rows, brandName) {
     const wc = pick(r, ['warehouseCounts']);
     const avail = Array.isArray(wc) ? sumCounts(wc, 'available') : (num(pick(r, ['availableUnits', 'available', 'quantityAvailable', 'availableQuantity'])) || 0);
     const inc   = Array.isArray(wc) ? sumCounts(wc, 'incoming')  : (num(pick(r, ['incomingUnits', 'incoming', 'quantityIncoming', 'incomingQuantity'])) || 0);
-    if (avail <= 0 && inc <= 0) continue;
+    // AVAILABLE ONLY: skip batches with nothing available right now (incoming stock is ignored)
+    if (!(avail > 0)) continue;
     // Total THC % for the batch (NOT the separate THCa field)
     let thc = num(pick(r, ['batchThcPercentage', 'thcPercentage', 'totalThcPercentage', 'skuThcPotencyPercentage']));
     if (!(thc > 0)) thc = null;
     const batchCode = str(pick(r, ['batchCode', 'batch.code', 'batchNumber']));
     const existing = s.batches.find((x) => x.batchCode === batchCode);
-    if (existing) { existing.availableUnits += avail; existing.incomingUnits += inc; if (existing.thc == null) existing.thc = thc; }
-    else s.batches.push({ batchCode, thc, availableUnits: avail, incomingUnits: inc });
+    if (existing) { existing.availableUnits += avail; if (existing.thc == null) existing.thc = thc; }
+    else s.batches.push({ batchCode, thc, availableUnits: avail, incomingUnits: 0 });
     s.availableUnits += avail;
-    s.incomingUnits += inc;
   }
   return [...map.values()];
 }
