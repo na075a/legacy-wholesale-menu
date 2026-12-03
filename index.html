@@ -156,11 +156,11 @@
    ===================================================================== */
 const BRANDS = [
   { id:'microbar',    name:'Micro Bar',   tagline:'Wholesale menu', logo:'',
-    colors:{ main:'#6E56CF', dark:'#2B2165', tint:'#F5F2FE', accent:'#F5C542', promo:'#6E56CF' } },
-  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'',
     colors:{ main:'#3FB6C9', dark:'#0D4757', tint:'#EEF9FB', accent:'#F2A541', promo:'#D9822B' } },
-  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'',
+  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'',
     colors:{ main:'#E0A458', dark:'#45260F', tint:'#FDF6EC', accent:'#D2553B', promo:'#C2452D' } },
+  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'',
+    colors:{ main:'#6E56CF', dark:'#2B2165', tint:'#F5F2FE', accent:'#F5C542', promo:'#6E56CF' } },
   { id:'delighted',   name:'Delighted',   tagline:'Wholesale menu', logo:'',
     colors:{ main:'#D96A9A', dark:'#561C39', tint:'#FDF1F6', accent:'#8ED6BF', promo:'#C2457A' } },
 ];
@@ -194,7 +194,8 @@ function prep(sku, brand){
   const strain = sku.strainName || '';
   const isBrand = p => p.toLowerCase() === brand.name.toLowerCase() || p.toLowerCase().replace(/\s/g,'') === brand.name.toLowerCase().replace(/\s/g,'');
   const rest = parts.filter(p => !isBrand(p) && p.toLowerCase() !== strain.toLowerCase());
-  const display = strain || rest[rest.length-1] || sku.name;
+  let display = strain || rest[rest.length-1] || sku.name;
+  display = display.replace(new RegExp('^(' + brand.name.replace(/\s+/g,'\\s*') + ')\\s*[-–]?\\s*','i'), '') || display;
   const variant = (strain ? rest : rest.slice(0,-1)).join(' ');
   const promo = SETTINGS.promos?.[sku.skuCode];
   return { ...sku, _display:display, _variant:variant, _promo: typeof promo === 'number' ? promo : null };
@@ -289,7 +290,7 @@ function renderBrand(brand){
   const warn = b.status && b.status !== 'ok' && b.status !== 'missing'
     ? `<div class="warn">⚠ Last refresh failed — showing data from ${when(b.syncedAt)}</div>` : '';
   const body = shown.length ? catHTML
-    : `<section class="cat"><div class="empty">${all.length ? 'No products match your filters.' : 'No inventory loaded yet for this brand.'}</div></section>`;
+    : `<section class="cat"><div class="empty">${!all.length ? 'No inventory loaded yet for this brand.' : !all.some(s => s.batches && s.batches.length) ? 'Products came through from Nabis, but stock levels did not. Check back after the next sync.' : 'No products match your filters.'}</div></section>`;
 
   return { count: shown.length, promos: promoCount, html: `
   <section class="brand" id="${brand.id}" style="--b:${c.main};--b-dark:${c.dark};--b-tint:${c.tint};--b-accent:${c.accent};--b-promo:${c.promo}">
