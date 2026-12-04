@@ -262,7 +262,7 @@ function renderBrand(brand){
   return { count: shown.length, promos: promoCount, html: `
   <section class="brand" id="${brand.id}" style="--b:${c.main};--b-dark:${c.dark};--b-tint:${c.tint};--b-accent:${c.accent};--b-promo:${c.promo}">
     <div class="brand-head">
-      <div class="brand-logo">${brand.logo ? `<img src="${esc(brand.logo)}" alt="${esc(brand.name)} logo">` : `<span>${initials}</span>`}</div>
+      <div class="brand-logo"${brand.logoBg ? ` style="background:${esc(brand.logoBg)}"` : ''}>${brand.logo ? `<img src="${esc(brand.logo)}" alt="${esc(brand.name)} logo">` : `<span>${initials}</span>`}</div>
       <div class="brand-title"><h2>${esc(brand.name)}</h2><div class="tag">${esc(brand.tagline||'')}</div>${warn}</div>
       <div class="brand-stats"><b>${shown.length}</b>products<br>synced ${when(b.syncedAt)}</div>
     </div>
