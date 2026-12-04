@@ -18,7 +18,7 @@
    The order of brands here is the order they appear on the page.
    ===================================================================== */
 window.MENU_BRANDS = [
-  { id:'microbar', name:'Micro Bar', tagline:'Wholesale menu', logo:'',
+  { id:'microbar', name:'Micro Bar', tagline:'Wholesale menu', logo:'logos/microbar.png',
     colors:{ main:'#3FB6C9', dark:'#0D4757', tint:'#EEF9FB', accent:'#F2A541', promo:'#D9822B' },
     sections:[
       { header:'1G AIO',       category:'1G AIO',       sku:/^MB-AIO-(?!LIVE)/ },
@@ -27,7 +27,7 @@ window.MENU_BRANDS = [
       { header:'1g Cartridge', category:'1g Cartridge', sku:/^MB-510/ },
     ] },
 
-  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'',
+  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'logos/coastal-sun.png',
     colors:{ main:'#E0A458', dark:'#45260F', tint:'#FDF6EC', accent:'#D2553B', promo:'#C2452D' },
     sections:[
       { header:'Sungrown Flower',  category:'7g Infused Flower',         sku:/^SG-.*INF-FLWR-7G/ },
@@ -40,7 +40,7 @@ window.MENU_BRANDS = [
       { header:'Greenhouse Grown', category:'10pk Prerolls 3.5g',        sku:/^GH-.*-PR-.*10PK/ },
     ] },
 
-  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'',
+  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'logos/heady-heads.png',
     colors:{ main:'#6E56CF', dark:'#2B2165', tint:'#F5F2FE', accent:'#F5C542', promo:'#6E56CF' },
     sections:[
       { header:'Baby Prerolls', category:'7pk Prerolls 3.5g',  sku:/^HH-BPR-3\.5G-7PK/ },
@@ -50,7 +50,7 @@ window.MENU_BRANDS = [
       { header:'Whole Flower',  category:'14g Flower',         sku:/^HH-(?!BPR|SPR).*14G/ },
     ] },
 
-  { id:'delighted', name:'Delighted', tagline:'Wholesale menu', logo:'',
+  { id:'delighted', name:'Delighted', tagline:'Wholesale menu', logo:'logos/delighted.png',
     colors:{ main:'#D96A9A', dark:'#561C39', tint:'#FDF1F6', accent:'#8ED6BF', promo:'#C2457A' },
     sections:[
       { header:'1 Gram All-In-Ones (AIOs) - Single-Strain Liquid Diamonds',
@@ -79,22 +79,4 @@ window.MENU_HELPERS = (() => {
     /\bo\s?cal\b/gi, /\bsungrown\b/gi, /\bgreenhouse\b/gi, /\bindoor\b/gi, /\bdiamond\b/gi, /\binfused\b/gi,
     /\bbaby\s+pre-?rolls?\b/gi, /\bsingle\s+pre-?rolls?\b/gi, /\bpre-?rolls?\b/gi, /\bjoints?\b/gi,
     /\bflower\s+minis\b/gi, /\bflowers?\b/gi, /\bminis\b/gi, /\bmylar\b/gi, /\bjar\b/gi,
-    /\baio\b/gi, /\ball[- ]in[- ]one\b/gi, /\blive\b/gi, /\bdual\b/gi, /\b510\b/gi, /\bcart(ridge)?s?\b/gi, /\bsampler\b/gi,
-    /\bsample\b/gi, /\bsb34\b/gi, /\bdonation\b/gi,
-    /\(\s*\d+\s*ct\s*\)/gi, /\b\d+\s*ct\b/gi, /\b\d+(\.\d+)?\s*(g|mg)\b/gi, /\b\d+\s*pk\b/gi,
-    /\b(indica|sativa|hybrid)(\s+dominant)?\b/gi, /™|®/g,
-  ];
-  function strainName(name){
-    let s = String(name || '');
-    for (const rx of NOISE) s = s.replace(rx, ' ');
-    // Split on the separators brands use ("|" and " - "), keep the pieces with words
-    const pieces = s.split(/\s*\|\s*|\s+-\s+/).map(p => p.replace(/^[\s\/\-–,:]+|[\s\/\-–,:]+$/g, '').replace(/\s{2,}/g, ' ').trim())
-      .filter(p => p && !/^x$/i.test(p));
-    return pieces.join(' ').trim() || String(name || '');
-  }
-  function sectionFor(brand, sku){
-    for (const sec of brand.sections || []) if (sec.sku.test(sku.skuCode)) return sec;
-    return null;
-  }
-  return { strainName, sectionFor };
-})();
+    /\baio\b/gi,
