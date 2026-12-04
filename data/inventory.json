@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T20:57:56.041Z",
+ "generatedAt": "2026-12-04T21:01:07.569Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:57:57.620Z",
+   "syncedAt": "2026-12-04T21:01:08.655Z",
    "error": null,
    "skus": [
     {
@@ -1099,7 +1099,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:58:01.738Z",
+   "syncedAt": "2026-12-04T21:01:13.441Z",
    "error": null,
    "skus": [
     {
@@ -1299,9 +1299,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011005",
+       "thc": 27,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CPK-INF-PR-0.75G-2PK-1.5G",
@@ -5428,7 +5435,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:58:05.619Z",
+   "syncedAt": "2026-12-04T21:01:17.158Z",
    "error": null,
    "skus": [
     {
@@ -6624,7 +6631,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:58:10.447Z",
+   "syncedAt": "2026-12-04T21:01:22.402Z",
    "error": null,
    "skus": [
     {
