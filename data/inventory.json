@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-03T22:11:38.135Z",
+ "generatedAt": "2026-12-04T10:19:59.125Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-03T22:11:39.081Z",
+   "syncedAt": "2026-12-04T10:19:59.775Z",
    "error": null,
    "skus": [
     {
@@ -20,13 +20,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2087,
+     "availableUnits": 2047,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBS",
        "thc": 88.72,
-       "availableUnits": 2087,
+       "availableUnits": 2047,
        "incomingUnits": 0
       }
      ]
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2107,
+     "availableUnits": 1947,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 2107,
+       "availableUnits": 1947,
        "incomingUnits": 0
       }
      ]
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2544,
+     "availableUnits": 2524,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-POG",
        "thc": 87.93,
-       "availableUnits": 2457,
+       "availableUnits": 2437,
        "incomingUnits": 0
       },
       {
@@ -98,13 +98,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2207,
+     "availableUnits": 2187,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 2207,
+       "availableUnits": 2187,
        "incomingUnits": 0
       }
      ]
@@ -122,13 +122,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 3420,
+     "availableUnits": 3380,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BLC",
        "thc": 87.51,
-       "availableUnits": 3420,
+       "availableUnits": 3380,
        "incomingUnits": 0
       }
      ]
@@ -176,13 +176,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2377,
+     "availableUnits": 2147,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 2377,
+       "availableUnits": 2147,
        "incomingUnits": 0
       }
      ]
@@ -200,13 +200,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2657,
+     "availableUnits": 2637,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 2657,
+       "availableUnits": 2637,
        "incomingUnits": 0
       }
      ]
@@ -224,13 +224,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1987,
+     "availableUnits": 1917,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PP",
        "thc": 87.06,
-       "availableUnits": 1987,
+       "availableUnits": 1917,
        "incomingUnits": 0
       }
      ]
@@ -248,13 +248,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2067,
+     "availableUnits": 2017,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PL",
        "thc": 90.07,
-       "availableUnits": 2067,
+       "availableUnits": 2017,
        "incomingUnits": 0
       }
      ]
@@ -272,13 +272,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2537,
+     "availableUnits": 2387,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 2537,
+       "availableUnits": 2387,
        "incomingUnits": 0
       }
      ]
@@ -296,13 +296,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2247,
+     "availableUnits": 2187,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 2247,
+       "availableUnits": 2187,
        "incomingUnits": 0
       }
      ]
@@ -320,13 +320,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2277,
+     "availableUnits": 2197,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-WR",
        "thc": 84.4,
-       "availableUnits": 2277,
+       "availableUnits": 2197,
        "incomingUnits": 0
       }
      ]
@@ -344,13 +344,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2024,
+     "availableUnits": 1954,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 2017,
+       "availableUnits": 1947,
        "incomingUnits": 0
       },
       {
@@ -374,13 +374,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 887,
+     "availableUnits": 807,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 887,
+       "availableUnits": 807,
        "incomingUnits": 0
       }
      ]
@@ -398,13 +398,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 440,
+     "availableUnits": 410,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-MS",
        "thc": 91.21,
-       "availableUnits": 437,
+       "availableUnits": 407,
        "incomingUnits": 0
       },
       {
@@ -428,13 +428,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 787,
+     "availableUnits": 757,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-GDF",
        "thc": 90.56,
-       "availableUnits": 787,
+       "availableUnits": 757,
        "incomingUnits": 0
       }
      ]
@@ -452,13 +452,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 738,
+     "availableUnits": 668,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-CLS",
        "thc": 89.64,
-       "availableUnits": 737,
+       "availableUnits": 667,
        "incomingUnits": 0
       },
       {
@@ -482,13 +482,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1760,
+     "availableUnits": 1740,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-092526-LU",
        "thc": 74.75,
-       "availableUnits": 1760,
+       "availableUnits": 1740,
        "incomingUnits": 0
       }
      ]
@@ -506,13 +506,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 327,
+     "availableUnits": 307,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-BD",
        "thc": 77.22,
-       "availableUnits": 327,
+       "availableUnits": 307,
        "incomingUnits": 0
       }
      ]
@@ -602,13 +602,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1136,
+     "availableUnits": 1126,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-LAOG",
        "thc": 72.71,
-       "availableUnits": 1136,
+       "availableUnits": 1126,
        "incomingUnits": 0
       }
      ]
@@ -626,13 +626,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1102,
+     "availableUnits": 1092,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-TC",
        "thc": 79.15,
-       "availableUnits": 1102,
+       "availableUnits": 1092,
        "incomingUnits": 0
       }
      ]
@@ -650,13 +650,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1251,
+     "availableUnits": 1241,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-HB",
        "thc": 79.03,
-       "availableUnits": 1251,
+       "availableUnits": 1241,
        "incomingUnits": 0
       }
      ]
@@ -674,13 +674,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 30,
+     "availableUnits": 20,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-SM",
        "thc": 78.82,
-       "availableUnits": 30,
+       "availableUnits": 20,
        "incomingUnits": 0
       }
      ]
@@ -746,13 +746,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1660,
+     "availableUnits": 1630,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-PB",
        "thc": 85.2,
-       "availableUnits": 1660,
+       "availableUnits": 1630,
        "incomingUnits": 0
       }
      ]
@@ -770,13 +770,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1531,
+     "availableUnits": 1501,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-MSB",
        "thc": 83.4,
-       "availableUnits": 1530,
+       "availableUnits": 1500,
        "incomingUnits": 0
       },
       {
@@ -817,13 +817,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1900,
+     "availableUnits": 1870,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1900,
+       "availableUnits": 1870,
        "incomingUnits": 0
       }
      ]
@@ -930,13 +930,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1840,
+     "availableUnits": 1830,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 1840,
+       "availableUnits": 1830,
        "incomingUnits": 0
       }
      ]
@@ -1113,7 +1113,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-03T22:11:43.684Z",
+   "syncedAt": "2026-12-04T10:20:04.443Z",
    "error": null,
    "skus": [
     {
@@ -1231,16 +1231,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000102004",
-       "thc": 28,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-TRPCHRY-PR-0.5G-14PK-7G-16CT",
@@ -1449,13 +1442,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 96,
+     "availableUnits": 80,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098889",
        "thc": 24,
-       "availableUnits": 96,
+       "availableUnits": 80,
        "incomingUnits": 0
       }
      ]
@@ -1545,13 +1538,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 1136,
+     "availableUnits": 1120,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098882",
        "thc": 22,
-       "availableUnits": 1136,
+       "availableUnits": 1120,
        "incomingUnits": 0
       }
      ]
@@ -1620,13 +1613,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 848,
+     "availableUnits": 832,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010807",
        "thc": 26,
-       "availableUnits": 848,
+       "availableUnits": 832,
        "incomingUnits": 0
       }
      ]
@@ -1726,19 +1719,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 1216,
+     "availableUnits": 1168,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010983",
        "thc": 28.5,
-       "availableUnits": 1200,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030001CC2B000010819",
-       "thc": 30,
-       "availableUnits": 16,
+       "availableUnits": 1168,
        "incomingUnits": 0
       }
      ]
@@ -1967,13 +1954,13 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 960,
+     "availableUnits": 928,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010861",
        "thc": 28,
-       "availableUnits": 960,
+       "availableUnits": 928,
        "incomingUnits": 0
       }
      ]
@@ -2175,13 +2162,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 256,
+     "availableUnits": 144,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098859",
        "thc": 27,
-       "availableUnits": 256,
+       "availableUnits": 144,
        "incomingUnits": 0
       }
      ]
@@ -2240,13 +2227,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 112,
+     "availableUnits": 64,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010862",
        "thc": 28,
-       "availableUnits": 112,
+       "availableUnits": 64,
        "incomingUnits": 0
       }
      ]
@@ -2448,16 +2435,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098866",
-       "thc": 29,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-PKCRTZ-INF-FLWR-7G-JAR-16CT",
@@ -2741,13 +2721,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 288,
+     "availableUnits": 272,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101318",
        "thc": 29,
-       "availableUnits": 288,
+       "availableUnits": 272,
        "incomingUnits": 0
       }
      ]
@@ -2850,13 +2830,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 128,
+     "availableUnits": 64,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098861",
        "thc": 27,
-       "availableUnits": 128,
+       "availableUnits": 64,
        "incomingUnits": 0
       }
      ]
@@ -2908,16 +2888,9 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 40,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098874",
-       "thc": 45,
-       "availableUnits": 40,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "GH-PC-INF-PR-0.75G-2PK-1.5G",
@@ -5427,7 +5400,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-03T22:11:47.650Z",
+   "syncedAt": "2026-12-04T10:20:08.451Z",
    "error": null,
    "skus": [
     {
@@ -6602,7 +6575,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-03T22:11:52.740Z",
+   "syncedAt": "2026-12-04T10:20:13.411Z",
    "error": null,
    "skus": [
     {
@@ -6618,9 +6591,16 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 352,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-4",
+       "thc": 30.83,
+       "availableUnits": 352,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-FM-14-BA",
@@ -6635,9 +6615,16 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 144,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-10",
+       "thc": 31.38,
+       "availableUnits": 144,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-FM-14-RF",
@@ -6652,9 +6639,15 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 8,
+     "availableUnits": 248,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-19",
+       "thc": 34.97,
+       "availableUnits": 240,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-4",
        "thc": 36.57,
@@ -6676,9 +6669,15 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 48,
+     "availableUnits": 160,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-8",
+       "thc": 35.49,
+       "availableUnits": 112,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-8",
        "thc": 36.25,
@@ -6700,9 +6699,16 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 176,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-18",
+       "thc": 35.24,
+       "availableUnits": 176,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-FM-14-WR",
@@ -6717,9 +6723,15 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 176,
+     "availableUnits": 432,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-7",
+       "thc": 32.43,
+       "availableUnits": 256,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-7",
        "thc": 32.07,
@@ -6741,9 +6753,15 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 44,
+     "availableUnits": 204,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-9",
+       "thc": 33.65,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-1",
        "thc": 34.82,
@@ -6765,9 +6783,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 1088,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-19",
+       "thc": 34.97,
+       "availableUnits": 1088,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-CJ",
@@ -6782,9 +6807,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-20",
+       "thc": 30.21,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-14-CJ",
@@ -6799,9 +6831,16 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 160,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-20",
+       "thc": 30.21,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-BS",
@@ -6816,9 +6855,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-13",
+       "thc": 30.46,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-14-BS",
@@ -6833,9 +6879,15 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 192,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-13",
+       "thc": 30.46,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-3",
        "thc": 31.29,
@@ -6857,9 +6909,15 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 640,
+     "availableUnits": 800,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-4",
+       "thc": 30.83,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "101226-4",
        "thc": 20.06,
@@ -6887,9 +6945,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-4",
+       "thc": 30.83,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-14-MZ",
@@ -6904,9 +6969,15 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 160,
+     "availableUnits": 320,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-17",
+       "thc": 31.25,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "090426-6",
        "thc": 25.47,
@@ -6934,9 +7005,15 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 200,
+     "availableUnits": 520,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-17",
+       "thc": 31.25,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "100926-3",
        "thc": 24.63,
@@ -6958,9 +7035,16 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 160,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-3",
+       "thc": 31.26,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-US",
@@ -6975,9 +7059,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-3",
+       "thc": 31.26,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-14-LL",
@@ -6992,9 +7083,15 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 384,
+     "availableUnits": 544,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-14",
+       "thc": 31.29,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "102826-2",
        "thc": 32.19,
@@ -7028,9 +7125,15 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 248,
+     "availableUnits": 568,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-14",
+       "thc": 31.29,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "100926-2",
        "thc": 22.22,
@@ -7052,9 +7155,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-10",
+       "thc": 31.38,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-TS",
@@ -7069,9 +7179,15 @@
      "listPrice": 25,
      "active": true,
      "isSample": false,
-     "availableUnits": 8,
+     "availableUnits": 328,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-15",
+       "thc": 31.83,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "090926-7",
        "thc": 29.97,
@@ -7093,9 +7209,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-7",
+       "thc": 32.43,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-ZT",
@@ -7110,9 +7233,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-12",
+       "thc": 32.83,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-OR",
@@ -7127,9 +7257,15 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 263,
+     "availableUnits": 583,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-1",
+       "thc": 33.26,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "101226-1",
        "thc": 25.05,
@@ -7168,9 +7304,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-16",
+       "thc": 33.81,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-RF",
@@ -7185,9 +7328,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-19",
+       "thc": 34.97,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-AK",
@@ -7202,9 +7352,15 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 7,
+     "availableUnits": 327,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "111226-18",
+       "thc": 35.24,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "100926-4",
        "thc": 32.38,
@@ -8035,16 +8191,9 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "100926-3",
-       "thc": 24.63,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-F-7-TV",
@@ -8619,13 +8768,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 1805,
+     "availableUnits": 1797,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "062626-3",
        "thc": 79.27,
-       "availableUnits": 1805,
+       "availableUnits": 1797,
        "incomingUnits": 0
       }
      ]
