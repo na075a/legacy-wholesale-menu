@@ -3,8 +3,9 @@
 
    For each brand:
    - name / tagline: what shows in the brand's header
-   - logo: put a logo file in the "logos" folder and type its name here,
-           e.g. 'logos/microbar.png'. Leave '' to show the initials badge.
+   - logo: the logo's file name, e.g. 'delighted.png'. Leave '' to show the initials badge.
+   - logoBg: (optional) background color behind the logo, e.g. '#000000' for black.
+             Leave it out for white.
    - colors: main = bright brand color, dark = header/bars,
              tint = light row stripe, accent = highlight ring, promo = sale price
    - sections: how products are grouped on the menu, in order (from the
@@ -40,7 +41,7 @@ window.MENU_BRANDS = [
       { header:'Greenhouse Grown', category:'10pk Prerolls 3.5g',        sku:/^GH-.*-PR-.*10PK/ },
     ] },
 
-  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'heady-heads.png',
+  { id:'heady-heads', name:'Heady Heads', tagline:'Wholesale menu', logo:'heady-heads.png', logoBg:'#212223',
     colors:{ main:'#6E56CF', dark:'#2B2165', tint:'#F5F2FE', accent:'#F5C542', promo:'#6E56CF' },
     sections:[
       { header:'Baby Prerolls', category:'7pk Prerolls 3.5g',  sku:/^HH-BPR-3\.5G-7PK/ },
