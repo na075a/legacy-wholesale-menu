@@ -53,7 +53,8 @@
   tr.cat td{background:var(--b-tint);font-weight:700;font-size:13px;color:var(--b-dark)}
   tr.changed td{background:#FFFBEA}
   tr.hidden-row td:not(:last-child){opacity:.45}
-  .pname{font-weight:700} .sub{font-size:12px;color:var(--muted)}
+  .pname{font-weight:700}
+  .newTag{margin-left:7px;color:#7C3AED;font-weight:800;font-size:11.5px;letter-spacing:.4px} .sub{font-size:12px;color:var(--muted)}
   td.sale input{width:96px;text-align:right}
   td.sale input.bad{border-color:var(--bad);color:var(--bad)}
   .off{font-size:12px;font-weight:700;color:var(--sale);min-width:52px;display:inline-block}
@@ -111,6 +112,7 @@
       <select id="brandFilter"></select>
       <input type="search" id="search" placeholder="Search product or SKU…">
       <label><input type="checkbox" id="onlySale"> On sale only</label>
+      <label><input type="checkbox" id="onlyNew"> NEW! only</label>
       <label><input type="checkbox" id="showOut"> Include out of stock</label>
       <span class="whoami" id="whoami"></span>
       <button class="btn ghost small" id="signOut">Sign out</button>
@@ -140,8 +142,8 @@ const titleCase = s => String(s||'Other').replace(/_+/g,' ').toLowerCase().repla
 const STORE = 'legacyMenuAdminKey';
 
 let token = '', demo = false, sha = null;
-let INV = null, saved = { promos:{}, hide:[] }, draft = null;
-const filt = { brand:'all', q:'', onlySale:false, showOut:false };
+let INV = null, saved = { promos:{}, hide:[], new:[] }, draft = null;
+const filt = { brand:'all', q:'', onlySale:false, onlyNew:false, showOut:false };
 
 function storeGet(){ try { return localStorage.getItem(STORE) || sessionStorage.getItem(STORE) || ''; } catch { return ''; } }
 function storeSet(v, remember){ try { localStorage.removeItem(STORE); sessionStorage.removeItem(STORE); if (v) (remember ? localStorage : sessionStorage).setItem(STORE, v); } catch {} }
@@ -199,7 +201,7 @@ async function startDemo(){
 }
 
 function normalizeSettings(d){
-  return { ...d, promos: { ...(d.promos||{}) }, hide: [...(d.hide||[])] };
+  return { ...d, promos: { ...(d.promos||{}) }, hide: [...(d.hide||[])], new: [...(d.new||[])] };
 }
 
 function showEditor(){
@@ -225,6 +227,7 @@ function rowsFor(brand){
     const inStock = (s.availableUnits||0) > 0 || (s.incomingUnits||0) > 0;
     if (!filt.showOut && !inStock && !(s.skuCode in draft.promos)) return false;
     if (filt.onlySale && !(s.skuCode in draft.promos)) return false;
+    if (filt.onlyNew && !draft.new.includes(s.skuCode)) return false;
     if (filt.q){ const hay = (s._display + ' ' + s.name + ' ' + s.skuCode + ' ' + s._group).toLowerCase(); if (!filt.q.split(/\s+/).every(w => hay.includes(w))) return false; }
     return true;
   }).sort((a,b) => a._order - b._order || a._display.localeCompare(b._display));
@@ -239,16 +242,17 @@ function render(){
     const cats = [...new Set(rows.map(r => r._group))];
     let body = '', lastCat = null;
     for (const s of rows){
-      if (s._group !== lastCat){ lastCat = s._group; body += `<tr class="cat"><td colspan="6">${esc(s._group)}</td></tr>`; }
-      const sale = draft.promos[s.skuCode], hidden = draft.hide.includes(s.skuCode);
-      const changed = sale !== saved.promos[s.skuCode] || hidden !== saved.hide.includes(s.skuCode);
+      if (s._group !== lastCat){ lastCat = s._group; body += `<tr class="cat"><td colspan="7">${esc(s._group)}</td></tr>`; }
+      const sale = draft.promos[s.skuCode], hidden = draft.hide.includes(s.skuCode), isNew = draft.new.includes(s.skuCode);
+      const changed = isChanged(s.skuCode);
       const bad = sale != null && s.listPrice != null && sale >= s.listPrice;
       body += `<tr data-sku="${esc(s.skuCode)}" class="${changed?'changed':''} ${hidden?'hidden-row':''}">
-        <td><div class="pname">${esc(s._display)}</div><div class="sub">${esc(s.skuCode)}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
+        <td><div class="pname">${esc(s._display)}<span class="newTag" ${isNew?'':'hidden'}>NEW!</span></div><div class="sub">${esc(s.skuCode)}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
         <td class="r">${(s.availableUnits||0).toLocaleString()}${s.incomingUnits ? `<div class="sub">+${s.incomingUnits.toLocaleString()} incoming</div>` : ''}</td>
         <td class="r">${money(s.listPrice)}</td>
         <td class="r sale"><input type="number" min="0" step="0.01" inputmode="decimal" class="${bad?'bad':''}" value="${sale ?? ''}" placeholder="—" aria-label="Sale price for ${esc(s._display)}"></td>
         <td><span class="off">${pctOff(s.listPrice, sale)}</span></td>
+        <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="newBox" ${isNew?'checked':''}> NEW!</label></td>
         <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="hideBox" ${hidden?'checked':''}> Hide</label></td>
       </tr>`;
     }
@@ -258,7 +262,7 @@ function render(){
         <div class="bulk">Sale: <input type="number" min="1" max="95" step="1" class="bulkPct" placeholder="30"> % off <select class="bulkCat">${catOpts}</select>
           <button class="btn small bulkApply">Apply</button><button class="btn small ghost bulkClear">Clear sales</button></div>
       </div>
-      <div class="tableWrap">${rows.length ? `<table><thead><tr><th>Product</th><th class="r">In stock</th><th class="r">Standard price</th><th class="r">Sale price</th><th></th><th class="r">Menu</th></tr></thead><tbody>${body}</tbody></table>`
+      <div class="tableWrap">${rows.length ? `<table><thead><tr><th>Product</th><th class="r">In stock</th><th class="r">Standard price</th><th class="r">Sale price</th><th></th><th class="r">Badge</th><th class="r">Menu</th></tr></thead><tbody>${body}</tbody></table>`
         : `<div class="empty">No products to show${(INV.brands?.[brand.id]?.skus||[]).length ? ' with these filters' : ' yet — waiting for the first sync'}.</div>`}</div>
     </section>`;
   }).join('');
@@ -270,7 +274,12 @@ function changeCount(){
   let n = 0; for (const k of keys) if (saved.promos[k] !== draft.promos[k]) n++;
   const hs = new Set(saved.hide), hd = new Set(draft.hide);
   for (const k of new Set([...hs, ...hd])) if (hs.has(k) !== hd.has(k)) n++;
+  const ns = new Set(saved.new), nd = new Set(draft.new);
+  for (const k of new Set([...ns, ...nd])) if (ns.has(k) !== nd.has(k)) n++;
   return n;
+}
+function isChanged(code){
+  return draft.promos[code] !== saved.promos[code] || draft.hide.includes(code) !== saved.hide.includes(code) || draft.new.includes(code) !== saved.new.includes(code);
 }
 function updateBar(){
   const n = changeCount();
@@ -288,7 +297,7 @@ document.addEventListener('input', e => {
     const sku = findSku(code), sale = draft.promos[code];
     e.target.classList.toggle('bad', sale != null && sku?.listPrice != null && sale >= sku.listPrice);
     tr.querySelector('.off').textContent = pctOff(sku?.listPrice, sale);
-    tr.classList.toggle('changed', sale !== saved.promos[code] || draft.hide.includes(code) !== saved.hide.includes(code));
+    tr.classList.toggle('changed', isChanged(code));
     updateBar();
   }
 });
@@ -298,7 +307,14 @@ document.addEventListener('change', e => {
     const code = tr.dataset.sku;
     draft.hide = draft.hide.filter(x => x !== code); if (e.target.checked) draft.hide.push(code);
     tr.classList.toggle('hidden-row', e.target.checked);
-    tr.classList.toggle('changed', draft.promos[code] !== saved.promos[code] || e.target.checked !== saved.hide.includes(code));
+    tr.classList.toggle('changed', isChanged(code));
+    updateBar();
+  }
+  if (tr && e.target.classList.contains('newBox')){
+    const code = tr.dataset.sku;
+    draft.new = draft.new.filter(x => x !== code); if (e.target.checked) draft.new.push(code);
+    tr.querySelector('.newTag').hidden = !e.target.checked;
+    tr.classList.toggle('changed', isChanged(code));
     updateBar();
   }
 });
@@ -324,7 +340,7 @@ $('#saveBtn').addEventListener('click', async () => {
   try {
     const latest = await readSettings();
     if (latest.sha !== sha) throw Object.assign(new Error('changed'), { status:409 });
-    const out = { _how_to_use: saved._how_to_use || 'Edited from the admin page. promos = sale prices by SKU code; hide = SKU codes hidden from the menu.', ...draft };
+    const out = { _how_to_use: saved._how_to_use || 'Edited from the admin page. promos = sale prices by SKU code; hide = SKU codes hidden from the menu; new = SKU codes marked NEW!.', ...draft };
     const res = await gh(`/repos/${REPO.owner}/${REPO.name}/contents/${FILE}`, { method:'PUT', headers:{ 'Content-Type':'application/json' },
       body: JSON.stringify({ message:`Menu prices updated from admin page (${n} change${n===1?'':'s'})`, content: b64encode(JSON.stringify(out, null, 2) + '\n'), sha, branch: REPO.branch }) });
     sha = res.content.sha; saved = normalizeSettings(out); draft = normalizeSettings(out);
@@ -342,6 +358,7 @@ function toast(text, kind){
 $('#brandFilter').addEventListener('change', e => { filt.brand = e.target.value; render(); });
 let t; $('#search').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { filt.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
 $('#onlySale').addEventListener('change', e => { filt.onlySale = e.target.checked; render(); });
+$('#onlyNew').addEventListener('change', e => { filt.onlyNew = e.target.checked; render(); });
 $('#showOut').addEventListener('change', e => { filt.showOut = e.target.checked; render(); });
 $('#connectBtn').addEventListener('click', () => { const v = $('#tokenInput').value; if (v.trim()) connect(v, $('#remember').checked); });
 $('#tokenInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#connectBtn').click(); });
