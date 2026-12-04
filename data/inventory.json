@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T20:26:12.639Z",
+ "generatedAt": "2026-12-04T20:57:56.041Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:26:13.192Z",
+   "syncedAt": "2026-12-04T20:57:57.620Z",
    "error": null,
    "skus": [
     {
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1837,
+     "availableUnits": 1817,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 1837,
+       "availableUnits": 1817,
        "incomingUnits": 0
       }
      ]
@@ -139,7 +139,7 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2997,
+     "availableUnits": 2977,
      "incomingUnits": 0,
      "batches": [
       {
@@ -151,7 +151,7 @@
       {
        "batchCode": "MCRB-071326-BBK",
        "thc": 81.2,
-       "availableUnits": 130,
+       "availableUnits": 110,
        "incomingUnits": 0
       }
      ]
@@ -169,13 +169,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2057,
+     "availableUnits": 2017,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 2057,
+       "availableUnits": 2017,
        "incomingUnits": 0
       }
      ]
@@ -193,13 +193,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2557,
+     "availableUnits": 2547,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 2557,
+       "availableUnits": 2547,
        "incomingUnits": 0
       }
      ]
@@ -241,13 +241,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1937,
+     "availableUnits": 1927,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PL",
        "thc": 90.07,
-       "availableUnits": 1937,
+       "availableUnits": 1927,
        "incomingUnits": 0
       }
      ]
@@ -289,13 +289,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2157,
+     "availableUnits": 2147,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 2157,
+       "availableUnits": 2147,
        "incomingUnits": 0
       }
      ]
@@ -337,13 +337,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1774,
+     "availableUnits": 1744,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 1767,
+       "availableUnits": 1737,
        "incomingUnits": 0
       },
       {
@@ -367,13 +367,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 777,
+     "availableUnits": 767,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 777,
+       "availableUnits": 767,
        "incomingUnits": 0
       }
      ]
@@ -643,13 +643,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1231,
+     "availableUnits": 1221,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-HB",
        "thc": 79.03,
-       "availableUnits": 1231,
+       "availableUnits": 1221,
        "incomingUnits": 0
       }
      ]
@@ -810,13 +810,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1850,
+     "availableUnits": 1840,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1850,
+       "availableUnits": 1840,
        "incomingUnits": 0
       }
      ]
@@ -1099,7 +1099,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:26:18.247Z",
+   "syncedAt": "2026-12-04T20:58:01.738Z",
    "error": null,
    "skus": [
     {
@@ -5428,7 +5428,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:26:22.426Z",
+   "syncedAt": "2026-12-04T20:58:05.619Z",
    "error": null,
    "skus": [
     {
@@ -6624,7 +6624,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-04T20:26:26.837Z",
+   "syncedAt": "2026-12-04T20:58:10.447Z",
    "error": null,
    "skus": [
     {
