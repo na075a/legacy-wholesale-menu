@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T10:19:59.125Z",
+ "generatedAt": "2026-12-04T17:23:40.002Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-04T10:19:59.775Z",
+   "syncedAt": "2026-12-04T17:23:40.902Z",
    "error": null,
    "skus": [
     {
@@ -1113,7 +1113,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-04T10:20:04.443Z",
+   "syncedAt": "2026-12-04T17:23:45.701Z",
    "error": null,
    "skus": [
     {
@@ -2779,9 +2779,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098871",
+       "thc": 27,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-O43-INF-FLWR-1G-MYLR-10CT",
@@ -2830,13 +2837,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 64,
+     "availableUnits": 80,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098861",
        "thc": 27,
-       "availableUnits": 64,
+       "availableUnits": 80,
        "incomingUnits": 0
       }
      ]
@@ -5400,7 +5407,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-04T10:20:08.451Z",
+   "syncedAt": "2026-12-04T17:23:49.960Z",
    "error": null,
    "skus": [
     {
@@ -6575,7 +6582,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-04T10:20:13.411Z",
+   "syncedAt": "2026-12-04T17:23:54.737Z",
    "error": null,
    "skus": [
     {
@@ -8191,9 +8198,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 32,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "052226-9",
+       "thc": 25.78,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-TV",
