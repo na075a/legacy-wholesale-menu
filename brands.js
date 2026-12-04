@@ -28,7 +28,7 @@ window.MENU_BRANDS = [
       { header:'1g Cartridge', category:'1g Cartridge', sku:/^MB-510/ },
     ] },
 
-  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'coastal-sun.png',
+  { id:'coastal-sun', name:'Coastal Sun', tagline:'Wholesale menu', logo:'coastal-sun.svg',
     colors:{ main:'#E0A458', dark:'#45260F', tint:'#FDF6EC', accent:'#D2553B', promo:'#C2452D' },
     sections:[
       { header:'Sungrown Flower',  category:'7g Infused Flower',         sku:/^SG-.*INF-FLWR-7G/ },
