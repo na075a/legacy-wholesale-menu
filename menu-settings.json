@@ -90,13 +90,13 @@
     "D-AIO-BS-SF",
     "D-AIO-BS-SJ",
     "D-F-3.5-ZT",
-    "D-F-7-AK",
     "D-F-3.5-VG",
-    "D-F-7-TS",
-    "D-FM-14-RF",
     "GH-NMBSNCK-FLWR-14G-MYLR-8CT",
     "D-F-3.5-BS",
-    "MB-AIO-BLC-CA"
+    "MB-AIO-BLC-CA",
+    "HH-IF-3.5G-BN-H-SAMPLE",
+    "HH-IF-3.5G-BO-I",
+    "D-AIO-AK"
   ],
   "new": []
 }
