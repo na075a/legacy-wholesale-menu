@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T15:01:06.867Z",
+ "generatedAt": "2026-12-06T16:01:08.387Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-06T15:01:07.627Z",
+   "syncedAt": "2026-12-06T16:01:08.754Z",
    "error": null,
    "skus": [
     {
@@ -1092,7 +1092,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-06T15:01:12.011Z",
+   "syncedAt": "2026-12-06T16:01:13.348Z",
    "error": null,
    "skus": [
     {
@@ -5539,7 +5539,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-06T15:01:16.222Z",
+   "syncedAt": "2026-12-06T16:01:17.653Z",
    "error": null,
    "skus": [
     {
@@ -6701,7 +6701,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-06T15:01:21.158Z",
+   "syncedAt": "2026-12-06T16:01:22.273Z",
    "error": null,
    "skus": [
     {
