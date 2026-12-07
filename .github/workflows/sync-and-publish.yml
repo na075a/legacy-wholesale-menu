@@ -1,8 +1,10 @@
-# The robot's schedule. GitHub runs this automatically:
-#   - every 2 hours (times below are UTC; 17 */2 = 17 minutes past every 2nd hour)
+# The inventory robot's schedule. It runs:
+#   - every hour, when the Cloudflare timer (legacy-menu-timer) presses "Run workflow"
+#   - every 2 hours from GitHub's own timer, as a backup (times are UTC)
 #   - whenever you press "Run workflow" on the Actions tab
-#   - whenever you save a change to the site files
-# Each run: pull fresh inventory from Nabis -> save it -> republish the website.
+#   - whenever you save a change to the site files (including admin-page saves)
+# Each run: pull fresh inventory from Nabis -> save it to data/inventory.json.
+# Cloudflare sees the saved file and republishes the menu on its own.
 name: Sync Nabis inventory and publish menu
 
 on:
@@ -19,23 +21,20 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: menu-sync
   cancel-in-progress: false
 
 jobs:
-  sync-and-publish:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Get the site files
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -57,17 +56,8 @@ jobs:
           git config user.name "inventory-robot"
           git config user.email "inventory-robot@users.noreply.github.com"
           git add data/inventory.json
-          git diff --cached --quiet || git commit -m "Inventory sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git diff --cached --quiet && exit 0
+          git commit -m "Inventory sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # If someone saved a change while this ran, fold it in before saving
+          git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
           git push
-
-      - name: Prepare website
-        uses: actions/configure-pages@v5
-
-      - name: Package website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-
-      - name: Publish website
-        id: deploy
-        uses: actions/deploy-pages@v4
