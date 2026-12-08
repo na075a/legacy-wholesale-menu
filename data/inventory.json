@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T16:01:05.568Z",
+ "generatedAt": "2026-12-08T17:01:07.928Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-08T16:01:06.443Z",
+   "syncedAt": "2026-12-08T17:01:08.363Z",
    "error": null,
    "skus": [
     {
@@ -1093,7 +1093,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-08T16:01:10.930Z",
+   "syncedAt": "2026-12-08T17:01:12.941Z",
    "error": null,
    "skus": [
     {
@@ -1821,9 +1821,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101836",
+       "thc": 30,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-HB-FLWR-14G-MYLR-8CT",
@@ -1862,9 +1869,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010862",
+       "thc": 28,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CK-14G-MYLR-8CT",
@@ -2305,13 +2319,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 64,
+     "availableUnits": 80,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010862",
        "thc": 28,
-       "availableUnits": 64,
+       "availableUnits": 80,
        "incomingUnits": 0
       }
      ]
@@ -5471,7 +5485,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-08T16:01:15.033Z",
+   "syncedAt": "2026-12-08T17:01:17.165Z",
    "error": null,
    "skus": [
     {
@@ -6619,7 +6633,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-08T16:01:20.032Z",
+   "syncedAt": "2026-12-08T17:01:21.810Z",
    "error": null,
    "skus": [
     {
