@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T19:55:51.182Z",
+ "generatedAt": "2026-12-08T20:01:10.253Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-08T19:55:52.030Z",
+   "syncedAt": "2026-12-08T20:01:10.544Z",
    "error": null,
    "skus": [
     {
@@ -1093,7 +1093,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-08T19:55:56.514Z",
+   "syncedAt": "2026-12-08T20:01:15.030Z",
    "error": null,
    "skus": [
     {
@@ -5457,7 +5457,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-08T19:56:00.635Z",
+   "syncedAt": "2026-12-08T20:01:19.402Z",
    "error": null,
    "skus": [
     {
@@ -6545,9 +6545,16 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": true,
-     "availableUnits": 0,
+     "availableUnits": 3,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "HD050126-GO",
+       "thc": 26.91,
+       "availableUnits": 3,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "HH-BPR-3.5G-7PK-CP-S-SAMPLE",
@@ -6612,7 +6619,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-08T19:56:05.655Z",
+   "syncedAt": "2026-12-08T20:01:23.974Z",
    "error": null,
    "skus": [
     {
