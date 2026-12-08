@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T18:43:29.069Z",
+ "generatedAt": "2026-12-08T19:01:05.208Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-08T18:43:29.943Z",
+   "syncedAt": "2026-12-08T19:01:05.579Z",
    "error": null,
    "skus": [
     {
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1547,
+     "availableUnits": 1537,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 1547,
+       "availableUnits": 1537,
        "incomingUnits": 0
       }
      ]
@@ -1093,7 +1093,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-08T18:43:34.493Z",
+   "syncedAt": "2026-12-08T19:01:10.180Z",
    "error": null,
    "skus": [
     {
@@ -1157,13 +1157,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 48,
+     "availableUnits": 32,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098899",
        "thc": 40,
-       "availableUnits": 48,
+       "availableUnits": 32,
        "incomingUnits": 0
       }
      ]
@@ -1181,16 +1181,9 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098876",
-       "thc": 40,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-BB-FLWR-7G-JAR-16CT",
@@ -1253,13 +1246,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 64,
+     "availableUnits": 32,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
-       "availableUnits": 64,
+       "availableUnits": 32,
        "incomingUnits": 0
       }
      ]
@@ -1277,19 +1270,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 384,
+     "availableUnits": 368,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098896",
        "thc": 24,
        "availableUnits": 368,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000098666",
-       "thc": 29,
-       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1629,13 +1616,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 816,
+     "availableUnits": 784,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098882",
        "thc": 22,
-       "availableUnits": 816,
+       "availableUnits": 784,
        "incomingUnits": 0
       }
      ]
@@ -2012,13 +1999,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 1250,
+     "availableUnits": 1218,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010819",
        "thc": 30,
-       "availableUnits": 1248,
+       "availableUnits": 1216,
        "incomingUnits": 0
       },
       {
@@ -2332,13 +2319,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 80,
+     "availableUnits": 48,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010862",
        "thc": 28,
-       "availableUnits": 80,
+       "availableUnits": 48,
        "incomingUnits": 0
       }
      ]
@@ -5498,7 +5485,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-08T18:43:38.543Z",
+   "syncedAt": "2026-12-08T19:01:14.458Z",
    "error": null,
    "skus": [
     {
@@ -6646,7 +6633,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-08T18:43:43.537Z",
+   "syncedAt": "2026-12-08T19:01:19.101Z",
    "error": null,
    "skus": [
     {
