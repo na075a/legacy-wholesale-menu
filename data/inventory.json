@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T22:01:09.347Z",
+ "generatedAt": "2026-12-08T23:01:04.100Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-08T22:01:09.896Z",
+   "syncedAt": "2026-12-08T23:01:04.902Z",
    "error": null,
    "skus": [
     {
@@ -122,16 +122,9 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 3560,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "MCRB-111126-BLC",
-       "thc": 87.51,
-       "availableUnits": 3560,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "MB-AIO-BBK-CA-BP",
@@ -1093,7 +1086,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-08T22:01:14.421Z",
+   "syncedAt": "2026-12-08T23:01:09.381Z",
    "error": null,
    "skus": [
     {
@@ -5457,7 +5450,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-08T22:01:18.699Z",
+   "syncedAt": "2026-12-08T23:01:13.510Z",
    "error": null,
    "skus": [
     {
@@ -6619,7 +6612,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-08T22:01:23.507Z",
+   "syncedAt": "2026-12-08T23:01:18.519Z",
    "error": null,
    "skus": [
     {
