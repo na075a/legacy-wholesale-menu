@@ -221,16 +221,42 @@ function prep(sku, brand){
   return { ...sku, _display: H.strainName(sku.name), _group: group, _order: sec ? secs.indexOf(sec) : group === 'Other products' ? 900 : 999 };
 }
 
+// Sections marked perBatch in brands.js get one row per batch, keyed "SKU@BATCH".
+// A batch's own setting wins; otherwise it inherits the product-wide one.
+function expand(sku, brand){
+  const sec = H.sectionFor(brand, sku);
+  if (!sec || !sec.perBatch || !(sku.batches || []).length) return [{ ...prep(sku, brand), _key: sku.skuCode }];
+  return sku.batches.map(b => ({ ...prep(sku, brand), _batch: b.batchCode, _key: sku.skuCode + '@' + b.batchCode,
+    availableUnits: b.availableUnits, incomingUnits: b.incomingUnits, _thc: b.thc }));
+}
+const effPromoIn = (set, s) => s._batch && (s._key in set.promos) ? set.promos[s._key] : s._batch ? set.promos[s.skuCode] : set.promos[s._key];
+const effPromo = s => effPromoIn(draft, s);
+const effIn = (list, s) => list.includes(s._key) || (!!s._batch && list.includes(s.skuCode));
+function batchSortKey(code){
+  const m = String(code || '').match(/^\s*(\d{2})(\d{2})(\d{2})-?(\d*)/);
+  return m ? `${m[3]}${m[1]}${m[2]}-${String(m[4] || 0).padStart(3,'0')}` : String(code || '');
+}
+// Before editing one batch, turn a product-wide setting into one per batch, so the other batches keep it
+function splitSku(code){
+  const sku = findSku(code); if (!sku) return;
+  const keys = (sku.batches || []).map(b => code + '@' + b.batchCode);
+  if (code in draft.promos){ const v = draft.promos[code]; for (const k of keys) if (!(k in draft.promos)) draft.promos[k] = v; delete draft.promos[code]; }
+  for (const list of ['hide', 'new']) if (draft[list].includes(code)){
+    draft[list] = draft[list].filter(x => x !== code);
+    for (const k of keys) if (!draft[list].includes(k)) draft[list].push(k);
+  }
+}
+
 function rowsFor(brand){
   const b = INV.brands?.[brand.id]; if (!b) return [];
-  return (b.skus||[]).filter(s => s.active !== false).map(s => prep(s, brand)).filter(s => {
+  return (b.skus||[]).filter(s => s.active !== false).flatMap(s => expand(s, brand)).filter(s => {
     const inStock = (s.availableUnits||0) > 0 || (s.incomingUnits||0) > 0;
-    if (!filt.showOut && !inStock && !(s.skuCode in draft.promos)) return false;
-    if (filt.onlySale && !(s.skuCode in draft.promos)) return false;
-    if (filt.onlyNew && !draft.new.includes(s.skuCode)) return false;
-    if (filt.q){ const hay = (s._display + ' ' + s.name + ' ' + s.skuCode + ' ' + s._group).toLowerCase(); if (!filt.q.split(/\s+/).every(w => hay.includes(w))) return false; }
+    if (!filt.showOut && !inStock && effPromo(s) == null) return false;
+    if (filt.onlySale && effPromo(s) == null) return false;
+    if (filt.onlyNew && !effIn(draft.new, s)) return false;
+    if (filt.q){ const hay = (s._display + ' ' + s.name + ' ' + s.skuCode + ' ' + (s._batch||'') + ' ' + s._group).toLowerCase(); if (!filt.q.split(/\s+/).every(w => hay.includes(w))) return false; }
     return true;
-  }).sort((a,b) => a._order - b._order || a._display.localeCompare(b._display));
+  }).sort((a,b) => a._order - b._order || a._display.localeCompare(b._display) || batchSortKey(a._batch).localeCompare(batchSortKey(b._batch)));
 }
 
 function pctOff(list, sale){ return list && sale != null && sale < list ? Math.round((1 - sale/list) * 100) + '% off' : ''; }
@@ -243,11 +269,11 @@ function render(){
     let body = '', lastCat = null;
     for (const s of rows){
       if (s._group !== lastCat){ lastCat = s._group; body += `<tr class="cat"><td colspan="7">${esc(s._group)}</td></tr>`; }
-      const sale = draft.promos[s.skuCode], hidden = draft.hide.includes(s.skuCode), isNew = draft.new.includes(s.skuCode);
-      const changed = isChanged(s.skuCode);
+      const sale = effPromo(s), hidden = effIn(draft.hide, s), isNew = effIn(draft.new, s);
+      const changed = isChanged(s._key) || (!!s._batch && isChanged(s.skuCode));
       const bad = sale != null && s.listPrice != null && sale >= s.listPrice;
-      body += `<tr data-sku="${esc(s.skuCode)}" class="${changed?'changed':''} ${hidden?'hidden-row':''}">
-        <td><div class="pname">${esc(s._display)}<span class="newTag" ${isNew?'':'hidden'}>NEW!</span></div><div class="sub">${esc(s.skuCode)}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
+      body += `<tr data-sku="${esc(s._key)}" class="${changed?'changed':''} ${hidden?'hidden-row':''}">
+        <td><div class="pname">${esc(s._display)}<span class="newTag" ${isNew?'':'hidden'}>NEW!</span></div><div class="sub">${s._batch ? `<b>Batch ${esc(s._batch)}</b> · ` : ''}${esc(s.skuCode)}${s._batch && s._thc ? ' · THC ' + esc(+s._thc.toFixed(2)) + '%' : ''}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
         <td class="r">${(s.availableUnits||0).toLocaleString()}${s.incomingUnits ? `<div class="sub">+${s.incomingUnits.toLocaleString()} incoming</div>` : ''}</td>
         <td class="r">${money(s.listPrice)}</td>
         <td class="r sale"><input type="number" min="0" step="0.01" inputmode="decimal" class="${bad?'bad':''}" value="${sale ?? ''}" placeholder="—" aria-label="Sale price for ${esc(s._display)}"></td>
@@ -270,12 +296,11 @@ function render(){
 
 // ---- Changes
 function changeCount(){
-  const keys = new Set([...Object.keys(saved.promos), ...Object.keys(draft.promos)]);
-  let n = 0; for (const k of keys) if (saved.promos[k] !== draft.promos[k]) n++;
-  const hs = new Set(saved.hide), hd = new Set(draft.hide);
-  for (const k of new Set([...hs, ...hd])) if (hs.has(k) !== hd.has(k)) n++;
-  const ns = new Set(saved.new), nd = new Set(draft.new);
-  for (const k of new Set([...ns, ...nd])) if (ns.has(k) !== nd.has(k)) n++;
+  // Counts rows (products, or batches) whose sale price, NEW! or Hide differs from what's saved
+  let n = 0;
+  for (const brand of BRANDS) for (const sku of (INV.brands?.[brand.id]?.skus || [])) for (const r of expand(sku, brand)){
+    if (effPromoIn(saved, r) !== effPromoIn(draft, r) || effIn(saved.hide, r) !== effIn(draft.hide, r) || effIn(saved.new, r) !== effIn(draft.new, r)) n++;
+  }
   return n;
 }
 function isChanged(code){
@@ -287,12 +312,13 @@ function updateBar(){
   $('#saveText').textContent = `${n} unsaved change${n===1?'':'s'}` + (demo ? ' (practice mode — saving is off)' : '');
   $('#saveBtn').disabled = demo;
 }
-function findSku(code){ for (const b of Object.values(INV.brands||{})) { const s = (b.skus||[]).find(x => x.skuCode === code); if (s) return s; } return null; }
+function findSku(code){ code = String(code).split('@')[0]; for (const b of Object.values(INV.brands||{})) { const s = (b.skus||[]).find(x => x.skuCode === code); if (s) return s; } return null; }
 
 document.addEventListener('input', e => {
   const tr = e.target.closest('tr[data-sku]');
   if (tr && e.target.type === 'number'){
     const code = tr.dataset.sku, v = e.target.value.trim();
+    if (code.includes('@')) splitSku(code.split('@')[0]);
     if (v === '' || isNaN(Number(v)) || Number(v) <= 0) delete draft.promos[code]; else draft.promos[code] = Math.round(Number(v) * 100) / 100;
     const sku = findSku(code), sale = draft.promos[code];
     e.target.classList.toggle('bad', sale != null && sku?.listPrice != null && sale >= sku.listPrice);
@@ -305,6 +331,7 @@ document.addEventListener('change', e => {
   const tr = e.target.closest('tr[data-sku]');
   if (tr && e.target.classList.contains('hideBox')){
     const code = tr.dataset.sku;
+    if (code.includes('@')) splitSku(code.split('@')[0]);
     draft.hide = draft.hide.filter(x => x !== code); if (e.target.checked) draft.hide.push(code);
     tr.classList.toggle('hidden-row', e.target.checked);
     tr.classList.toggle('changed', isChanged(code));
@@ -312,6 +339,7 @@ document.addEventListener('change', e => {
   }
   if (tr && e.target.classList.contains('newBox')){
     const code = tr.dataset.sku;
+    if (code.includes('@')) splitSku(code.split('@')[0]);
     draft.new = draft.new.filter(x => x !== code); if (e.target.checked) draft.new.push(code);
     tr.querySelector('.newTag').hidden = !e.target.checked;
     tr.classList.toggle('changed', isChanged(code));
@@ -326,10 +354,10 @@ document.addEventListener('click', e => {
   if (e.target.classList.contains('bulkApply')){
     const pct = Number(sec.querySelector('.bulkPct').value);
     if (!(pct > 0 && pct < 100)) { sec.querySelector('.bulkPct').focus(); return; }
-    for (const s of shown) if (s.listPrice) draft.promos[s.skuCode] = Math.round(s.listPrice * (1 - pct/100) * 100) / 100;
+    for (const s of shown) if (s.listPrice){ if (s._batch) splitSku(s.skuCode); draft.promos[s._key] = Math.round(s.listPrice * (1 - pct/100) * 100) / 100; }
     render(); updateBar();
   }
-  if (e.target.classList.contains('bulkClear')){ for (const s of shown) delete draft.promos[s.skuCode]; render(); updateBar(); }
+  if (e.target.classList.contains('bulkClear')){ for (const s of shown){ if (s._batch) splitSku(s.skuCode); delete draft.promos[s._key]; } render(); updateBar(); }
 });
 
 $('#discardBtn').addEventListener('click', () => { draft = normalizeSettings(saved); render(); updateBar(); });

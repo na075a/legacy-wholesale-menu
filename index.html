@@ -173,10 +173,25 @@ const state = { brand:'all', q:'', inStock:false };
 const H = window.MENU_HELPERS;
 
 // Prepare one SKU for display: clean strain name + its menu section
+// Sections marked perBatch in brands.js get one row per batch (key "SKU@BATCH");
+// a batch's own sale price / NEW! / hide wins over the product-wide one.
 function prep(sku, brand){
   const sec = H.sectionFor(brand, sku);
-  const promo = SETTINGS.promos?.[sku.skuCode];
-  return { ...sku, _display: H.strainName(sku.name), _section: sec, _promo: typeof promo === 'number' ? promo : null };
+  const key = sku._batch ? sku.skuCode + '@' + sku._batch : sku.skuCode;
+  const promos = SETTINGS.promos || {};
+  const promo = key in promos ? promos[key] : promos[sku.skuCode];
+  return { ...sku, _key: key, _display: H.strainName(sku.name), _section: sec, _promo: typeof promo === 'number' ? promo : null };
+}
+function expand(sku, brand){
+  const sec = H.sectionFor(brand, sku);
+  if (!sec || !sec.perBatch || !(sku.batches || []).length) return [prep(sku, brand)];
+  return sku.batches.map(b => prep({ ...sku, batches:[b], availableUnits:b.availableUnits, incomingUnits:b.incomingUnits, _batch:b.batchCode }, brand));
+}
+const listHas = (list, s) => (list || []).includes(s.skuCode) || (list || []).includes(s._key);
+// Batch codes look like MMDDYY-N; older batches list first
+function batchSortKey(code){
+  const m = String(code || '').match(/^\s*(\d{2})(\d{2})(\d{2})-?(\d*)/);
+  return m ? `${m[3]}${m[1]}${m[2]}-${String(m[4] || 0).padStart(3,'0')}` : String(code || '');
 }
 
 function visible(s){
@@ -184,7 +199,7 @@ function visible(s){
   if (HIDE_SAMPLES && s.isSample) return false;
   if (window.MENU_EXCLUDE && window.MENU_EXCLUDE.test(s.skuCode)) return false;
   if (s.listPrice != null && s.listPrice < MIN_PRICE) return false;
-  if ((SETTINGS.hide||[]).includes(s.skuCode)) return false;
+  if (listHas(SETTINGS.hide, s)) return false;
   if (!s.batches || !s.batches.length) return false;
   if (state.inStock && !(s.availableUnits > 0)) return false;
   if (state.q){
@@ -204,7 +219,8 @@ function qtyText(avail, inc){
   return `Qty 0${inc>0 ? ` · ${fmtN(inc)} incoming` : ''}`;
 }
 const strainPill = t => t ? `<span class="pill" style="--sc:${STRAIN_COLORS[t]||'#9CA3AF'}">${esc(t)}</span>` : '<span></span>';
-const byStrain = (a,b) => (STRAIN_ORDER.indexOf(a.strainType||'') - STRAIN_ORDER.indexOf(b.strainType||'')) || a._display.localeCompare(b._display);
+const byStrain = (a,b) => (STRAIN_ORDER.indexOf(a.strainType||'') - STRAIN_ORDER.indexOf(b.strainType||'')) || a._display.localeCompare(b._display)
+  || batchSortKey(a._batch).localeCompare(batchSortKey(b._batch));
 
 // Total THC: from batches that are in stock (or incoming if none are); shows a range if batches differ
 function thcText(s){
@@ -217,9 +233,9 @@ function thcText(s){
 
 function rowsHTML(skus){
   return skus.sort(byStrain).map(s => {
-    const sub = [s.skuCode, s.casePackSize ? `case of ${s.casePackSize}` : '', thcText(s)].filter(Boolean).join(' · ');
+    const sub = [s._batch ? `Batch ${s._batch}` : s.skuCode, s.casePackSize ? `case of ${s.casePackSize}` : '', thcText(s)].filter(Boolean).join(' · ');
     return `<div class="row">
-      <div><div class="pname">${esc(s._display)}${(SETTINGS.new||[]).includes(s.skuCode) ? '<span class="newTag">NEW!</span>' : ''}</div><div class="sub">${esc(sub)}</div></div>
+      <div><div class="pname">${esc(s._display)}${listHas(SETTINGS.new, s) ? '<span class="newTag">NEW!</span>' : ''}</div><div class="sub">${esc(sub)}</div></div>
       ${strainPill(s.strainType)}
       <div class="qty">${qtyText(s.availableUnits, s.incomingUnits)}</div>
       ${priceHTML(s)}
@@ -230,7 +246,7 @@ function rowsHTML(skus){
 function renderBrand(brand){
   const b = DATA.brands?.[brand.id] || { skus:[], status:'missing' };
   const c = brand.colors;
-  const all = (b.skus||[]).map(s => prep(s, brand));
+  const all = (b.skus||[]).flatMap(s => expand(s, brand));
   const shown = all.filter(visible);
   const promoCount = shown.filter(s => s._promo!=null).length;
 

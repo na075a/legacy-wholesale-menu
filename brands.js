@@ -14,6 +14,9 @@
         category = the smaller label under it (e.g. "7g Jar")
         sku      = which SKU codes belong there. ^ means "starts with",
                    .* means "anything in between", \. is a dot.
+        perBatch = (optional) true lists every batch as its own row, showing the
+                   batch number instead of the SKU code. Each batch can then have
+                   its own sale price, NEW! marker and Hide in the admin page.
      A product goes in the FIRST section it matches. Products that match no
      section show at the bottom of the brand under "Other products".
    The order of brands here is the order they appear on the page.
@@ -56,10 +59,10 @@ window.MENU_BRANDS = [
     sections:[
       { header:'1 Gram All-In-Ones (AIOs) - Single-Strain Liquid Diamonds',
         category:'1 Gram All-In-Ones (AIOs) - Single-Strain Liquid Diamonds', sku:/^D-AIO-(?!BS-)/ },
-      { header:'Flower', category:'3.5g Flower', sku:/^D-F-3\.5-/ },
-      { header:'Flower', category:'7g Flower',   sku:/^D-F-7-/ },
-      { header:'Flower', category:'14g Flower',  sku:/^D-F-14-/ },
-      { header:'Flower', category:'14g Minis',   sku:/^D-FM-14-/ },
+      { header:'Flower', category:'3.5g Flower', sku:/^D-F-3\.5-/, perBatch:true },
+      { header:'Flower', category:'7g Flower',   sku:/^D-F-7-/, perBatch:true },
+      { header:'Flower', category:'14g Flower',  sku:/^D-F-14-/, perBatch:true },
+      { header:'Flower', category:'14g Minis',   sku:/^D-FM-14-/, perBatch:true },
     ] },
 ];
 
