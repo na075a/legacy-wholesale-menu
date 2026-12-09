@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T01:01:04.964Z",
+ "generatedAt": "2026-12-09T02:01:04.898Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-09T01:01:05.463Z",
+   "syncedAt": "2026-12-09T02:01:05.211Z",
    "error": null,
    "skus": [
     {
@@ -1086,7 +1086,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-09T01:01:10.056Z",
+   "syncedAt": "2026-12-09T02:01:09.827Z",
    "error": null,
    "skus": [
     {
@@ -5443,7 +5443,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-09T01:01:14.236Z",
+   "syncedAt": "2026-12-09T02:01:14.167Z",
    "error": null,
    "skus": [
     {
@@ -6605,7 +6605,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-09T01:01:19.050Z",
+   "syncedAt": "2026-12-09T02:01:18.885Z",
    "error": null,
    "skus": [
     {
@@ -6801,13 +6801,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 910,
+     "availableUnits": 878,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 910,
+       "availableUnits": 878,
        "incomingUnits": 0
       }
      ]
@@ -7394,13 +7394,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 287,
+     "availableUnits": 255,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-8",
        "thc": 35.49,
-       "availableUnits": 270,
+       "availableUnits": 238,
        "incomingUnits": 0
       },
       {
@@ -7580,13 +7580,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 222,
+     "availableUnits": 158,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-18",
        "thc": 35.24,
-       "availableUnits": 157,
+       "availableUnits": 93,
        "incomingUnits": 0
       },
       {
