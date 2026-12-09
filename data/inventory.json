@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T14:01:13.338Z",
+ "generatedAt": "2026-12-09T15:01:06.484Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-09T14:01:13.573Z",
+   "syncedAt": "2026-12-09T15:01:06.845Z",
    "error": null,
    "skus": [
     {
@@ -1080,7 +1080,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-09T14:01:18.154Z",
+   "syncedAt": "2026-12-09T15:01:11.416Z",
    "error": null,
    "skus": [
     {
@@ -1226,13 +1226,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 80,
+     "availableUnits": 128,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
-       "availableUnits": 80,
+       "availableUnits": 128,
        "incomingUnits": 0
       }
      ]
@@ -1322,9 +1322,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011005",
+       "thc": 27,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CPK-INF-PR-0.75G-2PK-1.5G",
@@ -5437,7 +5444,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-09T14:01:22.488Z",
+   "syncedAt": "2026-12-09T15:01:15.761Z",
    "error": null,
    "skus": [
     {
@@ -6544,7 +6551,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-09T14:01:27.095Z",
+   "syncedAt": "2026-12-09T15:01:20.341Z",
    "error": null,
    "skus": [
     {
@@ -7853,16 +7860,9 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 10,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "102826-3",
-       "thc": 31.29,
-       "availableUnits": 10,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-F-3.5-LL",
