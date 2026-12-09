@@ -20,8 +20,6 @@
     "D-F-3.5-GMOZ": 10,
     "D-F-3.5-MK": 9,
     "D-F-3.5-OR": 9,
-    "D-F-3.5-VG": 10,
-    "D-F-3.5-WR": 10,
     "D-F-3.5-ZT": 10,
     "D-F-7-MK": 17.33,
     "D-F-14-AK": 35,
@@ -92,7 +90,9 @@
     "D-F-14-CJ@111226-20": 35,
     "D-F-7-TV@100926-1": 19.25,
     "D-FM-14-ZT@102826-5": 22.4,
-    "D-FM-14-ZT@110825-24": 22.4
+    "D-FM-14-ZT@110825-24": 22.4,
+    "D-F-3.5-WR@102826-7": 10,
+    "D-F-3.5-VG@11326-2": 10
   },
   "hide": [
     "EXAMPLE-SKU-TO-HIDE",
@@ -126,22 +126,21 @@
     "D-AIO-BS-SF",
     "D-AIO-BS-SJ",
     "D-F-3.5-ZT",
-    "D-F-3.5-VG",
     "GH-NMBSNCK-FLWR-14G-MYLR-8CT",
     "D-F-3.5-BS",
     "MB-AIO-BLC-CA",
     "HH-IF-3.5G-BN-H-SAMPLE",
     "HH-IF-3.5G-BO-I",
-    "D-AIO-AK",
     "MB-510-C-BS-CA",
     "D-F-1-GMOZ",
     "D-F-3.5-AK@100926-4",
     "D-F-3.5-TS@020126-11",
-    "D-F-7-AK@100926-4",
-    "D-F-7-TV@100926-1",
-    "D-F-7-TS@090926-7",
-    "D-FM-14-ZT@102826-5",
-    "GH-GMO-FLWR-1G-MYLR-10CT"
+    "GH-GMO-FLWR-1G-MYLR-10CT",
+    "MB-DUAL-CK-TT-CA",
+    "MB-DUAL-SP-LJ-CA",
+    "HH-IF-3.5G-GO-H-SAMPLE",
+    "D-F-3.5-WR@102826-7",
+    "D-F-3.5-BAZ@022626-5"
   ],
   "new": [
     "SG-PYABMB-FLWR-28G-MYLR-8CT",
