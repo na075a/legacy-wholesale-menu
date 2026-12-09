@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T06:01:03.462Z",
+ "generatedAt": "2026-12-09T07:01:11.275Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-09T06:01:04.136Z",
+   "syncedAt": "2026-12-09T07:01:11.653Z",
    "error": null,
    "skus": [
     {
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1517,
+     "availableUnits": 1487,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 1517,
+       "availableUnits": 1487,
        "incomingUnits": 0
       }
      ]
@@ -92,13 +92,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1917,
+     "availableUnits": 1907,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1917,
+       "availableUnits": 1907,
        "incomingUnits": 0
       }
      ]
@@ -133,13 +133,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2717,
+     "availableUnits": 2697,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBK",
        "thc": 87.01,
-       "availableUnits": 2717,
+       "availableUnits": 2697,
        "incomingUnits": 0
       }
      ]
@@ -157,13 +157,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1507,
+     "availableUnits": 1477,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 1507,
+       "availableUnits": 1477,
        "incomingUnits": 0
       }
      ]
@@ -181,13 +181,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2227,
+     "availableUnits": 2197,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 2227,
+       "availableUnits": 2197,
        "incomingUnits": 0
       }
      ]
@@ -277,13 +277,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1837,
+     "availableUnits": 1817,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 1837,
+       "availableUnits": 1817,
        "incomingUnits": 0
       }
      ]
@@ -355,13 +355,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 617,
+     "availableUnits": 597,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 617,
+       "availableUnits": 597,
        "incomingUnits": 0
       }
      ]
@@ -463,13 +463,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1720,
+     "availableUnits": 1700,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-092526-LU",
        "thc": 74.75,
-       "availableUnits": 1720,
+       "availableUnits": 1700,
        "incomingUnits": 0
       }
      ]
@@ -1080,7 +1080,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-09T06:01:08.630Z",
+   "syncedAt": "2026-12-09T07:01:16.264Z",
    "error": null,
    "skus": [
     {
@@ -5437,7 +5437,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-09T06:01:12.812Z",
+   "syncedAt": "2026-12-09T07:01:20.507Z",
    "error": null,
    "skus": [
     {
@@ -5638,19 +5638,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 230,
+     "availableUnits": 210,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "BPR7-210926-BO",
        "thc": 31.76,
        "availableUnits": 210,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "BPR7-020726-BO",
-       "thc": 35.49,
-       "availableUnits": 20,
        "incomingUnits": 0
       }
      ]
@@ -5788,13 +5782,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": true,
-     "availableUnits": 9,
+     "availableUnits": 4,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "GD110926-LN",
        "thc": 21.65,
-       "availableUnits": 9,
+       "availableUnits": 4,
        "incomingUnits": 0
       }
      ]
@@ -6254,16 +6248,9 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 10,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "BPR7-020726-BFOG",
-       "thc": 34.17,
-       "availableUnits": 10,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "HH-BPR-7G-14PK-BS-H",
@@ -6343,16 +6330,9 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": true,
-     "availableUnits": 9,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "HD260226-BR",
-       "thc": 29.71,
-       "availableUnits": 9,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "HH-IF-3.5G-BR-I",
@@ -6384,16 +6364,9 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": true,
-     "availableUnits": 3,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "HD170226-LCZ",
-       "thc": 34.38,
-       "availableUnits": 3,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "HH-IF-3.5G-CB-H-SAMPLE",
@@ -6408,16 +6381,9 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": true,
-     "availableUnits": 8,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "GD180226-CB",
-       "thc": 28.98,
-       "availableUnits": 8,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "HH-SPR-1G-CB-H-SAMPLE",
@@ -6578,7 +6544,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-09T06:01:17.718Z",
+   "syncedAt": "2026-12-09T07:01:25.101Z",
    "error": null,
    "skus": [
     {
@@ -8453,13 +8419,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 29,
+     "availableUnits": 14,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "062626-6",
        "thc": 80.7,
-       "availableUnits": 29,
+       "availableUnits": 14,
        "incomingUnits": 0
       }
      ]
@@ -8542,13 +8508,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 10,
+     "availableUnits": 5,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "062626-2",
        "thc": 79.89,
-       "availableUnits": 10,
+       "availableUnits": 5,
        "incomingUnits": 0
       }
      ]
