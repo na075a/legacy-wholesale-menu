@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T02:01:04.898Z",
+ "generatedAt": "2026-12-09T03:01:06.158Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-09T02:01:05.211Z",
+   "syncedAt": "2026-12-09T03:01:06.754Z",
    "error": null,
    "skus": [
     {
@@ -1086,7 +1086,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-09T02:01:09.827Z",
+   "syncedAt": "2026-12-09T03:01:11.284Z",
    "error": null,
    "skus": [
     {
@@ -5443,7 +5443,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-09T02:01:14.167Z",
+   "syncedAt": "2026-12-09T03:01:15.480Z",
    "error": null,
    "skus": [
     {
@@ -6605,7 +6605,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-09T02:01:18.885Z",
+   "syncedAt": "2026-12-09T03:01:20.356Z",
    "error": null,
    "skus": [
     {
@@ -6801,13 +6801,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 878,
+     "availableUnits": 814,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 878,
+       "availableUnits": 814,
        "incomingUnits": 0
       }
      ]
@@ -7017,13 +7017,13 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 456,
+     "availableUnits": 424,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-17",
        "thc": 31.25,
-       "availableUnits": 256,
+       "availableUnits": 224,
        "incomingUnits": 0
       },
       {
@@ -7221,13 +7221,13 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 320,
+     "availableUnits": 288,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-7",
        "thc": 32.43,
-       "availableUnits": 320,
+       "availableUnits": 288,
        "incomingUnits": 0
       }
      ]
@@ -7340,13 +7340,13 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 304,
+     "availableUnits": 272,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 304,
+       "availableUnits": 272,
        "incomingUnits": 0
       }
      ]
@@ -7394,13 +7394,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 255,
+     "availableUnits": 191,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-8",
        "thc": 35.49,
-       "availableUnits": 238,
+       "availableUnits": 174,
        "incomingUnits": 0
       },
       {
