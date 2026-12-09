@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T22:01:04.998Z",
+ "generatedAt": "2026-12-09T23:01:06.251Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-09T22:01:05.735Z",
+   "syncedAt": "2026-12-09T23:01:06.927Z",
    "error": null,
    "skus": [
     {
@@ -1087,7 +1087,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-09T22:01:10.200Z",
+   "syncedAt": "2026-12-09T23:01:11.467Z",
    "error": null,
    "skus": [
     {
@@ -1151,9 +1151,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 32,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098899",
+       "thc": 40,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-GEL-INF-FLWR-7G-JAR-16CT",
@@ -1418,13 +1425,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 512,
+     "availableUnits": 544,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098881",
        "thc": 24,
-       "availableUnits": 512,
+       "availableUnits": 544,
        "incomingUnits": 0
       }
      ]
@@ -1466,13 +1473,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 296,
+     "availableUnits": 304,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010770",
        "thc": 26,
-       "availableUnits": 296,
+       "availableUnits": 304,
        "incomingUnits": 0
       }
      ]
@@ -1555,13 +1562,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 144,
+     "availableUnits": 172,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010867",
        "thc": 28,
-       "availableUnits": 144,
+       "availableUnits": 172,
        "incomingUnits": 0
       }
      ]
@@ -1777,13 +1784,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 952,
+     "availableUnits": 960,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010983",
        "thc": 28.5,
-       "availableUnits": 952,
+       "availableUnits": 960,
        "incomingUnits": 0
       }
      ]
@@ -1818,13 +1825,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 648,
+     "availableUnits": 664,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010813",
        "thc": 28,
-       "availableUnits": 648,
+       "availableUnits": 664,
        "incomingUnits": 0
       }
      ]
@@ -1859,13 +1866,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 232,
+     "availableUnits": 248,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010875",
        "thc": 29,
-       "availableUnits": 232,
+       "availableUnits": 248,
        "incomingUnits": 0
       }
      ]
@@ -1883,13 +1890,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 440,
+     "availableUnits": 420,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098880",
        "thc": 41,
-       "availableUnits": 440,
+       "availableUnits": 420,
        "incomingUnits": 0
       }
      ]
@@ -1965,13 +1972,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 1122,
+     "availableUnits": 1146,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010819",
        "thc": 30,
-       "availableUnits": 1120,
+       "availableUnits": 1144,
        "incomingUnits": 0
       },
       {
@@ -1995,13 +2002,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 384,
+     "availableUnits": 394,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101377",
        "thc": 29,
-       "availableUnits": 384,
+       "availableUnits": 394,
        "incomingUnits": 0
       }
      ]
@@ -2772,13 +2779,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 128,
+     "availableUnits": 160,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101318",
        "thc": 29,
-       "availableUnits": 128,
+       "availableUnits": 160,
        "incomingUnits": 0
       }
      ]
@@ -5444,7 +5451,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-09T22:01:14.350Z",
+   "syncedAt": "2026-12-09T23:01:15.625Z",
    "error": null,
    "skus": [
     {
@@ -6094,13 +6101,13 @@
      "listPrice": 4.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 425,
+     "availableUnits": 450,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "SPR-230626-BO",
        "thc": 30.08,
-       "availableUnits": 425,
+       "availableUnits": 450,
        "incomingUnits": 0
       }
      ]
@@ -6142,13 +6149,13 @@
      "listPrice": 4.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 25,
+     "availableUnits": 50,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "SPR-230626-F1",
        "thc": 35.88,
-       "availableUnits": 25,
+       "availableUnits": 50,
        "incomingUnits": 0
       }
      ]
@@ -6190,13 +6197,13 @@
      "listPrice": 4.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 250,
+     "availableUnits": 275,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "SPR-030726-MC",
        "thc": 29.04,
-       "availableUnits": 250,
+       "availableUnits": 275,
        "incomingUnits": 0
       }
      ]
@@ -6551,7 +6558,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-09T22:01:19.260Z",
+   "syncedAt": "2026-12-09T23:01:22.084Z",
    "error": null,
    "skus": [
     {
