@@ -1,18 +1,35 @@
 {
- "generatedAt": "2026-12-11T17:01:03.390Z",
+ "generatedAt": "2026-12-11T17:46:57.052Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-11T17:01:04.032Z",
+   "syncedAt": "2026-12-11T17:46:57.353Z",
    "error": null,
    "skus": [
     {
+     "skuCode": "MB-AIO-LPC-CA",
+     "name": "MicroBar AIO 1G Lemon Pound Cake - Sativa",
+     "category": "DISPOSABLE",
+     "inventoryClass": "VAPE",
+     "unit": "unit",
+     "productLine": "AIO 1g",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 1,
+     "listPrice": 15,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
      "skuCode": "MB-AIO-BBS-CA-BP",
      "name": "MicroBar AIO 1G Blackberry Slush - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Sativa",
      "strainName": "",
@@ -34,7 +51,7 @@
     {
      "skuCode": "MB-AIO-WM-CA-BP",
      "name": "MicroBar AIO 1G Watermelon Mimosa - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -44,13 +61,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1007,
+     "availableUnits": 1017,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 1007,
+       "availableUnits": 1017,
        "incomingUnits": 0
       }
      ]
@@ -58,7 +75,7 @@
     {
      "skuCode": "MB-AIO-POG-CA-BP",
      "name": "MicroBar AIO 1G POG - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -88,7 +105,7 @@
     {
      "skuCode": "MB-AIO-PE-CA-BP",
      "name": "MicroBar AIO 1G Pineapple Express - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -98,37 +115,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1697,
+     "availableUnits": 1707,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1697,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "MB-AIO-BLC-CA",
-     "name": "MicroBar AIO 1G Blue Lagoon Crush - Sativa",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO",
-     "productLine": "AIO 1g",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 15,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 10,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "MCRB-111126-BLC",
-       "thc": 87.51,
-       "availableUnits": 10,
+       "availableUnits": 1707,
        "incomingUnits": 0
       }
      ]
@@ -136,7 +129,7 @@
     {
      "skuCode": "MB-AIO-BBK-CA-BP",
      "name": "MicroBar AIO 1G Blueberry Kush - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -146,13 +139,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2587,
+     "availableUnits": 2597,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBK",
        "thc": 87.01,
-       "availableUnits": 2587,
+       "availableUnits": 2597,
        "incomingUnits": 0
       }
      ]
@@ -160,7 +153,7 @@
     {
      "skuCode": "MB-AIO-SM-CA-BP",
      "name": "MicroBar AIO 1G Strawberry Mochi - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -184,7 +177,7 @@
     {
      "skuCode": "MB-AIO-SF-CA-BP",
      "name": "MicroBar AIO 1G Strawberry Fields - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -208,7 +201,7 @@
     {
      "skuCode": "MB-AIO-PP-CA",
      "name": "MicroBar AIO 1G Prickly Pear - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -232,7 +225,7 @@
     {
      "skuCode": "MB-AIO-PL-CA",
      "name": "MicroBar AIO 1G Pink Lychee - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -256,7 +249,7 @@
     {
      "skuCode": "MB-AIO-MB-CA-BP",
      "name": "MicroBar AIO 1G Melon Bar - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -280,7 +273,7 @@
     {
      "skuCode": "MB-AIO-HOG-CA",
      "name": "MicroBar AIO 1G Horchata OG - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -304,7 +297,7 @@
     {
      "skuCode": "MB-AIO-WR-CA-BP",
      "name": "MicroBar AIO 1G White Razz - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -328,7 +321,7 @@
     {
      "skuCode": "MB-AIO-BHP-CA-BP",
      "name": "MicroBar AIO 1G Blue Hawaiian Punch - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -338,13 +331,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 994,
+     "availableUnits": 1004,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 987,
+       "availableUnits": 997,
        "incomingUnits": 0
       },
       {
@@ -358,7 +351,7 @@
     {
      "skuCode": "MB-AIO-PD-CA-BP",
      "name": "MicroBar AIO 1G Peach Driver - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -382,7 +375,7 @@
     {
      "skuCode": "MB-AIO-MS-CA-BP",
      "name": "MicroBar AIO 1G Mango Sunset - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -412,7 +405,7 @@
     {
      "skuCode": "MB-AIO-GDF-CA-BP",
      "name": "MicroBar AIO 1G Golden Dragon Fruit - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -422,13 +415,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 246,
+     "availableUnits": 296,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-GDF",
        "thc": 90.56,
-       "availableUnits": 246,
+       "availableUnits": 296,
        "incomingUnits": 0
       }
      ]
@@ -436,7 +429,7 @@
     {
      "skuCode": "MB-AIO-CLS-CA-BP",
      "name": "MicroBar AIO 1G Cherry Limeade Slush - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -446,13 +439,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 8,
+     "availableUnits": 18,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-CLS",
        "thc": 89.64,
-       "availableUnits": 7,
+       "availableUnits": 17,
        "incomingUnits": 0
       },
       {
@@ -466,7 +459,7 @@
     {
      "skuCode": "MB-AIO-LIVE-LU-CA",
      "name": "Micro Bar Live - Lemon Up 1G AIO - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -476,13 +469,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1690,
+     "availableUnits": 1710,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-092526-LU",
        "thc": 74.75,
-       "availableUnits": 1690,
+       "availableUnits": 1710,
        "incomingUnits": 0
       }
      ]
@@ -490,7 +483,7 @@
     {
      "skuCode": "MB-AIO-LIVE-BD-CA",
      "name": "MicroBar Live Blue Dream 1G AIO - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -500,13 +493,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 157,
+     "availableUnits": 177,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-BD",
        "thc": 77.22,
-       "availableUnits": 157,
+       "availableUnits": 177,
        "incomingUnits": 0
       }
      ]
@@ -514,7 +507,7 @@
     {
      "skuCode": "MB-AIO-LIVE-IG-CA",
      "name": "Micro Bar Live - Island Girl 1G AIO - Sativa",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -538,7 +531,7 @@
     {
      "skuCode": "MB-AIO-LIVE-LIOG-CA",
      "name": "Micro Bar Live - Lime OG 1G AIO - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -562,7 +555,7 @@
     {
      "skuCode": "MB-AIO-LIVE-OGKB-CA",
      "name": "Micro Bar Live - OGKB 1G AIO - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -586,7 +579,7 @@
     {
      "skuCode": "MB-AIO-LIVE-LAOG-CA",
      "name": "Micro Bar Live - Larry OG 1G AIO - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -610,7 +603,7 @@
     {
      "skuCode": "MB-AIO-LIVE-CS-TC-CA",
      "name": "Micro Bar x Coastal Sun - Tropicana Cookies Live 1G AIO - SATIVA",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -634,7 +627,7 @@
     {
      "skuCode": "MB-AIO-LIVE-CS-HB-CA",
      "name": "Micro Bar x Coastal Sun - Hash Burger Live 1G AIO - HYBRID",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
@@ -644,33 +637,16 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1091,
+     "availableUnits": 1101,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-HB",
        "thc": 79.03,
-       "availableUnits": 1091,
+       "availableUnits": 1101,
        "incomingUnits": 0
       }
      ]
-    },
-    {
-     "skuCode": "MB-AIO-LIVE-CS-SM-CA",
-     "name": "Micro Bar x Coastal Sun - Strawnana MAC Live 1G AIO - Indica",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO LIVE",
-     "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 18.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
     },
     {
      "skuCode": "MB-510-C-WP-CA",
@@ -685,13 +661,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1570,
+     "availableUnits": 1580,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-WP",
        "thc": 83.4,
-       "availableUnits": 1570,
+       "availableUnits": 1580,
        "incomingUnits": 0
       }
      ]
@@ -709,13 +685,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1547,
+     "availableUnits": 1557,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-SM",
        "thc": 84.2,
-       "availableUnits": 1547,
+       "availableUnits": 1557,
        "incomingUnits": 0
       }
      ]
@@ -733,13 +709,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1560,
+     "availableUnits": 1570,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-PB",
        "thc": 85.2,
-       "availableUnits": 1560,
+       "availableUnits": 1570,
        "incomingUnits": 0
       }
      ]
@@ -777,7 +753,7 @@
     {
      "skuCode": "MB-AIO-SB-CA",
      "name": "MicroBar AIO 1G Super Bubble - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -794,7 +770,7 @@
     {
      "skuCode": "MB-AIO-RP-CA-BP",
      "name": "Microbar AIO 1G Rocket Popz - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -804,37 +780,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1510,
+     "availableUnits": 1521,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1510,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "MB-DUAL-CK-TT-CA",
-     "name": "Microbar Dual - Cactus Kooler / Tropic Thunder - 1G AIO",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO DUAL",
-     "productLine": "AIO 1g",
-     "strainType": "Other",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 21.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 1,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "MCBD-081426-TTCK",
-       "thc": 85.4,
-       "availableUnits": 1,
+       "availableUnits": 1521,
        "incomingUnits": 0
       }
      ]
@@ -842,7 +794,7 @@
     {
      "skuCode": "MB-DUAL-PP-VO-CA",
      "name": "Microbar Dual - Pink Paloma / Valencia Orange - 1G AIO",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO DUAL",
      "productLine": "AIO 1g",
@@ -852,13 +804,13 @@
      "listPrice": 21.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 15,
+     "availableUnits": 25,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCBD-081426-PPVO",
        "thc": 85.8,
-       "availableUnits": 15,
+       "availableUnits": 25,
        "incomingUnits": 0
       }
      ]
@@ -866,7 +818,7 @@
     {
      "skuCode": "MB-DUAL-SP-LJ-CA",
      "name": "Microbar Dual - Azn Pear / Lychee Jelly - 1G AIO",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO DUAL",
      "productLine": "AIO 1g",
@@ -890,7 +842,7 @@
     {
      "skuCode": "MB-AIO-ZT-CA-BP",
      "name": "MicroBar AIO 1G Zhirley Temple - Hybrid",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -900,13 +852,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 210,
+     "availableUnits": 220,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-071326-ZT",
        "thc": 77.7,
-       "availableUnits": 210,
+       "availableUnits": 220,
        "incomingUnits": 0
       }
      ]
@@ -914,7 +866,7 @@
     {
      "skuCode": "MB-AIO-WG-CA-BP",
      "name": "MicroBar AIO 1G White Grapez - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
@@ -936,91 +888,6 @@
      ]
     },
     {
-     "skuCode": "MB-AIO-LIVE-FOOG-CA",
-     "name": "MicroBar Live - Face Off Og 1G AIO - INDICA",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO LIVE",
-     "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 18.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "MB-AIO-LIVE-SF43-CA",
-     "name": "MicroBar Live - Sci-Fi 43 1G AIO - SATIVA",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO LIVE",
-     "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 18.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "MB-AIO-LIVE-GG4-CA",
-     "name": "MicroBar Live - GG4 1G AIO - HYBRID",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO LIVE",
-     "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 18.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "MB-AIO-LIVE-SB-CA",
-     "name": "MicroBar Live - Super Boof 1G AIO - HYBRID",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO LIVE",
-     "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 18.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "MB-510-C-GD-CA",
-     "name": "Microcart Guava Diesel 1g 510 Cart - Sativa",
-     "category": "CARTRIDGE",
-     "inventoryClass": "VAPE",
-     "unit": "1g 510 Cart",
-     "productLine": "510 Cart 1g",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 10,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "MB-510-C-BS-CA",
      "name": "Microcart Blackberry Slush 1g 510 Cart - Sativa",
      "category": "CARTRIDGE",
@@ -1033,59 +900,25 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 5,
+     "availableUnits": 45,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-013026-BBS",
        "thc": 88.45,
-       "availableUnits": 5,
+       "availableUnits": 45,
        "incomingUnits": 0
       }
      ]
     },
     {
-     "skuCode": "MB-510-C-MB-CA",
-     "name": "Microcart Melon Bar 1g 510 Cart - Sativa",
-     "category": "CARTRIDGE",
-     "inventoryClass": "VAPE",
-     "unit": "1g 510 Cart",
-     "productLine": "510 Cart 1g",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 10,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "MB-AIO-RPZ-CA",
      "name": "MicroBar AIO 1G Rocket Popz - Indica",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
      "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 15,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "MB-AIO-LD-CA",
-     "name": "Microbar AIO 1G Lemon Diesel",
-     "category": "ALL-IN-ONE",
-     "inventoryClass": "VAPE",
-     "unit": "1g AIO",
-     "productLine": "",
-     "strainType": "Sativa",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
@@ -1100,9 +933,357 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-11T17:01:08.539Z",
+   "syncedAt": "2026-12-11T17:46:58.446Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "SG-TRPCKS-PR-0.5G-14PK-7G-16CT",
+     "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cookies 14pk 7g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "unit",
+     "productLine": "14PK",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 18,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-SRNT-PR-0.35G-10PK-3.5G-16CT",
+     "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Hybrid Super Runtz 10pk 3.5g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "unit",
+     "productLine": "10PK",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-CK-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Chem Kardashian (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 32,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010867",
+       "thc": 28,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "SG-KLJ-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Sativa Key Lime Jack (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-HCH-FLWR-14G-MYLR",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Hooch (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-KAP-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Hybrid Kap OG (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-DBLRNT-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Double Runtz (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-RV-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Ruby Violet (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-TGMO-FLWR-28G-MYLR-SB34",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Triangle GMO SB34 Donation",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "SB34",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 1,
+     "listPrice": 0.01,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-CK-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Chem Kardashian (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 240,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010875",
+       "thc": 29,
+       "availableUnits": 240,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "SG-OAS-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Oasis (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "28G",
+     "productLine": "28G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 16,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010989",
+       "thc": 28,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-BNJ-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Banjo (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 72,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011012",
+       "thc": 29,
+       "availableUnits": 72,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-PM-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica Pack Mule (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 80,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101380",
+       "thc": 28,
+       "availableUnits": 80,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-PM-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Pack Mule (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica GMO Garlic Cookies (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 824,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010983",
+       "thc": 28.5,
+       "availableUnits": 824,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-NMBSNCK-FLWR-14G-MYLR-SB34",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Nimbus Snacks SB34",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 0.01,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-GMO-FLWR-3.5G-JAR-SB34",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica GMO Garlic Cookies SB34",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 1,
+     "listPrice": 0.01,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-TRPCHRY-FLWR-28G-MYLR-SB34",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Sativa Tropicana Cherry SB34",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "SB34",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 1,
+     "listPrice": 0.01,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
     {
      "skuCode": "SG-PYABMB-FLWR-28G-MYLR-8CT",
      "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Papaya Bomb (8ct)",
@@ -1203,30 +1384,6 @@
      "batches": []
     },
     {
-     "skuCode": "GH-BNJ-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Banjo (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 72,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011012",
-       "thc": 29,
-       "availableUnits": 72,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
      "skuCode": "GH-BNJ-FLWR-3.5G-JAR-16CT",
      "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Banjo (16ct)",
      "category": "WHOLE_FLOWER",
@@ -1239,13 +1396,19 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 48,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
        "availableUnits": 32,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000102004",
+       "thc": 28,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1335,15 +1498,22 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011005",
+       "thc": 27,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CPK-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Cake Pop Kush 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Indica",
@@ -1366,8 +1536,8 @@
     {
      "skuCode": "GH-HB-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Hash Burger 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -1537,37 +1707,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 104,
+     "availableUnits": 112,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101337",
        "thc": 28,
-       "availableUnits": 104,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-CK-FLWR-3.5G-JAR-16CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Chem Kardashian (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 32,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000010867",
-       "thc": 28,
-       "availableUnits": 32,
+       "availableUnits": 112,
        "incomingUnits": 0
       }
      ]
@@ -1585,9 +1731,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098885",
+       "thc": 25,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-BNJ-PR-0.35G-10PK-3.5G-16CT",
@@ -1602,13 +1755,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 560,
+     "availableUnits": 576,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098882",
        "thc": 22,
-       "availableUnits": 560,
+       "availableUnits": 576,
        "incomingUnits": 0
       }
      ]
@@ -1737,23 +1890,6 @@
      ]
     },
     {
-     "skuCode": "SG-OAS-FLWR-28G-MYLR-8CT",
-     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Oasis (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "28G",
-     "productLine": "28G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 44.85,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "SG-GEL-FLWR-28G-MYLR-8CT",
      "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Sativa Gelonade (8ct)",
      "category": "WHOLE_FLOWER",
@@ -1769,30 +1905,6 @@
      "availableUnits": 0,
      "incomingUnits": 0,
      "batches": []
-    },
-    {
-     "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica GMO Garlic Cookies (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 824,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000010983",
-       "thc": 28.5,
-       "availableUnits": 824,
-       "incomingUnits": 0
-      }
-     ]
     },
     {
      "skuCode": "GH-TRPCHRY-FLWR-14G-MYLR-8CT",
@@ -1824,13 +1936,19 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 648,
+     "availableUnits": 649,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010813",
        "thc": 28,
        "availableUnits": 648,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000101811",
+       "thc": 29,
+       "availableUnits": 1,
        "incomingUnits": 0
       }
      ]
@@ -1840,7 +1958,7 @@
      "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Hybrid Jet Fuel Odder Popz (8ct)",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "14G",
+     "unit": "unit",
      "productLine": "14G",
      "strainType": "Hybrid",
      "strainName": "",
@@ -1848,30 +1966,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "GH-CK-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Chem Kardashian (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 176,
+     "availableUnits": 16,
      "incomingUnits": 0,
      "batches": [
       {
-       "batchCode": "1A406030001CC2B000010875",
-       "thc": 29,
-       "availableUnits": 176,
+       "batchCode": "1A406030001CC2B000010866",
+       "thc": 28,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1879,8 +1980,8 @@
     {
      "skuCode": "GH-GF-INF-PR-0.75G-2PK-1.5G-20CT",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Grape Fuel 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Indica",
@@ -2354,47 +2455,6 @@
      "batches": []
     },
     {
-     "skuCode": "GH-PM-FLWR-3.5G-JAR-16CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica Pack Mule (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 80,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000101380",
-       "thc": 28,
-       "availableUnits": 80,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-PM-FLWR-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Pack Mule (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "SG-STRWMAC-INF-FLWR-7G-JAR-16CT",
      "name": "Coastal Sun Sungrown Diamond Infused Flower 7g Indica Strawnana Mac (16ct)",
      "category": "WHOLE_FLOWER",
@@ -2526,13 +2586,19 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 80,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101811",
        "thc": 29,
        "availableUnits": 80,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000101045",
+       "thc": 28,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -2666,8 +2732,8 @@
     {
      "skuCode": "GH-SM-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Sativa Strawberry Milk 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "INF2PK",
      "productLine": "INF2PK",
      "strainType": "Sativa",
@@ -2887,9 +2953,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098861",
+       "thc": 27,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CP-FLWR-3.5G-JAR-16CT",
@@ -2928,8 +3001,8 @@
     {
      "skuCode": "GH-DR-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Double Rainbow 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Indica",
@@ -2945,8 +3018,8 @@
     {
      "skuCode": "GH-PC-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Pink Certz 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -3409,23 +3482,6 @@
      "batches": []
     },
     {
-     "skuCode": "GH-GMO-FLWR-3.5G-JAR-SB34",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica GMO Garlic Cookies SB34",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 1,
-     "listPrice": 0.01,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "GH-PPYACKE-FLWR-14G-MYLR-SB34",
      "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Papaya Cake SB34",
      "category": "WHOLE_FLOWER",
@@ -3436,23 +3492,6 @@
      "strainName": "",
      "casePackSize": 8,
      "listPrice": 0.01,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "SG-TRPCKS-PR-0.5G-14PK-7G-16CT",
-     "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cookies 7g 14pk (16ct)",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "14PK",
-     "productLine": "14PK",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 18,
      "active": true,
      "isSample": false,
      "availableUnits": 0,
@@ -3472,15 +3511,22 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098854",
+       "thc": 27,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-SCBSNK-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Sativa Scoobie Snacks 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Sativa",
@@ -3673,8 +3719,8 @@
     {
      "skuCode": "GH-POA-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Pink Oasis 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -4064,8 +4110,8 @@
     {
      "skuCode": "GH-RK-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Rainbow Kush 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Indica",
@@ -4234,8 +4280,8 @@
     {
      "skuCode": "GH-CCLR-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Sativa Cactus Cooler 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Sativa",
@@ -4426,23 +4472,6 @@
      "batches": []
     },
     {
-     "skuCode": "GH-NMBSNCK-FLWR-14G-MYLR-SB34",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Nimbus Snacks SB34",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 0.01,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "SG-THOBRNCH-FLWR-7G-JAR-SB34",
      "name": "Coastal Sun OCal Sungrown Flower 7g Jar Hybrid Tahoe Brunch SB34",
      "category": "WHOLE_FLOWER",
@@ -4530,8 +4559,8 @@
     {
      "skuCode": "GH-OAS-INF-PR-0.75G-2PK-1.5G-SB34",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Oasis 2pk 1.5g (20ct) SB34",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "SB34",
      "strainType": "Indica",
@@ -4751,8 +4780,8 @@
     {
      "skuCode": "GH-KP-INF-PR-0.75G-2PK-1.5G-20CT",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Kush Popz 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Indica",
@@ -4768,8 +4797,8 @@
     {
      "skuCode": "GH-LWR-INF-PR-0.75G-2PK-1.5G-20CT",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Lowrider 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -4819,8 +4848,8 @@
     {
      "skuCode": "GH-CR-INF-PR-0.75G-2PK-1.5G-20CT-SB34",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Cheetah Runtz 2pk 1.5g SB34",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "SB34",
      "strainType": "Hybrid",
@@ -5380,8 +5409,8 @@
     {
      "skuCode": "GH-CR-INF-PR-0.75G-2PK-1.5G-20CT",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Cheetah Runtz 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -5414,8 +5443,8 @@
     {
      "skuCode": "GH-CRLKLR-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Hybrid Cereal Killer 2pk 1.5g (20ct)",
-     "category": "PACK",
-     "inventoryClass": "INFUSED_PRE_ROLL",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "INF2PK",
      "strainType": "Hybrid",
@@ -5450,7 +5479,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-11T17:01:12.738Z",
+   "syncedAt": "2026-12-11T17:46:59.333Z",
    "error": null,
    "skus": [
     {
@@ -5471,7 +5500,7 @@
      "batches": [
       {
        "batchCode": "BPR7-261026-SR",
-       "thc": 35.72,
+       "thc": 35.718,
        "availableUnits": 3,
        "incomingUnits": 0
       }
@@ -5495,7 +5524,7 @@
      "batches": [
       {
        "batchCode": "BPR7-261026-SR",
-       "thc": 35.72,
+       "thc": 35.718,
        "availableUnits": 260,
        "incomingUnits": 0
       }
@@ -5519,7 +5548,7 @@
      "batches": [
       {
        "batchCode": "BPR7-261026-BN",
-       "thc": 35.35,
+       "thc": 35.352,
        "availableUnits": 3,
        "incomingUnits": 0
       }
@@ -5543,7 +5572,7 @@
      "batches": [
       {
        "batchCode": "BPR7-261026-BN",
-       "thc": 35.35,
+       "thc": 35.352,
        "availableUnits": 280,
        "incomingUnits": 0
       }
@@ -5567,7 +5596,7 @@
      "batches": [
       {
        "batchCode": "BPR7-261026-ZP",
-       "thc": 35.17,
+       "thc": 35.166,
        "availableUnits": 210,
        "incomingUnits": 0
       }
@@ -5608,7 +5637,7 @@
      "batches": [
       {
        "batchCode": "BPR7-290926-ST",
-       "thc": 34.58,
+       "thc": 34.583,
        "availableUnits": 110,
        "incomingUnits": 0
       }
@@ -5632,7 +5661,7 @@
      "batches": [
       {
        "batchCode": "BPR7-210926-BO",
-       "thc": 31.76,
+       "thc": 31.759,
        "availableUnits": 2,
        "incomingUnits": 0
       }
@@ -5656,7 +5685,7 @@
      "batches": [
       {
        "batchCode": "BPR7-210926-BO",
-       "thc": 31.76,
+       "thc": 31.759,
        "availableUnits": 210,
        "incomingUnits": 0
       }
@@ -5680,7 +5709,7 @@
      "batches": [
       {
        "batchCode": "BPR7-290926-SP",
-       "thc": 33.66,
+       "thc": 33.663,
        "availableUnits": 4,
        "incomingUnits": 0
       }
@@ -5704,7 +5733,7 @@
      "batches": [
       {
        "batchCode": "BPR7-290926-SP",
-       "thc": 33.66,
+       "thc": 33.663,
        "availableUnits": 160,
        "incomingUnits": 0
       }
@@ -5728,7 +5757,7 @@
      "batches": [
       {
        "batchCode": "BPR14-210926-ST",
-       "thc": 28.93,
+       "thc": 28.927,
        "availableUnits": 30,
        "incomingUnits": 0
       }
@@ -5752,7 +5781,7 @@
      "batches": [
       {
        "batchCode": "BPR14-210926-F1",
-       "thc": 36.19,
+       "thc": 36.193,
        "availableUnits": 30,
        "incomingUnits": 0
       }
@@ -5776,7 +5805,7 @@
      "batches": [
       {
        "batchCode": "BPR14-210926-GZ",
-       "thc": 30.02,
+       "thc": 30.015,
        "availableUnits": 90,
        "incomingUnits": 0
       }
@@ -5800,7 +5829,7 @@
      "batches": [
       {
        "batchCode": "GD110926-LN",
-       "thc": 21.65,
+       "thc": 21.646,
        "availableUnits": 4,
        "incomingUnits": 0
       }
@@ -5824,7 +5853,7 @@
      "batches": [
       {
        "batchCode": "GD110926-LN",
-       "thc": 21.65,
+       "thc": 21.646,
        "availableUnits": 63,
        "incomingUnits": 0
       }
@@ -5848,7 +5877,7 @@
      "batches": [
       {
        "batchCode": "HD140926-ST",
-       "thc": 30.82,
+       "thc": 30.818,
        "availableUnits": 48,
        "incomingUnits": 0
       }
@@ -5872,7 +5901,7 @@
      "batches": [
       {
        "batchCode": "HD140926-SC",
-       "thc": 25.15,
+       "thc": 25.148,
        "availableUnits": 5,
        "incomingUnits": 0
       }
@@ -5896,7 +5925,7 @@
      "batches": [
       {
        "batchCode": "HD140926-SC",
-       "thc": 25.15,
+       "thc": 25.148,
        "availableUnits": 144,
        "incomingUnits": 0
       }
@@ -5920,7 +5949,7 @@
      "batches": [
       {
        "batchCode": "HD100926-GO",
-       "thc": 33.19,
+       "thc": 33.189,
        "availableUnits": 352,
        "incomingUnits": 0
       }
@@ -5944,7 +5973,7 @@
      "batches": [
       {
        "batchCode": "HD100926-GZ",
-       "thc": 30.15,
+       "thc": 30.145,
        "availableUnits": 176,
        "incomingUnits": 0
       }
@@ -5968,7 +5997,7 @@
      "batches": [
       {
        "batchCode": "GD110926-BN",
-       "thc": 24.46,
+       "thc": 24.458,
        "availableUnits": 7,
        "incomingUnits": 0
       }
@@ -5992,7 +6021,7 @@
      "batches": [
       {
        "batchCode": "GD110926-BN",
-       "thc": 24.46,
+       "thc": 24.458,
        "availableUnits": 464,
        "incomingUnits": 0
       }
@@ -6016,7 +6045,7 @@
      "batches": [
       {
        "batchCode": "GD240826-PB",
-       "thc": 32.55,
+       "thc": 32.553,
        "availableUnits": 111,
        "incomingUnits": 0
       }
@@ -6040,7 +6069,7 @@
      "batches": [
       {
        "batchCode": "GD110926-BL",
-       "thc": 21.73,
+       "thc": 21.732,
        "availableUnits": 305,
        "incomingUnits": 0
       }
@@ -6081,7 +6110,7 @@
      "batches": [
       {
        "batchCode": "GD310826-GT",
-       "thc": 26.3,
+       "thc": 26.296,
        "availableUnits": 96,
        "incomingUnits": 0
       }
@@ -6105,7 +6134,7 @@
      "batches": [
       {
        "batchCode": "SPR-230626-BO",
-       "thc": 30.08,
+       "thc": 30.079,
        "availableUnits": 450,
        "incomingUnits": 0
       }
@@ -6129,7 +6158,7 @@
      "batches": [
       {
        "batchCode": "SPR-030726-GZ",
-       "thc": 32.4,
+       "thc": 32.403,
        "availableUnits": 475,
        "incomingUnits": 0
       }
@@ -6153,7 +6182,7 @@
      "batches": [
       {
        "batchCode": "SPR-230626-F1",
-       "thc": 35.88,
+       "thc": 35.881,
        "availableUnits": 50,
        "incomingUnits": 0
       }
@@ -6177,7 +6206,7 @@
      "batches": [
       {
        "batchCode": "SPR-030726-HR",
-       "thc": 31.79,
+       "thc": 31.787,
        "availableUnits": 100,
        "incomingUnits": 0
       }
@@ -6201,28 +6230,11 @@
      "batches": [
       {
        "batchCode": "SPR-030726-MC",
-       "thc": 29.04,
+       "thc": 29.037,
        "availableUnits": 275,
        "incomingUnits": 0
       }
      ]
-    },
-    {
-     "skuCode": "HH-BPR-3.5G-7PK-F1-I",
-     "name": "Heady Heads | Baby Pre-Rolls | 3.5g / 7pk | Formula 1 | Indica",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "3.5g per pack - 7x0.5g Joints",
-     "productLine": "Baby Pre-Rolls - 3.5g/7pk",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 15,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
     },
     {
      "skuCode": "HH-BPR-3.5G-7PK-GZ-I",
@@ -6283,28 +6295,11 @@
      "batches": [
       {
        "batchCode": "BPR14-030726-BS",
-       "thc": 34.48,
+       "thc": 34.477,
        "availableUnits": 10,
        "incomingUnits": 0
       }
      ]
-    },
-    {
-     "skuCode": "HH-BPR-7G-14PK-CG-H",
-     "name": "Heady Heads | Baby Pre-Rolls | 7g / 14pk | Cherry Gumbo | Hybrid",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "7g per pack - 14x0.5g Joints (Hybrid)",
-     "productLine": "Baby Pre-Rolls - 7g/ 14pk",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 23,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
     },
     {
      "skuCode": "HH-SPR-1G-SR-I",
@@ -6399,30 +6394,6 @@
      "batches": []
     },
     {
-     "skuCode": "HH-SPR-1G-CB-H-SAMPLE",
-     "name": "Heady Heads | Single Pre-Roll | 1g | Cherry Bubblegum | Hybrid | SAMPLE",
-     "category": "SINGLE",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "1g Pre-Roll",
-     "productLine": "Single Pre-Roll - 1g",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 1,
-     "listPrice": 0.01,
-     "active": true,
-     "isSample": true,
-     "availableUnits": 10,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "SPR-171225-CB",
-       "thc": 32.82,
-       "availableUnits": 10,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
      "skuCode": "HH-IF-3.5G-BO-I-SAMPLE",
      "name": "Heady Heads | Indoor Flower | 3.5g | Bodega | Indica | SAMPLE",
      "category": "WHOLE_FLOWER",
@@ -6466,30 +6437,6 @@
        "batchCode": "HD050126-BO",
        "thc": 23.59,
        "availableUnits": 5,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "HH-IF-3.5G-GO-H-SAMPLE",
-     "name": "Heady Heads | Indoor Flower | 3.5g | Gumbo | Hybrid | SAMPLE",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
-     "productLine": "Indoor Flower - 3.5g",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 1,
-     "listPrice": 0.01,
-     "active": true,
-     "isSample": true,
-     "availableUnits": 3,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "HD050126-GO",
-       "thc": 26.91,
-       "availableUnits": 3,
        "incomingUnits": 0
       }
      ]
@@ -6548,16 +6495,23 @@
      "listPrice": 52,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 4,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "HD281025-FS",
+       "thc": 32.49,
+       "availableUnits": 4,
+       "incomingUnits": 0
+      }
+     ]
     }
    ]
   },
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-11T17:01:17.656Z",
+   "syncedAt": "2026-12-11T17:47:00.483Z",
    "error": null,
    "skus": [
     {
@@ -6790,10 +6744,10 @@
     },
     {
      "skuCode": "D-F-14-CJ",
-     "name": "Delighted - Flower - 14g - Cap Junk",
+     "name": "Delighted - Flower - 14g - Cap Junky",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "14g",
+     "unit": "unit",
      "productLine": "Delighted Flower: 14g",
      "strainType": "Indica",
      "strainName": "",
@@ -7340,7 +7294,7 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 159,
+     "availableUnits": 160,
      "incomingUnits": 0,
      "batches": [
       {
@@ -7353,6 +7307,12 @@
        "batchCode": "102826-8",
        "thc": 36.25,
        "availableUnits": 17,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "052226-3",
+       "thc": 29.13,
+       "availableUnits": 1,
        "incomingUnits": 0
       }
      ]
@@ -7526,7 +7486,7 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 94,
+     "availableUnits": 144,
      "incomingUnits": 0,
      "batches": [
       {
@@ -7538,7 +7498,7 @@
       {
        "batchCode": "100926-4",
        "thc": 32.38,
-       "availableUnits": 2,
+       "availableUnits": 52,
        "incomingUnits": 0
       },
       {
@@ -7824,7 +7784,7 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 88,
+     "availableUnits": 117,
      "incomingUnits": 0,
      "batches": [
       {
@@ -7837,6 +7797,12 @@
        "batchCode": "090926-6",
        "thc": 29.19,
        "availableUnits": 27,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "090926-7",
+       "thc": 29.97,
+       "availableUnits": 29,
        "incomingUnits": 0
       },
       {
@@ -7877,7 +7843,7 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 656,
+     "availableUnits": 672,
      "incomingUnits": 0,
      "batches": [
       {
@@ -7890,6 +7856,12 @@
        "batchCode": "100926-2",
        "thc": 22.22,
        "availableUnits": 112,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "090426-5",
+       "thc": 24.93,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -8409,7 +8381,7 @@
     {
      "skuCode": "D-AIO-BS-SF",
      "name": "Delighted - AIO Sampler - 1000mg - Slo Flo",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8433,7 +8405,7 @@
     {
      "skuCode": "D-AIO-BS-DS",
      "name": "Delighted - AIO Sampler - 1000mg - Devil's Soap",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8457,7 +8429,7 @@
     {
      "skuCode": "D-AIO-BS-DR",
      "name": "Delighted - AIO Sampler - 1000mg - Dark Rainbow",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8474,7 +8446,7 @@
     {
      "skuCode": "D-AIO-BS-SJ",
      "name": "Delighted - AIO Sampler - 1000mg - So Jelly",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8498,7 +8470,7 @@
     {
      "skuCode": "D-AIO-BS-BA",
      "name": "Delighted - AIO Sampler - 1000mg - Bonita Applebum",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8522,7 +8494,7 @@
     {
      "skuCode": "D-AIO-BS-MB",
      "name": "Delighted - AIO Sampler - 1000mg - Moonbow 112 IX",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8638,7 +8610,7 @@
     {
      "skuCode": "D-AIO-SF",
      "name": "Delighted - AIO - 1000mg - Slo Flo",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8648,13 +8620,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 1912,
+     "availableUnits": 1933,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "062626-6",
        "thc": 80.7,
-       "availableUnits": 1912,
+       "availableUnits": 1933,
        "incomingUnits": 0
       }
      ]
@@ -8662,7 +8634,7 @@
     {
      "skuCode": "D-AIO-DS",
      "name": "Delighted - AIO - 1000mg - Devil's Soap",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8686,7 +8658,7 @@
     {
      "skuCode": "D-AIO-DR",
      "name": "Delighted - AIO - 1000mg - Dark Rainbow",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8710,7 +8682,7 @@
     {
      "skuCode": "D-AIO-SJ",
      "name": "Delighted - AIO - 1000mg - So Jelly",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8720,13 +8692,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 1797,
+     "availableUnits": 1805,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "062626-3",
        "thc": 79.27,
-       "availableUnits": 1797,
+       "availableUnits": 1805,
        "incomingUnits": 0
       }
      ]
@@ -8734,7 +8706,7 @@
     {
      "skuCode": "D-AIO-BA",
      "name": "Delighted - AIO - 1000mg - Bonita Applebum",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8758,7 +8730,7 @@
     {
      "skuCode": "D-AIO-MB",
      "name": "Delighted - AIO - 1000mg - Moonbow 112 IX",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8799,7 +8771,7 @@
     {
      "skuCode": "D-AIO-TS",
      "name": "Delighted - AIO - 1000mg - Traffic Stopper",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8823,7 +8795,7 @@
     {
      "skuCode": "D-AIO-AK",
      "name": "Delighted - AIO - 1000mg - Alien Kush",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8847,7 +8819,7 @@
     {
      "skuCode": "D-AIO-LB",
      "name": "Delighted - AIO - 1000mg - Lemon Bean",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8871,7 +8843,7 @@
     {
      "skuCode": "D-AIO-HF",
      "name": "Delighted - AIO - 1000mg - Hawaiian Faanta",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8895,7 +8867,7 @@
     {
      "skuCode": "D-AIO-MZ",
      "name": "Delighted - AIO - 1000mg - Moon Zyrup",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8919,7 +8891,7 @@
     {
      "skuCode": "D-AIO-ET",
      "name": "Delighted - AIO - 1000mg - Ego Trip",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8943,7 +8915,7 @@
     {
      "skuCode": "D-AIO-FS",
      "name": "Delighted - AIO - 1000mg - Fruit Stripes",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8967,7 +8939,7 @@
     {
      "skuCode": "D-AIO-LL",
      "name": "Delighted - AIO - 1000mg - Lemon Lavender",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -8991,7 +8963,7 @@
     {
      "skuCode": "D-AIO-MK",
      "name": "Delighted - AIO - 1000mg - Moon Kush",
-     "category": "ALL-IN-ONE",
+     "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
      "unit": "1",
      "productLine": "Delighted All-In-One: 1000mg",
@@ -9202,9 +9174,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 32,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "022626-16",
+       "thc": 32.86,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-PZ",
