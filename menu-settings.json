@@ -130,10 +130,7 @@
     "D-F-3.5-BS",
     "MB-AIO-BLC-CA",
     "HH-IF-3.5G-BN-H-SAMPLE",
-    "HH-IF-3.5G-BO-I",
-    "MB-510-C-BS-CA",
     "D-F-1-GMOZ",
-    "D-F-3.5-AK@100926-4",
     "D-F-3.5-TS@020126-11",
     "GH-GMO-FLWR-1G-MYLR-10CT",
     "MB-DUAL-CK-TT-CA",
@@ -146,6 +143,7 @@
     "SG-PYABMB-FLWR-28G-MYLR-8CT",
     "SG-BB-FLWR-28G-MYLR-8CT",
     "SG-BB-FLWR-7G-JAR-16CT",
-    "SG-PYABMB-FLWR-7G-JAR-16CT"
+    "SG-PYABMB-FLWR-7G-JAR-16CT",
+    "MB-AIO-LPC-CA"
   ]
 }
