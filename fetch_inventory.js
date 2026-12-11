@@ -27,7 +27,11 @@ const BRANDS = [
   { id: 'delighted',   name: 'Delighted',   secret: 'NABIS_API_KEY_5' },
 ];
 
-const BASE = 'https://platform-api.nabis.pro/v2';
+// Nabis API v3 (v2 stopped updating on Dec 5, 2026).
+const BASE = 'https://customer-api.nabis.pro/v3';
+
+// Only active (not archived) item batches are requested.
+const FILTERS = '&isArchived=false';
 
 // Nabis's inventory address. If the first sync log says none of these worked,
 // set a GitHub "variable" called NABIS_INVENTORY_PATH to the right one (e.g. /inventory).
@@ -36,7 +40,7 @@ const CANDIDATE_PATHS = process.env.NABIS_INVENTORY_PATH
   : ['/inventory', '/inventories', '/inventory-items', '/skus', '/products'];
 
 const PAGE_SIZE = 500;     // Nabis max
-const SPACING_MS = 4500;   // Nabis allows ~15 requests/minute
+const SPACING_MS = 1100;   // Nabis v3 allows 60 requests/minute
 const MAX_PAGES = 40;
 const OUT = path.join(__dirname, 'data', 'inventory.json');
 const INSPECT = process.argv.includes('--inspect') || process.env.INSPECT === '1';
@@ -78,7 +82,7 @@ async function fetchAllRows(key) {
   for (const p of CANDIDATE_PATHS) {
     const rows = [];
     let page = 0;
-    const first = await call(`${BASE}${p}?page=0&limit=${PAGE_SIZE}`, key);
+    const first = await call(`${BASE}${p}?page=0&limit=${PAGE_SIZE}${FILTERS}`, key);
     if (first.status === 401 || first.status === 403) throw new Error(`Nabis rejected this API key (HTTP ${first.status})`);
     if (!first.ok) { lastErr = `${p} → HTTP ${first.status}`; continue; }
     let body = first.body;
@@ -88,7 +92,7 @@ async function fetchAllRows(key) {
       const more = body && typeof body === 'object' && 'nextPage' in body ? !!body.nextPage : batch.length >= PAGE_SIZE;
       page++;
       if (!more || page >= MAX_PAGES) break;
-      const next = await call(`${BASE}${p}?page=${page}&limit=${PAGE_SIZE}`, key);
+      const next = await call(`${BASE}${p}?page=${page}&limit=${PAGE_SIZE}${FILTERS}`, key);
       if (!next.ok) throw new Error(`${p} page ${page} → HTTP ${next.status}`);
       body = next.body;
     }
@@ -117,31 +121,34 @@ function strainLabel(raw) {
 
 // Turn raw Nabis rows into one tidy record per SKU, with its batches inside.
 // Nabis's /inventory sends ONE ROW PER SKU + BATCH, with stock split across
-// warehouses in "warehouseCounts". Field names confirmed from a live sync (Dec 2026).
+// warehouses in "warehouseCounts". In v3 the product details sit inside an
+// "item" object and the batch details inside a "batch" object; the v2 names
+// are kept as fallbacks.
 const sumCounts = (list, field) => (Array.isArray(list) ? list.reduce((t, w) => t + (Number(w?.[field]) || 0), 0) : null);
 
 function normalize(rows, brandName) {
   const map = new Map();
   for (const r of rows) {
-    const rawCode = pick(r, ['skuCode', 'sku.code', 'sku.skuCode', 'code', 'skuId']);
+    const rawCode = pick(r, ['item.code', 'skuCode', 'sku.code', 'sku.skuCode', 'code', 'skuId']);
     const code = typeof rawCode === 'object' ? '' : str(rawCode);
     if (!code) continue;
     let s = map.get(code);
     if (!s) {
-      const name = str(pick(r, ['skuName', 'name', 'displayName', 'sku.name', 'productName'])) || code;
+      const name = str(pick(r, ['item.name', 'skuName', 'name', 'displayName', 'sku.name', 'productName'])) || code;
       s = {
         skuCode: code,
         name,
-        category: str(pick(r, ['skuInventoryCategory', 'category', 'sku.category', 'inventoryCategory'])) || guessCategory(name),
-        inventoryClass: str(pick(r, ['skuInventoryClass', 'inventoryClass'])),
-        unit: str(pick(r, ['skuUnit', 'unit'])),
-        productLine: str(pick(r, ['skuProductLine', 'productLine'])),
-        strainType: strainLabel(pick(r, ['skuStrainType', 'strainType', 'strainEffect', 'sku.strainType'])),
+        category: str(pick(r, ['item.inventoryCategory', 'skuInventoryCategory', 'category', 'sku.category', 'inventoryCategory'])) || guessCategory(name),
+        inventoryClass: str(pick(r, ['item.inventoryClass', 'skuInventoryClass', 'inventoryClass'])),
+        unit: str(pick(r, ['item.unit', 'skuUnit', 'unit'])),
+        productLine: str(pick(r, ['item.productLine', 'skuProductLine', 'productLine'])),
+        strainType: strainLabel(pick(r, ['item.strainType', 'skuStrainType', 'strainType', 'strainEffect', 'sku.strainType'])),
         strainName: str(pick(r, ['strainName', 'strain.name'])),
-        casePackSize: num(pick(r, ['skuCasePackSize', 'casePackSize', 'caseSize', 'unitsPerCase'])),
-        listPrice: num(pick(r, ['skuPricePerUnit', 'listPrice', 'pricePerUnit', 'wholesalePrice', 'price'])),
-        active: pick(r, ['active', 'isActive', 'skuIsArchived']) !== false,
-        isSample: pick(r, ['skuIsSample', 'isSample']) === true || /\bSAMPLE\b/i.test(code + ' ' + name),
+        casePackSize: num(pick(r, ['item.quantityPerUnitOfMeasure', 'skuCasePackSize', 'casePackSize', 'caseSize', 'unitsPerCase'])),
+        listPrice: num(pick(r, ['item.pricePerUnit', 'skuPricePerUnit', 'listPrice', 'pricePerUnit', 'wholesalePrice', 'price'])),
+        // Hidden on the menu if the item batch or the item itself is archived
+        active: !(r.isArchived === true || get(r, 'item.isArchived') === true),
+        isSample: pick(r, ['item.isSample', 'skuIsSample', 'isSample']) === true || /\bSAMPLE\b/i.test(code + ' ' + name),
         availableUnits: 0,
         incomingUnits: 0,
         batches: [],
@@ -155,9 +162,11 @@ function normalize(rows, brandName) {
     // AVAILABLE ONLY: skip batches with nothing available right now (incoming stock is ignored)
     if (!(avail > 0)) continue;
     // Total THC % for the batch (NOT the separate THCa field)
-    let thc = num(pick(r, ['batchThcPercentage', 'thcPercentage', 'totalThcPercentage', 'skuThcPotencyPercentage']));
+    let thc = num(pick(r, ['batch.thcPercentage', 'batch.calculatedThcPercentage', 'batchThcPercentage', 'thcPercentage', 'totalThcPercentage', 'skuThcPotencyPercentage']));
     if (!(thc > 0)) thc = null;
-    const batchCode = str(pick(r, ['batchCode', 'batch.code', 'batchNumber']));
+    // v3 sends NO-BATCH when no batch was recorded - show that as blank
+    let batchCode = str(pick(r, ['batch.code', 'batchCode', 'batchNumber']));
+    if (batchCode === 'NO-BATCH') batchCode = '';
     const existing = s.batches.find((x) => x.batchCode === batchCode);
     if (existing) { existing.availableUnits += avail; if (existing.thc == null) existing.thc = thc; }
     else s.batches.push({ batchCode, thc, availableUnits: avail, incomingUnits: 0 });
