@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12T07:01:06.945Z",
+ "generatedAt": "2026-12-12T08:01:09.804Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-12T07:01:07.454Z",
+   "syncedAt": "2026-12-12T08:01:09.944Z",
    "error": null,
    "skus": [
     {
@@ -940,7 +940,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-12T07:01:08.489Z",
+   "syncedAt": "2026-12-12T08:01:11.156Z",
    "error": null,
    "skus": [
     {
@@ -980,9 +980,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 800,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098892",
+       "thc": 25,
+       "availableUnits": 800,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CK-FLWR-3.5G-JAR-16CT",
@@ -1297,9 +1304,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 448,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011013",
+       "thc": 28,
+       "availableUnits": 448,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
@@ -5624,7 +5638,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-12T07:01:09.249Z",
+   "syncedAt": "2026-12-12T08:01:12.067Z",
    "error": null,
    "skus": [
     {
@@ -6656,7 +6670,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-12T07:01:10.430Z",
+   "syncedAt": "2026-12-12T08:01:13.239Z",
    "error": null,
    "skus": [
     {
