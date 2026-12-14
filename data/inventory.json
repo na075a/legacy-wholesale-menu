@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T19:07:15.683Z",
+ "generatedAt": "2026-12-14T19:58:39.087Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:07:16.152Z",
+   "syncedAt": "2026-12-14T19:58:39.241Z",
    "error": null,
    "skus": [
     {
@@ -20,13 +20,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2192,
+     "availableUnits": 2112,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-120226-LPC",
        "thc": 83.33,
-       "availableUnits": 2192,
+       "availableUnits": 2112,
        "incomingUnits": 0
       }
      ]
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1377,
+     "availableUnits": 1367,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBS",
        "thc": 88.72,
-       "availableUnits": 1377,
+       "availableUnits": 1367,
        "incomingUnits": 0
       }
      ]
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 897,
+     "availableUnits": 827,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 897,
+       "availableUnits": 827,
        "incomingUnits": 0
       }
      ]
@@ -92,13 +92,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2297,
+     "availableUnits": 2277,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-POG",
        "thc": 87.93,
-       "availableUnits": 2297,
+       "availableUnits": 2277,
        "incomingUnits": 0
       }
      ]
@@ -110,19 +110,43 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
-     "strainType": "Indica",
+     "strainType": "Sativa",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1647,
+     "availableUnits": 1627,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1647,
+       "availableUnits": 1627,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "MB-AIO-BLC-CA",
+     "name": "MicroBar AIO 1G Blue Lagoon Crush - Sativa",
+     "category": "DISPOSABLE",
+     "inventoryClass": "VAPE",
+     "unit": "unit",
+     "productLine": "AIO 1g",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 10,
+     "listPrice": 15,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 10,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "MCRB-111126-BLC",
+       "thc": 87.51,
+       "availableUnits": 10,
        "incomingUnits": 0
       }
      ]
@@ -164,13 +188,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 837,
+     "availableUnits": 777,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 837,
+       "availableUnits": 777,
        "incomingUnits": 0
       }
      ]
@@ -188,13 +212,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1877,
+     "availableUnits": 1837,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1877,
+       "availableUnits": 1837,
        "incomingUnits": 0
       }
      ]
@@ -212,13 +236,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1307,
+     "availableUnits": 1247,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PP",
        "thc": 87.06,
-       "availableUnits": 1307,
+       "availableUnits": 1247,
        "incomingUnits": 0
       }
      ]
@@ -236,13 +260,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1337,
+     "availableUnits": 1317,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PL",
        "thc": 90.07,
-       "availableUnits": 1337,
+       "availableUnits": 1317,
        "incomingUnits": 0
       }
      ]
@@ -260,13 +284,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1537,
+     "availableUnits": 1487,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 1537,
+       "availableUnits": 1487,
        "incomingUnits": 0
       }
      ]
@@ -284,13 +308,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1557,
+     "availableUnits": 1507,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 1557,
+       "availableUnits": 1507,
        "incomingUnits": 0
       }
      ]
@@ -302,7 +326,7 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
-     "strainType": "Indica",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
@@ -332,13 +356,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 894,
+     "availableUnits": 864,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 887,
+       "availableUnits": 857,
        "incomingUnits": 0
       },
       {
@@ -356,19 +380,19 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
-     "strainType": "Indica",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 517,
+     "availableUnits": 507,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 517,
+       "availableUnits": 507,
        "incomingUnits": 0
       }
      ]
@@ -416,13 +440,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 136,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-GDF",
        "thc": 90.56,
-       "availableUnits": 136,
+       "availableUnits": 96,
        "incomingUnits": 0
       }
      ]
@@ -590,13 +614,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1046,
+     "availableUnits": 1036,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-LAOG",
        "thc": 72.71,
-       "availableUnits": 1046,
+       "availableUnits": 1036,
        "incomingUnits": 0
       }
      ]
@@ -608,7 +632,7 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO LIVE",
      "productLine": "Liquid Gold Live Resin AIO 1G",
-     "strainType": "Hybrid",
+     "strainType": "Sativa",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 18.5,
@@ -638,13 +662,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1081,
+     "availableUnits": 1071,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-HB",
        "thc": 79.03,
-       "availableUnits": 1081,
+       "availableUnits": 1071,
        "incomingUnits": 0
       }
      ]
@@ -710,13 +734,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1540,
+     "availableUnits": 1520,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-PB",
        "thc": 85.2,
-       "availableUnits": 1540,
+       "availableUnits": 1520,
        "incomingUnits": 0
       }
      ]
@@ -734,13 +758,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1331,
+     "availableUnits": 1321,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-MSB",
        "thc": 83.4,
-       "availableUnits": 1330,
+       "availableUnits": 1320,
        "incomingUnits": 0
       },
       {
@@ -758,7 +782,7 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
-     "strainType": "Sativa",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
@@ -781,13 +805,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1421,
+     "availableUnits": 1391,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1421,
+       "availableUnits": 1391,
        "incomingUnits": 0
       }
      ]
@@ -847,19 +871,19 @@
      "inventoryClass": "VAPE",
      "unit": "1g AIO",
      "productLine": "AIO 1g",
-     "strainType": "Indica",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 20,
+     "availableUnits": 10,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-071326-ZT",
        "thc": 77.7,
-       "availableUnits": 20,
+       "availableUnits": 10,
        "incomingUnits": 0
       }
      ]
@@ -934,9 +958,154 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:07:17.221Z",
+   "syncedAt": "2026-12-14T19:58:40.441Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "GH-SL-INF-PR-0.75G-2PK-1.5G",
+     "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Sativa Sugar Lux 2pk 1.5g (20ct)",
+     "category": "INFUSED_PRE_ROLLS",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "unit",
+     "productLine": "INF2PK",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 20,
+     "listPrice": 7.5,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-BNJ-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Banjo (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 912,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011012",
+       "thc": 29,
+       "availableUnits": 560,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000102004",
+       "thc": 28,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000101479",
+       "thc": 29,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "SG-DL-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Hybrid Double Lantern (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-KLJ-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Sativa Key Lime Jack (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "7G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-OAS-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Oasis (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-GMO-PR-0.35G-10PK-3.5G-16CT",
+     "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Indica GMO Garlic Cookies 10pk 3.5g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "10PK",
+     "productLine": "10PK",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 32,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098866",
+       "thc": 29,
+       "availableUnits": 32,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-GC-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Hybrid Guava Cupcake (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "14G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
     {
      "skuCode": "SG-TRPCKS-PR-0.5G-14PK-7G-16CT",
      "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cookies 14pk 7g (16ct)",
@@ -967,13 +1136,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 640,
+     "availableUnits": 624,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 640,
+       "availableUnits": 624,
        "incomingUnits": 0
       }
      ]
@@ -991,13 +1160,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 816,
+     "availableUnits": 800,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
-       "availableUnits": 800,
+       "availableUnits": 784,
        "incomingUnits": 0
       },
       {
@@ -1021,13 +1190,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 528,
+     "availableUnits": 520,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011048",
        "thc": 27,
-       "availableUnits": 40,
+       "availableUnits": 32,
        "incomingUnits": 0
       },
       {
@@ -1075,13 +1244,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 312,
+     "availableUnits": 304,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011034",
        "thc": 27,
-       "availableUnits": 312,
+       "availableUnits": 304,
        "incomingUnits": 0
       }
      ]
@@ -1123,13 +1292,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 720,
+     "availableUnits": 704,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 720,
+       "availableUnits": 704,
        "incomingUnits": 0
       }
      ]
@@ -1231,7 +1400,7 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 616,
+     "availableUnits": 600,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1243,7 +1412,7 @@
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
-       "availableUnits": 56,
+       "availableUnits": 40,
        "incomingUnits": 0
       }
      ]
@@ -1261,13 +1430,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 256,
+     "availableUnits": 240,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
-       "availableUnits": 208,
+       "availableUnits": 192,
        "incomingUnits": 0
       },
       {
@@ -1291,13 +1460,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 400,
+     "availableUnits": 392,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
-       "availableUnits": 400,
+       "availableUnits": 392,
        "incomingUnits": 0
       }
      ]
@@ -1315,7 +1484,7 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 992,
+     "availableUnits": 984,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1327,7 +1496,7 @@
       {
        "batchCode": "1A406030001CC2B000010983",
        "thc": 28.5,
-       "availableUnits": 768,
+       "availableUnits": 760,
        "incomingUnits": 0
       }
      ]
@@ -1420,13 +1589,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 170,
+     "availableUnits": 140,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010988",
        "thc": 30,
-       "availableUnits": 170,
+       "availableUnits": 140,
        "incomingUnits": 0
       }
      ]
@@ -1495,42 +1664,6 @@
      "availableUnits": 0,
      "incomingUnits": 0,
      "batches": []
-    },
-    {
-     "skuCode": "GH-BNJ-FLWR-3.5G-JAR-16CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Banjo (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 928,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011012",
-       "thc": 29,
-       "availableUnits": 576,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000102004",
-       "thc": 28,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000101479",
-       "thc": 29,
-       "availableUnits": 320,
-       "incomingUnits": 0
-      }
-     ]
     },
     {
      "skuCode": "SG-TRPCHRY-PR-0.5G-14PK-7G-16CT",
@@ -1754,13 +1887,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 72,
+     "availableUnits": 56,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010770",
        "thc": 26,
-       "availableUnits": 72,
+       "availableUnits": 56,
        "incomingUnits": 0
       }
      ]
@@ -1778,13 +1911,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 160,
+     "availableUnits": 140,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010990",
        "thc": 28,
-       "availableUnits": 160,
+       "availableUnits": 140,
        "incomingUnits": 0
       }
      ]
@@ -1867,13 +2000,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 352,
+     "availableUnits": 336,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098882",
        "thc": 22,
-       "availableUnits": 352,
+       "availableUnits": 336,
        "incomingUnits": 0
       }
      ]
@@ -1942,13 +2075,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 480,
+     "availableUnits": 464,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010807",
        "thc": 26,
-       "availableUnits": 480,
+       "availableUnits": 464,
        "incomingUnits": 0
       }
      ]
@@ -2048,13 +2181,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 561,
+     "availableUnits": 545,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010813",
        "thc": 28,
-       "availableUnits": 560,
+       "availableUnits": 544,
        "incomingUnits": 0
       },
       {
@@ -2177,13 +2310,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 850,
+     "availableUnits": 834,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010819",
        "thc": 30,
-       "availableUnits": 848,
+       "availableUnits": 832,
        "incomingUnits": 0
       },
       {
@@ -2207,13 +2340,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 224,
+     "availableUnits": 208,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101377",
        "thc": 29,
-       "availableUnits": 224,
+       "availableUnits": 208,
        "incomingUnits": 0
       }
      ]
@@ -2294,23 +2427,6 @@
      "strainName": "",
      "casePackSize": 8,
      "listPrice": 44.85,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "SG-OAS-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Oasis (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "7G",
-     "productLine": "7G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 14.95,
      "active": true,
      "isSample": false,
      "availableUnits": 0,
@@ -2650,30 +2766,6 @@
      "availableUnits": 0,
      "incomingUnits": 0,
      "batches": []
-    },
-    {
-     "skuCode": "GH-GMO-PR-0.35G-10PK-3.5G-16CT",
-     "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Indica GMO Garlic Cookies 10pk 3.5g (16ct)",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "10PK",
-     "productLine": "10PK",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 32,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098866",
-       "thc": 29,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
     },
     {
      "skuCode": "SG-PKCRTZ-INF-FLWR-7G-JAR-16CT",
@@ -3072,13 +3164,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 176,
+     "availableUnits": 160,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098861",
        "thc": 27,
-       "availableUnits": 176,
+       "availableUnits": 160,
        "incomingUnits": 0
       }
      ]
@@ -4114,7 +4206,7 @@
      "inventoryClass": "FLOWER",
      "unit": "1G",
      "productLine": "SAMPLE",
-     "strainType": "Indica",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 0.01,
@@ -4131,7 +4223,7 @@
      "inventoryClass": "FLOWER",
      "unit": "14G",
      "productLine": "14G",
-     "strainType": "Indica",
+     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 8,
      "listPrice": 31.2,
@@ -5430,7 +5522,7 @@
      "inventoryClass": "PRE_ROLL",
      "unit": "2PK",
      "productLine": "SB34",
-     "strainType": "Indica",
+     "strainType": "Sativa",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 0.01,
@@ -5549,7 +5641,7 @@
      "inventoryClass": "PRE_ROLL",
      "unit": "10PK",
      "productLine": "SB34",
-     "strainType": "Hybrid",
+     "strainType": "Indica",
      "strainName": "",
      "casePackSize": 16,
      "listPrice": 0.01,
@@ -5598,7 +5690,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:07:17.978Z",
+   "syncedAt": "2026-12-14T19:58:41.363Z",
    "error": null,
    "skus": [
     {
@@ -5741,7 +5833,7 @@
      "inventoryClass": "PRE_ROLL",
      "unit": "3.5g per pack - 7x0.5g Joints",
      "productLine": "Baby Pre-Rolls - 3.5g/7pk",
-     "strainType": "Hybrid",
+     "strainType": "Indica",
      "strainName": "",
      "casePackSize": 10,
      "listPrice": 15,
@@ -6575,7 +6667,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:07:19.157Z",
+   "syncedAt": "2026-12-14T19:58:42.531Z",
    "error": null,
    "skus": [
     {
@@ -6639,13 +6731,13 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 112,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 112,
+       "availableUnits": 96,
        "incomingUnits": 0
       }
      ]
@@ -8910,13 +9002,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 136,
+     "availableUnits": 111,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "060926-8",
        "thc": 82.56,
-       "availableUnits": 136,
+       "availableUnits": 111,
        "incomingUnits": 0
       }
      ]
@@ -8982,13 +9074,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 344,
+     "availableUnits": 294,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "060926-5",
        "thc": 81.31,
-       "availableUnits": 344,
+       "availableUnits": 294,
        "incomingUnits": 0
       }
      ]
