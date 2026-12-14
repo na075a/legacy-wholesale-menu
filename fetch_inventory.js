@@ -109,6 +109,12 @@ function pick(o, keys) { for (const k of keys) { const v = get(o, k); if (v !== 
 const str = (v) => (v == null ? '' : String(v)).trim();
 const num = (v) => { const n = Number(v); return Number.isFinite(n) ? n : null; };
 
+// Last "Indica" / "Sativa" / "Hybrid" word in a product name, if any
+function typeFromName(name) {
+  const m = String(name || '').match(/\b(indica|sativa|hybrid)\b(?!.*\b(indica|sativa|hybrid)\b)/i);
+  return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1).toLowerCase() : '';
+}
+
 function strainLabel(raw) {
   const s = str(raw).toUpperCase();
   if (!s) return '';
@@ -142,7 +148,9 @@ function normalize(rows, brandName) {
         inventoryClass: str(pick(r, ['item.inventoryClass', 'skuInventoryClass', 'inventoryClass'])),
         unit: str(pick(r, ['item.unit', 'skuUnit', 'unit'])),
         productLine: str(pick(r, ['item.productLine', 'skuProductLine', 'productLine'])),
-        strainType: strainLabel(pick(r, ['item.strainType', 'skuStrainType', 'strainType', 'strainEffect', 'sku.strainType'])),
+        // The type written in the product name (e.g. "... - Hybrid") wins: some Nabis
+        // strain-type fields are set wrong, while the names match the printed menu.
+        strainType: typeFromName(name) || strainLabel(pick(r, ['item.strainType', 'skuStrainType', 'strainType', 'strainEffect', 'sku.strainType'])),
         strainName: str(pick(r, ['strainName', 'strain.name'])),
         casePackSize: num(pick(r, ['item.quantityPerUnitOfMeasure', 'skuCasePackSize', 'casePackSize', 'caseSize', 'unitsPerCase'])),
         listPrice: num(pick(r, ['item.pricePerUnit', 'skuPricePerUnit', 'listPrice', 'pricePerUnit', 'wholesalePrice', 'price'])),
