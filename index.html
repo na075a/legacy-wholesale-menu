@@ -51,6 +51,12 @@
   .brand-logo{width:62px;height:62px;border-radius:14px;flex:none;background:#fff;display:grid;place-items:center;overflow:hidden;
               box-shadow:0 0 0 3px var(--b-accent)}
   .brand-logo img{width:100%;height:100%;object-fit:contain}
+  .brand-cover{display:block;height:140px;width:auto;max-width:62%;object-fit:contain;border-radius:10px;flex:none;position:relative;z-index:1;
+               box-shadow:0 0 0 3px var(--b-accent),0 8px 22px rgba(0,0,0,.25)}
+  .photo-strip{display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:clamp(8px,2.4vw,26px);padding:16px 12px 0;
+               background:linear-gradient(180deg,var(--paper) 0%,var(--b-tint) 100%);border-top:1px solid var(--line)}
+  .photo-strip img{height:clamp(84px,14vw,130px);width:auto;display:block;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18))}
+  .photo-strip.wide img{height:clamp(110px,20vw,190px)}
   .brand-logo span{font:700 22px Georgia,serif;color:var(--b-dark)}
   .brand-title{flex:1;min-width:0;position:relative;z-index:1}
   .brand-title h2{margin:0;font:700 26px/1.1 Georgia,serif;letter-spacing:.3px}
@@ -109,6 +115,7 @@
     .row{grid-template-columns:1fr auto;grid-template-areas:"n p" "s q"}
     .row>div:nth-child(1){grid-area:n}.row>.pill{grid-area:s}.row>.qty{grid-area:q}.row>.price{grid-area:p}
     .brand-stats{display:none}
+    .brand-cover{height:auto;width:100%;max-width:none}
     .chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.chip{flex:none}
     .search{flex:1;min-width:0}
     .site-head img.logo{height:54px}
@@ -257,17 +264,21 @@ function renderBrand(brand){
     if (!skus.length) continue;
     let g = groups.find(x => x.header === sec.header);
     if (!g) groups.push(g = { header: sec.header, cats: [] });
+    if (!g.photos && sec.photos) g.photos = sec.photos;
     g.cats.push({ category: sec.category, skus });
   }
   const leftovers = shown.filter(s => !s._section);
   if (leftovers.length) groups.push({ header:'Other products', cats:[{ category:'Other products', skus: leftovers }] });
 
+  // brand-wide photos (brands.js "photos") go at the bottom of the brand's last section
+  if (brand.photos && groups.length && !groups[groups.length - 1].photos) { groups[groups.length - 1].photos = brand.photos; groups[groups.length - 1].wide = true; }
+  const photoHTML = g => g.photos ? `<div class="photo-strip${g.wide ? ' wide' : ''}">${g.photos.map(p => `<img src="${esc(p)}" alt="">`).join('')}</div>` : '';
   const catHTML = groups.map(g => {
     const total = g.cats.reduce((t, x) => t + x.skus.length, 0);
     const single = g.cats.length === 1 && g.cats[0].category === g.header;
     const inner = single ? rowsHTML(g.cats[0].skus)
       : g.cats.map(x => `<div class="subcat"><span>${esc(x.category)}</span><span class="subcount">${x.skus.length}</span></div>${rowsHTML(x.skus)}`).join('');
-    return `<section class="cat"><div class="cat-head"><span>${esc(g.header)}</span><span class="count">${total} products</span></div>${inner}</section>`;
+    return `<section class="cat"><div class="cat-head"><span>${esc(g.header)}</span><span class="count">${total} products</span></div>${inner}${photoHTML(g)}</section>`;
   }).join('');
 
   const initials = brand.name.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
@@ -279,8 +290,9 @@ function renderBrand(brand){
   return { count: shown.length, promos: promoCount, html: `
   <section class="brand" id="${brand.id}" style="--b:${c.main};--b-dark:${c.dark};--b-tint:${c.tint};--b-accent:${c.accent};--b-promo:${c.promo}">
     <div class="brand-head">
+      ${brand.cover ? `<img class="brand-cover" src="${esc(brand.cover)}" alt="${esc(brand.name)}"><div class="brand-title">${warn}</div>` : `
       <div class="brand-logo"${brand.logoBg ? ` style="background:${esc(brand.logoBg)}"` : ''}>${brand.logo ? `<img src="${esc(brand.logo)}" alt="${esc(brand.name)} logo">` : `<span>${initials}</span>`}</div>
-      <div class="brand-title"><h2>${esc(brand.name)}</h2><div class="tag">${esc(brand.tagline||'')}</div>${warn}</div>
+      <div class="brand-title"><h2>${esc(brand.name)}</h2><div class="tag">${esc(brand.tagline||'')}</div>${warn}</div>`}
       <div class="brand-stats"><b>${shown.length}</b>products<br>synced ${when(b.syncedAt)}</div>
     </div>
     ${body}
