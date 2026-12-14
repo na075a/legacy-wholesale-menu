@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T19:58:39.087Z",
+ "generatedAt": "2026-12-14T20:01:03.628Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:58:39.241Z",
+   "syncedAt": "2026-12-14T20:01:04.145Z",
    "error": null,
    "skus": [
     {
@@ -758,13 +758,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1321,
+     "availableUnits": 1251,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-MSB",
        "thc": 83.4,
-       "availableUnits": 1320,
+       "availableUnits": 1250,
        "incomingUnits": 0
       },
       {
@@ -958,7 +958,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:58:40.441Z",
+   "syncedAt": "2026-12-14T20:01:05.167Z",
    "error": null,
    "skus": [
     {
@@ -1268,13 +1268,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 272,
+     "availableUnits": 256,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011050",
        "thc": 29,
-       "availableUnits": 272,
+       "availableUnits": 256,
        "incomingUnits": 0
       }
      ]
@@ -1565,13 +1565,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 184,
+     "availableUnits": 176,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011021",
        "thc": 26,
-       "availableUnits": 184,
+       "availableUnits": 176,
        "incomingUnits": 0
       }
      ]
@@ -5690,7 +5690,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:58:41.363Z",
+   "syncedAt": "2026-12-14T20:01:05.951Z",
    "error": null,
    "skus": [
     {
@@ -6667,7 +6667,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-14T19:58:42.531Z",
+   "syncedAt": "2026-12-14T20:01:07.143Z",
    "error": null,
    "skus": [
     {
@@ -6779,16 +6779,9 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "111226-18",
-       "thc": 35.24,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-FM-14-WR",
@@ -6833,15 +6826,9 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 44,
+     "availableUnits": 13,
      "incomingUnits": 0,
      "batches": [
-      {
-       "batchCode": "111226-9",
-       "thc": 33.65,
-       "availableUnits": 31,
-       "incomingUnits": 0
-      },
       {
        "batchCode": "102826-1",
        "thc": 34.82,
@@ -9050,13 +9037,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 818,
+     "availableUnits": 793,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "060926-6",
        "thc": 78.1,
-       "availableUnits": 818,
+       "availableUnits": 793,
        "incomingUnits": 0
       }
      ]
