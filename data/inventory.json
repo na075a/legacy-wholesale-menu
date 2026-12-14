@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T17:01:08.293Z",
+ "generatedAt": "2026-12-14T18:01:11.688Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-14T17:01:08.604Z",
+   "syncedAt": "2026-12-14T18:01:11.834Z",
    "error": null,
    "skus": [
     {
@@ -20,13 +20,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2244,
+     "availableUnits": 2213,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-120226-LPC",
        "thc": 83.33,
-       "availableUnits": 2244,
+       "availableUnits": 2213,
        "incomingUnits": 0
       }
      ]
@@ -116,13 +116,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1667,
+     "availableUnits": 1647,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1667,
+       "availableUnits": 1647,
        "incomingUnits": 0
       }
      ]
@@ -140,13 +140,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2507,
+     "availableUnits": 2487,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBK",
        "thc": 87.01,
-       "availableUnits": 2507,
+       "availableUnits": 2487,
        "incomingUnits": 0
       }
      ]
@@ -164,13 +164,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 877,
+     "availableUnits": 847,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 877,
+       "availableUnits": 847,
        "incomingUnits": 0
       }
      ]
@@ -308,13 +308,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1717,
+     "availableUnits": 1707,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-WR",
        "thc": 84.4,
-       "availableUnits": 1717,
+       "availableUnits": 1707,
        "incomingUnits": 0
       }
      ]
@@ -362,13 +362,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 547,
+     "availableUnits": 527,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 547,
+       "availableUnits": 527,
        "incomingUnits": 0
       }
      ]
@@ -877,13 +877,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1360,
+     "availableUnits": 1340,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 1360,
+       "availableUnits": 1340,
        "incomingUnits": 0
       }
      ]
@@ -934,7 +934,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-14T17:01:09.775Z",
+   "syncedAt": "2026-12-14T18:01:13.056Z",
    "error": null,
    "skus": [
     {
@@ -967,13 +967,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 688,
+     "availableUnits": 656,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 688,
+       "availableUnits": 656,
        "incomingUnits": 0
       }
      ]
@@ -1021,13 +1021,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 544,
+     "availableUnits": 536,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011048",
        "thc": 27,
-       "availableUnits": 56,
+       "availableUnits": 48,
        "incomingUnits": 0
       },
       {
@@ -1075,13 +1075,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 320,
+     "availableUnits": 312,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011034",
        "thc": 27,
-       "availableUnits": 320,
+       "availableUnits": 312,
        "incomingUnits": 0
       }
      ]
@@ -1231,7 +1231,7 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 632,
+     "availableUnits": 616,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1243,7 +1243,7 @@
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
-       "availableUnits": 72,
+       "availableUnits": 56,
        "incomingUnits": 0
       }
      ]
@@ -1754,13 +1754,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 80,
+     "availableUnits": 72,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010770",
        "thc": 26,
-       "availableUnits": 80,
+       "availableUnits": 72,
        "incomingUnits": 0
       }
      ]
@@ -1942,13 +1942,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 512,
+     "availableUnits": 480,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010807",
        "thc": 26,
-       "availableUnits": 512,
+       "availableUnits": 480,
        "incomingUnits": 0
       }
      ]
@@ -2048,13 +2048,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 577,
+     "availableUnits": 561,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010813",
        "thc": 28,
-       "availableUnits": 576,
+       "availableUnits": 560,
        "incomingUnits": 0
       },
       {
@@ -2949,13 +2949,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 80,
+     "availableUnits": 64,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101318",
        "thc": 29,
-       "availableUnits": 80,
+       "availableUnits": 64,
        "incomingUnits": 0
       }
      ]
@@ -3058,13 +3058,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 208,
+     "availableUnits": 176,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098861",
        "thc": 27,
-       "availableUnits": 208,
+       "availableUnits": 176,
        "incomingUnits": 0
       }
      ]
@@ -5584,9 +5584,67 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-14T17:01:10.584Z",
+   "syncedAt": "2026-12-14T18:01:13.954Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "HH-IF-3.5G-F2-I",
+     "name": "Heady Heads | Indoor Flower | 3.5g | F2 | Indica",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "Indoor Flower - 3.5g",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 20,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "HH-IF-3.5G-BO-I",
+     "name": "Heady Heads | Indoor Flower | 3.5g | Bodega | Indica",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "Indoor Flower - 3.5g",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 20,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 5,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "HD050126-BO",
+       "thc": 23.59,
+       "availableUnits": 5,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "HH-IF-3.5G-LBZ-H",
+     "name": "Heady Heads | Indoor Flower | 3.5g | Lemon Ball Z | Hybrid",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "Indoor Flower - 3.5g",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 20,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
     {
      "skuCode": "HH-IF-3.5G-BZ-H",
      "name": "Heady Heads | Indoor Flower | 3.5g | Blue Bandz | Hybrid",
@@ -5891,13 +5949,13 @@
      "listPrice": 23,
      "active": true,
      "isSample": false,
-     "availableUnits": 20,
+     "availableUnits": 10,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "BPR14-210926-ST",
        "thc": 28.927,
-       "availableUnits": 20,
+       "availableUnits": 10,
        "incomingUnits": 0
       }
      ]
@@ -5955,7 +6013,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Lemon Nova | Sativa | SAMPLE",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Sativa",
      "strainName": "",
@@ -5979,7 +6037,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Lemon Nova | Sativa",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Sativa",
      "strainName": "",
@@ -6003,7 +6061,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Super Toad | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6027,7 +6085,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Sugar Claw | Hybrid | SAMPLE",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6051,7 +6109,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Sugar Claw | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6075,7 +6133,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Gumbo | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6099,7 +6157,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Gumdropz | Indica",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Indica",
      "strainName": "",
@@ -6123,7 +6181,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Blue Nerdz | Hybrid | SAMPLE",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6147,7 +6205,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Blue Nerdz | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6171,7 +6229,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Pineapple Beltz | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6195,7 +6253,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Blue Lobster | Indica",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Indica",
      "strainName": "",
@@ -6219,7 +6277,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Gelato Tartz | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6251,13 +6309,13 @@
      "listPrice": 4.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 450,
+     "availableUnits": 425,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "SPR-230626-BO",
        "thc": 30.079,
-       "availableUnits": 450,
+       "availableUnits": 425,
        "incomingUnits": 0
       }
      ]
@@ -6275,13 +6333,13 @@
      "listPrice": 4.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 475,
+     "availableUnits": 450,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "SPR-030726-GZ",
        "thc": 32.403,
-       "availableUnits": 475,
+       "availableUnits": 450,
        "incomingUnits": 0
       }
      ]
@@ -6414,7 +6472,7 @@
      "name": "Heady Heads | Indoor Flower | 3.5g | Bodega | Indica | SAMPLE",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 3.5g",
      "strainType": "Indica",
      "strainName": "",
@@ -6429,30 +6487,6 @@
        "batchCode": "HD050126-BO",
        "thc": 23.59,
        "availableUnits": 2,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "HH-IF-3.5G-BO-I",
-     "name": "Heady Heads | Indoor Flower | 3.5g | Bodega | Indica",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5g in Mylar Bag + Tray Insert for Flower",
-     "productLine": "Indoor Flower - 3.5g",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 20,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 5,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "HD050126-BO",
-       "thc": 23.59,
-       "availableUnits": 5,
        "incomingUnits": 0
       }
      ]
@@ -6486,7 +6520,7 @@
      "name": "Heady Heads | Indoor Flower | 14g | Cherry Taffy | Indica",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "14g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 14g",
      "strainType": "Indica",
      "strainName": "",
@@ -6503,7 +6537,7 @@
      "name": "Heady Heads | Indoor Flower | 14g | Fruit Stripez | Hybrid",
      "category": "WHOLE_FLOWER",
      "inventoryClass": "FLOWER",
-     "unit": "14g in Mylar Bag + Tray Insert for Flower",
+     "unit": "unit",
      "productLine": "Indoor Flower - 14g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -6527,7 +6561,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-14T17:01:11.749Z",
+   "syncedAt": "2026-12-14T18:01:15.119Z",
    "error": null,
    "skus": [
     {
@@ -6639,13 +6673,13 @@
      "listPrice": 32,
      "active": true,
      "isSample": false,
-     "availableUnits": 31,
+     "availableUnits": 32,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-18",
        "thc": 35.24,
-       "availableUnits": 31,
+       "availableUnits": 32,
        "incomingUnits": 0
       }
      ]
@@ -6723,13 +6757,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 814,
+     "availableUnits": 782,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 814,
+       "availableUnits": 782,
        "incomingUnits": 0
       }
      ]
@@ -7502,13 +7536,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 144,
+     "availableUnits": 147,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-18",
        "thc": 35.24,
-       "availableUnits": 29,
+       "availableUnits": 32,
        "incomingUnits": 0
       },
       {
@@ -7800,13 +7834,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 85,
+     "availableUnits": 89,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "102826-6",
        "thc": 32.36,
-       "availableUnits": 28,
+       "availableUnits": 32,
        "incomingUnits": 0
       },
       {
