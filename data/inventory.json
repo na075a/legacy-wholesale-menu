@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T22:02:24.928Z",
+ "generatedAt": "2026-12-15T22:56:42.483Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-15T22:02:25.427Z",
+   "syncedAt": "2026-12-15T22:56:43.108Z",
    "error": null,
    "skus": [
     {
@@ -403,16 +403,9 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 7,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "MCRB-100126-MS",
-       "thc": 91.21,
-       "availableUnits": 7,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "MB-AIO-GDF-CA-BP",
@@ -868,13 +861,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1230,
+     "availableUnits": 1220,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 1230,
+       "availableUnits": 1220,
        "incomingUnits": 0
       }
      ]
@@ -925,7 +918,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-15T22:02:26.516Z",
+   "syncedAt": "2026-12-15T22:56:44.196Z",
    "error": null,
    "skus": [
     {
@@ -2282,13 +2275,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 112,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101377",
        "thc": 29,
-       "availableUnits": 112,
+       "availableUnits": 96,
        "incomingUnits": 0
       }
      ]
@@ -5633,7 +5626,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-15T22:02:27.244Z",
+   "syncedAt": "2026-12-15T22:56:44.833Z",
    "error": null,
    "skus": [
     {
@@ -6610,7 +6603,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-15T22:02:28.464Z",
+   "syncedAt": "2026-12-15T22:56:45.992Z",
    "error": null,
    "skus": [
     {
