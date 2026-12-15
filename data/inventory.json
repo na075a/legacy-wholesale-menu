@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T15:01:06.154Z",
+ "generatedAt": "2026-12-15T16:01:05.977Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-15T15:01:06.786Z",
+   "syncedAt": "2026-12-15T16:01:06.607Z",
    "error": null,
    "skus": [
     {
@@ -925,7 +925,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-15T15:01:07.779Z",
+   "syncedAt": "2026-12-15T16:01:07.644Z",
    "error": null,
    "skus": [
     {
@@ -2711,9 +2711,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098877",
+       "thc": 26.5,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-PKCRTZ-INF-FLWR-7G-JAR-16CT",
@@ -2901,9 +2908,16 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 20,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098875",
+       "thc": 42,
+       "availableUnits": 20,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-TRPCHRY-PR-0.5G-14PK-7G-SB34",
@@ -3187,9 +3201,16 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 20,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098873",
+       "thc": 47,
+       "availableUnits": 20,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CK-14G-MYLR-SB34",
@@ -5638,7 +5659,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-15T15:01:08.471Z",
+   "syncedAt": "2026-12-15T16:01:08.306Z",
    "error": null,
    "skus": [
     {
@@ -6615,7 +6636,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-15T15:01:09.648Z",
+   "syncedAt": "2026-12-15T16:01:09.469Z",
    "error": null,
    "skus": [
     {
