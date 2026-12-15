@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T18:01:10.950Z",
+ "generatedAt": "2026-12-15T19:01:05.268Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-15T18:01:11.184Z",
+   "syncedAt": "2026-12-15T19:01:05.868Z",
    "error": null,
    "skus": [
     {
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1207,
+     "availableUnits": 1197,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBS",
        "thc": 88.72,
-       "availableUnits": 1207,
+       "availableUnits": 1197,
        "incomingUnits": 0
       }
      ]
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 577,
+     "availableUnits": 557,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 577,
+       "availableUnits": 557,
        "incomingUnits": 0
       }
      ]
@@ -92,13 +92,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2187,
+     "availableUnits": 2157,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-POG",
        "thc": 87.93,
-       "availableUnits": 2187,
+       "availableUnits": 2157,
        "incomingUnits": 0
       }
      ]
@@ -108,7 +108,7 @@
      "name": "MicroBar AIO 1G Pineapple Express - Sativa",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Sativa",
      "strainName": "",
@@ -116,13 +116,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1517,
+     "availableUnits": 1507,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1517,
+       "availableUnits": 1507,
        "incomingUnits": 0
       }
      ]
@@ -149,7 +149,7 @@
      "name": "MicroBar AIO 1G Blueberry Kush - Indica",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Indica",
      "strainName": "",
@@ -157,13 +157,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2387,
+     "availableUnits": 2377,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBK",
        "thc": 87.01,
-       "availableUnits": 2387,
+       "availableUnits": 2377,
        "incomingUnits": 0
       }
      ]
@@ -173,7 +173,7 @@
      "name": "MicroBar AIO 1G Strawberry Mochi - Hybrid",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -181,13 +181,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 477,
+     "availableUnits": 447,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SM",
        "thc": 88.01,
-       "availableUnits": 477,
+       "availableUnits": 447,
        "incomingUnits": 0
       }
      ]
@@ -197,7 +197,7 @@
      "name": "MicroBar AIO 1G Strawberry Fields - Indica",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Indica",
      "strainName": "",
@@ -205,13 +205,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1717,
+     "availableUnits": 1697,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1717,
+       "availableUnits": 1697,
        "incomingUnits": 0
       }
      ]
@@ -245,7 +245,7 @@
      "name": "MicroBar AIO 1G Pink Lychee - Hybrid",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -253,13 +253,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1217,
+     "availableUnits": 1207,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PL",
        "thc": 90.07,
-       "availableUnits": 1217,
+       "availableUnits": 1207,
        "incomingUnits": 0
       }
      ]
@@ -277,13 +277,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1327,
+     "availableUnits": 1297,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 1327,
+       "availableUnits": 1297,
        "incomingUnits": 0
       }
      ]
@@ -301,13 +301,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1387,
+     "availableUnits": 1357,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 1387,
+       "availableUnits": 1357,
        "incomingUnits": 0
       }
      ]
@@ -317,7 +317,7 @@
      "name": "MicroBar AIO 1G White Razz - Hybrid",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -325,13 +325,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1617,
+     "availableUnits": 1597,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-WR",
        "thc": 84.4,
-       "availableUnits": 1617,
+       "availableUnits": 1597,
        "incomingUnits": 0
       }
      ]
@@ -349,13 +349,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 774,
+     "availableUnits": 744,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 767,
+       "availableUnits": 737,
        "incomingUnits": 0
       },
       {
@@ -371,7 +371,7 @@
      "name": "MicroBar AIO 1G Peach Driver - Hybrid",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -379,13 +379,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 377,
+     "availableUnits": 367,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 377,
+       "availableUnits": 367,
        "incomingUnits": 0
       }
      ]
@@ -427,13 +427,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 6,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-GDF",
        "thc": 90.56,
-       "availableUnits": 16,
+       "availableUnits": 6,
        "incomingUnits": 0
       }
      ]
@@ -660,13 +660,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 1410,
+     "availableUnits": 1360,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-081126-WP",
        "thc": 83.4,
-       "availableUnits": 1410,
+       "availableUnits": 1360,
        "incomingUnits": 0
       }
      ]
@@ -779,13 +779,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1321,
+     "availableUnits": 1301,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1321,
+       "availableUnits": 1301,
        "incomingUnits": 0
       }
      ]
@@ -843,7 +843,7 @@
      "name": "MicroBar AIO 1G Zhirley Temple - Hybrid",
      "category": "DISPOSABLE",
      "inventoryClass": "VAPE",
-     "unit": "1g AIO",
+     "unit": "unit",
      "productLine": "AIO 1g",
      "strainType": "Hybrid",
      "strainName": "",
@@ -868,13 +868,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1240,
+     "availableUnits": 1230,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 1240,
+       "availableUnits": 1230,
        "incomingUnits": 0
       }
      ]
@@ -925,7 +925,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-15T18:01:12.312Z",
+   "syncedAt": "2026-12-15T19:01:06.929Z",
    "error": null,
    "skus": [
     {
@@ -958,7 +958,7 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 880,
+     "availableUnits": 848,
      "incomingUnits": 0,
      "batches": [
       {
@@ -976,7 +976,7 @@
       {
        "batchCode": "1A406030003C3AE000101479",
        "thc": 29,
-       "availableUnits": 288,
+       "availableUnits": 256,
        "incomingUnits": 0
       }
      ]
@@ -1103,13 +1103,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 544,
+     "availableUnits": 528,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 544,
+       "availableUnits": 528,
        "incomingUnits": 0
       }
      ]
@@ -1151,19 +1151,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 504,
+     "availableUnits": 472,
      "incomingUnits": 0,
      "batches": [
       {
-       "batchCode": "1A406030001CC2B000011048",
-       "thc": 27,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      },
-      {
        "batchCode": "1A406030001CC2B000011054",
        "thc": 27,
-       "availableUnits": 488,
+       "availableUnits": 472,
        "incomingUnits": 0
       }
      ]
@@ -1181,13 +1175,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 392,
+     "availableUnits": 384,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011032",
        "thc": 26,
-       "availableUnits": 392,
+       "availableUnits": 384,
        "incomingUnits": 0
       }
      ]
@@ -1205,13 +1199,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 288,
+     "availableUnits": 272,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011034",
        "thc": 27,
-       "availableUnits": 288,
+       "availableUnits": 272,
        "incomingUnits": 0
       }
      ]
@@ -1229,13 +1223,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 248,
+     "availableUnits": 216,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011050",
        "thc": 29,
-       "availableUnits": 248,
+       "availableUnits": 216,
        "incomingUnits": 0
       }
      ]
@@ -1253,13 +1247,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 648,
+     "availableUnits": 640,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 648,
+       "availableUnits": 640,
        "incomingUnits": 0
       }
      ]
@@ -1331,13 +1325,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 216,
+     "availableUnits": 184,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011056",
        "thc": 27,
-       "availableUnits": 208,
+       "availableUnits": 176,
        "incomingUnits": 0
       },
       {
@@ -1361,13 +1355,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 560,
+     "availableUnits": 552,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011024",
        "thc": 26,
-       "availableUnits": 560,
+       "availableUnits": 552,
        "incomingUnits": 0
       }
      ]
@@ -1415,13 +1409,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 360,
+     "availableUnits": 352,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
-       "availableUnits": 360,
+       "availableUnits": 352,
        "incomingUnits": 0
       }
      ]
@@ -1439,7 +1433,7 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 960,
+     "availableUnits": 936,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1451,7 +1445,7 @@
       {
        "batchCode": "1A406030001CC2B000010983",
        "thc": 28.5,
-       "availableUnits": 736,
+       "availableUnits": 712,
        "incomingUnits": 0
       }
      ]
@@ -1520,13 +1514,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 160,
+     "availableUnits": 128,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011021",
        "thc": 26,
-       "availableUnits": 160,
+       "availableUnits": 128,
        "incomingUnits": 0
       }
      ]
@@ -1568,13 +1562,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 848,
+     "availableUnits": 832,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098899",
        "thc": 40,
-       "availableUnits": 848,
+       "availableUnits": 832,
        "incomingUnits": 0
       }
      ]
@@ -1592,13 +1586,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 208,
+     "availableUnits": 192,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098876",
        "thc": 40,
-       "availableUnits": 208,
+       "availableUnits": 192,
        "incomingUnits": 0
       }
      ]
@@ -1633,13 +1627,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 256,
+     "availableUnits": 240,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098896",
        "thc": 24,
-       "availableUnits": 256,
+       "availableUnits": 240,
        "incomingUnits": 0
       }
      ]
@@ -1681,13 +1675,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 384,
+     "availableUnits": 368,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098897",
        "thc": 28,
-       "availableUnits": 384,
+       "availableUnits": 368,
        "incomingUnits": 0
       }
      ]
@@ -1722,13 +1716,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 120,
+     "availableUnits": 60,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098890",
        "thc": 46,
-       "availableUnits": 120,
+       "availableUnits": 60,
        "incomingUnits": 0
       }
      ]
@@ -1746,13 +1740,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 160,
+     "availableUnits": 100,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098891",
        "thc": 42,
-       "availableUnits": 160,
+       "availableUnits": 100,
        "incomingUnits": 0
       }
      ]
@@ -1794,13 +1788,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 416,
+     "availableUnits": 400,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098881",
        "thc": 24,
-       "availableUnits": 416,
+       "availableUnits": 400,
        "incomingUnits": 0
       }
      ]
@@ -1818,13 +1812,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 48,
+     "availableUnits": 32,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098886",
        "thc": 23,
-       "availableUnits": 48,
+       "availableUnits": 32,
        "incomingUnits": 0
       }
      ]
@@ -1842,16 +1836,9 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000010770",
-       "thc": 26,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-GEL-FLWR-1G-MYLR-10CT",
@@ -1914,13 +1901,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 192,
+     "availableUnits": 184,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101337",
        "thc": 28,
-       "availableUnits": 192,
+       "availableUnits": 184,
        "incomingUnits": 0
       }
      ]
@@ -1955,13 +1942,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 272,
+     "availableUnits": 256,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098882",
        "thc": 22,
-       "availableUnits": 272,
+       "availableUnits": 256,
        "incomingUnits": 0
       }
      ]
@@ -2030,13 +2017,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 400,
+     "availableUnits": 384,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010807",
        "thc": 26,
-       "availableUnits": 400,
+       "availableUnits": 384,
        "incomingUnits": 0
       }
      ]
@@ -2136,13 +2123,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 521,
+     "availableUnits": 505,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010813",
        "thc": 28,
-       "availableUnits": 520,
+       "availableUnits": 504,
        "incomingUnits": 0
       },
       {
@@ -2183,13 +2170,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 280,
+     "availableUnits": 220,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098880",
        "thc": 41,
-       "availableUnits": 280,
+       "availableUnits": 220,
        "incomingUnits": 0
       }
      ]
@@ -2265,13 +2252,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 786,
+     "availableUnits": 770,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010819",
        "thc": 30,
-       "availableUnits": 784,
+       "availableUnits": 768,
        "incomingUnits": 0
       },
       {
@@ -2295,13 +2282,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 128,
+     "availableUnits": 112,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101377",
        "thc": 29,
-       "availableUnits": 128,
+       "availableUnits": 112,
        "incomingUnits": 0
       }
      ]
@@ -2752,15 +2739,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 48,
+     "availableUnits": 16,
      "incomingUnits": 0,
      "batches": [
-      {
-       "batchCode": "1A406030003C3AE000101811",
-       "thc": 29,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      },
       {
        "batchCode": "1A406030003C3AE000101045",
        "thc": 28,
@@ -3017,13 +2998,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 16,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000101318",
        "thc": 29,
-       "availableUnits": 32,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -5659,7 +5640,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-15T18:01:13.204Z",
+   "syncedAt": "2026-12-15T19:01:07.584Z",
    "error": null,
    "skus": [
     {
@@ -6636,7 +6617,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-15T18:01:14.401Z",
+   "syncedAt": "2026-12-15T19:01:08.765Z",
    "error": null,
    "skus": [
     {
