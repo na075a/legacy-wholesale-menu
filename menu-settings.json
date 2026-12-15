@@ -138,9 +138,13 @@
     "MB-DUAL-CK-TT-CA",
     "MB-DUAL-SP-LJ-CA",
     "HH-IF-3.5G-GO-H-SAMPLE",
-    "D-F-3.5-WR@102826-7",
     "D-F-3.5-BAZ@022626-5",
-    "D-F-3.5-GMOZ@052226-3"
+    "D-F-3.5-GMOZ@052226-3",
+    "D-FM-14-BO",
+    "D-FM-14-GMOZ",
+    "D-FM-14-MK",
+    "D-FM-14-MZ",
+    "D-FM-14-RF"
   ],
   "new": [
     "SG-PYABMB-FLWR-28G-MYLR-8CT",
