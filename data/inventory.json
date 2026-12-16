@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T21:01:04.831Z",
+ "generatedAt": "2026-12-16T21:10:23.832Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-16T21:01:05.523Z",
+   "syncedAt": "2026-12-16T21:10:24.467Z",
    "error": null,
    "skus": [
     {
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 477,
+     "availableUnits": 467,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 477,
+       "availableUnits": 467,
        "incomingUnits": 0
       }
      ]
@@ -146,9 +146,16 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 3570,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "MCRB-111126-BLC",
+       "thc": 87.51,
+       "availableUnits": 3570,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "MB-AIO-BBK-CA-BP",
@@ -355,13 +362,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 697,
+     "availableUnits": 687,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 697,
+       "availableUnits": 687,
        "incomingUnits": 0
       }
      ]
@@ -636,13 +643,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 981,
+     "availableUnits": 971,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090326-HB",
        "thc": 79.03,
-       "availableUnits": 981,
+       "availableUnits": 971,
        "incomingUnits": 0
       }
      ]
@@ -779,13 +786,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1270,
+     "availableUnits": 1260,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-082126-RP",
        "thc": 86.1,
-       "availableUnits": 1270,
+       "availableUnits": 1260,
        "incomingUnits": 0
       }
      ]
@@ -925,7 +932,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-16T21:01:06.506Z",
+   "syncedAt": "2026-12-16T21:10:25.423Z",
    "error": null,
    "skus": [
     {
@@ -1067,9 +1074,15 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 992,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098893",
+       "thc": 26,
+       "availableUnits": 960,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "1A406030003C3AE000098866",
        "thc": 29,
@@ -1833,9 +1846,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 24,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010770",
+       "thc": 26,
+       "availableUnits": 24,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-GEL-FLWR-1G-MYLR-10CT",
@@ -2488,13 +2508,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 880,
+     "availableUnits": 1104,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098859",
        "thc": 27,
-       "availableUnits": 880,
+       "availableUnits": 1104,
        "incomingUnits": 0
       }
      ]
@@ -5582,7 +5602,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-16T21:01:07.181Z",
+   "syncedAt": "2026-12-16T21:10:26.140Z",
    "error": null,
    "skus": [
     {
@@ -6552,7 +6572,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-16T21:01:08.353Z",
+   "syncedAt": "2026-12-16T21:10:27.339Z",
    "error": null,
    "skus": [
     {
