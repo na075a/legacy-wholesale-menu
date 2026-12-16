@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T05:01:05.446Z",
+ "generatedAt": "2026-12-16T06:01:05.059Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-16T05:01:05.735Z",
+   "syncedAt": "2026-12-16T06:01:05.668Z",
    "error": null,
    "skus": [
     {
@@ -277,13 +277,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1297,
+     "availableUnits": 1307,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 1297,
+       "availableUnits": 1307,
        "incomingUnits": 0
       }
      ]
@@ -925,7 +925,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-16T05:01:06.846Z",
+   "syncedAt": "2026-12-16T06:01:06.708Z",
    "error": null,
    "skus": [
     {
@@ -2804,9 +2804,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101478",
+       "thc": 29,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-RBWKSH-FLWR-14G-MYLR-SB34-8CT",
@@ -5599,7 +5606,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-16T05:01:07.717Z",
+   "syncedAt": "2026-12-16T06:01:07.377Z",
    "error": null,
    "skus": [
     {
@@ -6576,7 +6583,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-16T05:01:08.897Z",
+   "syncedAt": "2026-12-16T06:01:08.544Z",
    "error": null,
    "skus": [
     {
@@ -6738,13 +6745,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 414,
+     "availableUnits": 382,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-19",
        "thc": 34.97,
-       "availableUnits": 414,
+       "availableUnits": 382,
        "incomingUnits": 0
       }
      ]
