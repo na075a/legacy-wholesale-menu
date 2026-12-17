@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T17:01:11.407Z",
+ "generatedAt": "2026-12-17T18:01:05.399Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-17T17:01:11.573Z",
+   "syncedAt": "2026-12-17T18:01:05.939Z",
    "error": null,
    "skus": [
     {
@@ -932,7 +932,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-17T17:01:12.738Z",
+   "syncedAt": "2026-12-17T18:01:06.985Z",
    "error": null,
    "skus": [
     {
@@ -5554,7 +5554,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-17T17:01:13.650Z",
+   "syncedAt": "2026-12-17T18:01:07.704Z",
    "error": null,
    "skus": [
     {
@@ -6404,23 +6404,6 @@
      ]
     },
     {
-     "skuCode": "HH-BPR-7G-14PK-BS-H",
-     "name": "Heady Heads | Baby Pre-Rolls | 7g / 14pk | Blue Sherbert | Hybrid",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "7g per pack - 14x0.5g Joints (Hybrid)",
-     "productLine": "Baby Pre-Rolls - 7g/ 14pk",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 10,
-     "listPrice": 23,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "HH-SPR-1G-SR-I",
      "name": "Heady Heads | Single Pre-Roll | 1g | Super Runtz | Indica",
      "category": "SINGLE",
@@ -6524,7 +6507,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-17T17:01:14.825Z",
+   "syncedAt": "2026-12-17T18:01:08.883Z",
    "error": null,
    "skus": [
     {
