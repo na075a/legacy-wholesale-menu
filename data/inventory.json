@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T00:01:09.800Z",
+ "generatedAt": "2026-12-17T01:01:04.540Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-17T00:01:10.159Z",
+   "syncedAt": "2026-12-17T01:01:05.056Z",
    "error": null,
    "skus": [
     {
@@ -932,7 +932,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-17T00:01:11.268Z",
+   "syncedAt": "2026-12-17T01:01:06.090Z",
    "error": null,
    "skus": [
     {
@@ -1050,13 +1050,13 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 464,
+     "availableUnits": 448,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011056",
        "thc": 27,
-       "availableUnits": 464,
+       "availableUnits": 448,
        "incomingUnits": 0
       }
      ]
@@ -1145,13 +1145,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 240,
+     "availableUnits": 192,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 240,
+       "availableUnits": 192,
        "incomingUnits": 0
       }
      ]
@@ -1265,16 +1265,9 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 8,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011050",
-       "thc": 29,
-       "availableUnits": 8,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "GH-RV-FLWR-14G-MYLR-8CT",
@@ -2477,16 +2470,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098864",
-       "thc": 29,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "GH-PCKM-PR-0.35G-10PK-3.5G-16CT",
@@ -5595,7 +5581,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-17T00:01:12.074Z",
+   "syncedAt": "2026-12-17T01:01:06.832Z",
    "error": null,
    "skus": [
     {
@@ -6565,7 +6551,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-17T00:01:13.263Z",
+   "syncedAt": "2026-12-17T01:01:08.036Z",
    "error": null,
    "skus": [
     {
