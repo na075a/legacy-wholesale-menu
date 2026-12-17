@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T06:01:05.330Z",
+ "generatedAt": "2026-12-17T07:01:17.490Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-17T06:01:05.626Z",
+   "syncedAt": "2026-12-17T07:01:17.698Z",
    "error": null,
    "skus": [
     {
@@ -932,7 +932,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-17T06:01:06.733Z",
+   "syncedAt": "2026-12-17T07:01:18.840Z",
    "error": null,
    "skus": [
     {
@@ -1074,19 +1074,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 976,
+     "availableUnits": 960,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098893",
        "thc": 26,
        "availableUnits": 960,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000098866",
-       "thc": 29,
-       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1104,13 +1098,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 664,
+     "availableUnits": 648,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 664,
+       "availableUnits": 648,
        "incomingUnits": 0
       }
      ]
@@ -1145,13 +1139,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 176,
+     "availableUnits": 160,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 176,
+       "availableUnits": 160,
        "incomingUnits": 0
       }
      ]
@@ -1217,13 +1211,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 136,
+     "availableUnits": 128,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011032",
        "thc": 26,
-       "availableUnits": 136,
+       "availableUnits": 128,
        "incomingUnits": 0
       }
      ]
@@ -1282,13 +1276,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 448,
+     "availableUnits": 432,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 448,
+       "availableUnits": 432,
        "incomingUnits": 0
       }
      ]
@@ -1330,13 +1324,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 1000,
+     "availableUnits": 992,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
-       "availableUnits": 1000,
+       "availableUnits": 992,
        "incomingUnits": 0
       }
      ]
@@ -1883,16 +1877,9 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000101337",
-       "thc": 28,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-WR-PR-0.5G-14PK-7G-16CT",
@@ -1924,16 +1911,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098882",
-       "thc": 22,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-ILL-FLWR-28G-MYLR-8CT",
@@ -5560,7 +5540,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-17T06:01:07.602Z",
+   "syncedAt": "2026-12-17T07:01:19.762Z",
    "error": null,
    "skus": [
     {
@@ -6530,7 +6510,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-17T06:01:08.789Z",
+   "syncedAt": "2026-12-17T07:01:20.910Z",
    "error": null,
    "skus": [
     {
