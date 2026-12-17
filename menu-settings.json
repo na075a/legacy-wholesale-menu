@@ -130,7 +130,6 @@
     "D-F-3.5-ZT",
     "GH-NMBSNCK-FLWR-14G-MYLR-8CT",
     "D-F-3.5-BS",
-    "MB-AIO-BLC-CA",
     "HH-IF-3.5G-BN-H-SAMPLE",
     "D-F-1-GMOZ",
     "D-F-3.5-TS@020126-11",
@@ -144,7 +143,9 @@
     "D-FM-14-GMOZ",
     "D-FM-14-MK",
     "D-FM-14-MZ",
-    "D-FM-14-RF"
+    "D-FM-14-RF",
+    "MB-AIO-GDF-CA-BP",
+    "MB-AIO-MS-CA-BP"
   ],
   "new": [
     "SG-PYABMB-FLWR-28G-MYLR-8CT",
@@ -154,6 +155,7 @@
     "SG-KLJ-FLWR-28G-MYLR-8CT",
     "SG-DL-FLWR-28G-MYLR-8CT",
     "SG-KLJ-FLWR-7G-JAR-16CT",
-    "GH-GC-FLWR-14G-MYLR-8CT"
+    "GH-GC-FLWR-14G-MYLR-8CT",
+    "MB-AIO-BLC-CA"
   ]
 }
