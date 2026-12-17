@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T13:01:18.471Z",
+ "generatedAt": "2026-12-17T14:01:08.161Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-17T13:01:18.643Z",
+   "syncedAt": "2026-12-17T14:01:08.309Z",
    "error": null,
    "skus": [
     {
@@ -218,13 +218,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1677,
+     "availableUnits": 1707,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1677,
+       "availableUnits": 1707,
        "incomingUnits": 0
       }
      ]
@@ -932,7 +932,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-17T13:01:19.829Z",
+   "syncedAt": "2026-12-17T14:01:09.510Z",
    "error": null,
    "skus": [
     {
@@ -2933,9 +2933,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101318",
+       "thc": 29,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-SKNKZ-FLWR-14G-MYLR-8CT",
@@ -5547,7 +5554,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-17T13:01:20.722Z",
+   "syncedAt": "2026-12-17T14:01:10.414Z",
    "error": null,
    "skus": [
     {
@@ -6517,7 +6524,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-17T13:01:21.924Z",
+   "syncedAt": "2026-12-17T14:01:11.592Z",
    "error": null,
    "skus": [
     {
