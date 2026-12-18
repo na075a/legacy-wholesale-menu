@@ -156,6 +156,12 @@
     "SG-DL-FLWR-28G-MYLR-8CT",
     "SG-KLJ-FLWR-7G-JAR-16CT",
     "GH-GC-FLWR-14G-MYLR-8CT",
-    "MB-AIO-BLC-CA"
+    "MB-AIO-BLC-CA",
+    "HH-IF-3.5G-F2-I",
+    "HH-IF-3.5G-BO-I",
+    "HH-IF-3.5G-LBZ-H",
+    "HH-IF-3.5G-BZ-H",
+    "HH-IF-3.5G-BB-I",
+    "HH-3.5G-IF-F1-I"
   ]
 }
