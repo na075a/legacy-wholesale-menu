@@ -80,6 +80,7 @@
   .row:nth-child(even){background:#FCFBF8}
   .pname{font-weight:700;font-size:14.5px}
   .newTag{margin-left:8px;color:#7C3AED;font-weight:800;font-size:12px;letter-spacing:.5px;vertical-align:1px}
+  .coTag{margin-left:8px;color:#EA6A0C;font-weight:800;font-size:12px;letter-spacing:.5px;vertical-align:1px}
   .sub{color:var(--muted);font-size:12px;margin-top:2px}
   .pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600;
         background:#F3F1EC;color:#374151;justify-self:start}
@@ -242,7 +243,7 @@ function rowsHTML(skus){
   return skus.sort(byStrain).map(s => {
     const sub = [s._batch ? `Batch ${s._batch}` : s.skuCode, s.casePackSize ? `case of ${s.casePackSize}` : '', thcText(s)].filter(Boolean).join(' · ');
     return `<div class="row">
-      <div><div class="pname">${esc(s._display)}${listHas(SETTINGS.new, s) ? '<span class="newTag">NEW!</span>' : ''}</div><div class="sub">${esc(sub)}</div></div>
+      <div><div class="pname">${esc(s._display)}${listHas(SETTINGS.new, s) ? '<span class="newTag">NEW!</span>' : ''}${listHas(SETTINGS.closeout, s) ? '<span class="coTag">CLOSE OUT</span>' : ''}</div><div class="sub">${esc(sub)}</div></div>
       ${strainPill(s.strainType)}
       <div class="qty">${qtyText(s.availableUnits, s.incomingUnits)}</div>
       ${priceHTML(s)}

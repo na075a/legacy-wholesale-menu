@@ -54,7 +54,9 @@
   tr.changed td{background:#FFFBEA}
   tr.hidden-row td:not(:last-child){opacity:.45}
   .pname{font-weight:700}
-  .newTag{margin-left:7px;color:#7C3AED;font-weight:800;font-size:11.5px;letter-spacing:.4px} .sub{font-size:12px;color:var(--muted)}
+  .newTag{margin-left:7px;color:#7C3AED;font-weight:800;font-size:11.5px;letter-spacing:.4px}
+  .coTag{margin-left:7px;color:#EA6A0C;font-weight:800;font-size:11.5px;letter-spacing:.4px}
+  .coLabel{color:#EA6A0C;font-weight:700} .sub{font-size:12px;color:var(--muted)}
   td.sale input{width:96px;text-align:right}
   td.sale input.bad{border-color:var(--bad);color:var(--bad)}
   .off{font-size:12px;font-weight:700;color:var(--sale);min-width:52px;display:inline-block}
@@ -113,6 +115,7 @@
       <input type="search" id="search" placeholder="Search product or SKU…">
       <label><input type="checkbox" id="onlySale"> On sale only</label>
       <label><input type="checkbox" id="onlyNew"> NEW! only</label>
+      <label><input type="checkbox" id="onlyCo"> Close Out only</label>
       <label><input type="checkbox" id="showOut"> Include out of stock</label>
       <span class="whoami" id="whoami"></span>
       <button class="btn ghost small" id="signOut">Sign out</button>
@@ -142,8 +145,8 @@ const titleCase = s => String(s||'Other').replace(/_+/g,' ').toLowerCase().repla
 const STORE = 'legacyMenuAdminKey';
 
 let token = '', demo = false, sha = null;
-let INV = null, saved = { promos:{}, hide:[], new:[] }, draft = null;
-const filt = { brand:'all', q:'', onlySale:false, onlyNew:false, showOut:false };
+let INV = null, saved = { promos:{}, hide:[], new:[], closeout:[] }, draft = null;
+const filt = { brand:'all', q:'', onlySale:false, onlyNew:false, onlyCo:false, showOut:false };
 
 function storeGet(){ try { return localStorage.getItem(STORE) || sessionStorage.getItem(STORE) || ''; } catch { return ''; } }
 function storeSet(v, remember){ try { localStorage.removeItem(STORE); sessionStorage.removeItem(STORE); if (v) (remember ? localStorage : sessionStorage).setItem(STORE, v); } catch {} }
@@ -201,7 +204,7 @@ async function startDemo(){
 }
 
 function normalizeSettings(d){
-  return { ...d, promos: { ...(d.promos||{}) }, hide: [...(d.hide||[])], new: [...(d.new||[])] };
+  return { ...d, promos: { ...(d.promos||{}) }, hide: [...(d.hide||[])], new: [...(d.new||[])], closeout: [...(d.closeout||[])] };
 }
 
 function showEditor(){
@@ -241,7 +244,7 @@ function splitSku(code){
   const sku = findSku(code); if (!sku) return;
   const keys = (sku.batches || []).map(b => code + '@' + b.batchCode);
   if (code in draft.promos){ const v = draft.promos[code]; for (const k of keys) if (!(k in draft.promos)) draft.promos[k] = v; delete draft.promos[code]; }
-  for (const list of ['hide', 'new']) if (draft[list].includes(code)){
+  for (const list of ['hide', 'new', 'closeout']) if (draft[list].includes(code)){
     draft[list] = draft[list].filter(x => x !== code);
     for (const k of keys) if (!draft[list].includes(k)) draft[list].push(k);
   }
@@ -254,6 +257,7 @@ function rowsFor(brand){
     if (!filt.showOut && !inStock && effPromo(s) == null) return false;
     if (filt.onlySale && effPromo(s) == null) return false;
     if (filt.onlyNew && !effIn(draft.new, s)) return false;
+    if (filt.onlyCo && !effIn(draft.closeout, s)) return false;
     if (filt.q){ const hay = (s._display + ' ' + s.name + ' ' + s.skuCode + ' ' + (s._batch||'') + ' ' + s._group).toLowerCase(); if (!filt.q.split(/\s+/).every(w => hay.includes(w))) return false; }
     return true;
   }).sort((a,b) => a._order - b._order || a._display.localeCompare(b._display) || batchSortKey(a._batch).localeCompare(batchSortKey(b._batch)));
@@ -269,16 +273,17 @@ function render(){
     let body = '', lastCat = null;
     for (const s of rows){
       if (s._group !== lastCat){ lastCat = s._group; body += `<tr class="cat"><td colspan="7">${esc(s._group)}</td></tr>`; }
-      const sale = effPromo(s), hidden = effIn(draft.hide, s), isNew = effIn(draft.new, s);
+      const sale = effPromo(s), hidden = effIn(draft.hide, s), isNew = effIn(draft.new, s), isCo = effIn(draft.closeout, s);
       const changed = isChanged(s._key) || (!!s._batch && isChanged(s.skuCode));
       const bad = sale != null && s.listPrice != null && sale >= s.listPrice;
       body += `<tr data-sku="${esc(s._key)}" class="${changed?'changed':''} ${hidden?'hidden-row':''}">
-        <td><div class="pname">${esc(s._display)}<span class="newTag" ${isNew?'':'hidden'}>NEW!</span></div><div class="sub">${s._batch ? `<b>Batch ${esc(s._batch)}</b> · ` : ''}${esc(s.skuCode)}${s._batch && s._thc ? ' · THC ' + esc(+s._thc.toFixed(2)) + '%' : ''}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
+        <td><div class="pname">${esc(s._display)}<span class="newTag" ${isNew?'':'hidden'}>NEW!</span><span class="coTag" ${isCo?'':'hidden'}>CLOSE OUT</span></div><div class="sub">${s._batch ? `<b>Batch ${esc(s._batch)}</b> · ` : ''}${esc(s.skuCode)}${s._batch && s._thc ? ' · THC ' + esc(+s._thc.toFixed(2)) + '%' : ''}${s.strainType ? ' · ' + esc(s.strainType) : ''}</div></td>
         <td class="r">${(s.availableUnits||0).toLocaleString()}${s.incomingUnits ? `<div class="sub">+${s.incomingUnits.toLocaleString()} incoming</div>` : ''}</td>
         <td class="r">${money(s.listPrice)}</td>
         <td class="r sale"><input type="number" min="0" step="0.01" inputmode="decimal" class="${bad?'bad':''}" value="${sale ?? ''}" placeholder="—" aria-label="Sale price for ${esc(s._display)}"></td>
         <td><span class="off">${pctOff(s.listPrice, sale)}</span></td>
-        <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="newBox" ${isNew?'checked':''}> NEW!</label></td>
+        <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="newBox" ${isNew?'checked':''}> NEW!</label>
+          <label class="sub coLabel" style="display:flex;gap:5px;align-items:center;justify-content:flex-end;margin-top:4px;white-space:nowrap"><input type="checkbox" class="coBox" ${isCo?'checked':''}> Close Out</label></td>
         <td class="r"><label class="sub" style="display:inline-flex;gap:5px;align-items:center"><input type="checkbox" class="hideBox" ${hidden?'checked':''}> Hide</label></td>
       </tr>`;
     }
@@ -299,12 +304,12 @@ function changeCount(){
   // Counts rows (products, or batches) whose sale price, NEW! or Hide differs from what's saved
   let n = 0;
   for (const brand of BRANDS) for (const sku of (INV.brands?.[brand.id]?.skus || [])) for (const r of expand(sku, brand)){
-    if (effPromoIn(saved, r) !== effPromoIn(draft, r) || effIn(saved.hide, r) !== effIn(draft.hide, r) || effIn(saved.new, r) !== effIn(draft.new, r)) n++;
+    if (effPromoIn(saved, r) !== effPromoIn(draft, r) || effIn(saved.hide, r) !== effIn(draft.hide, r) || effIn(saved.new, r) !== effIn(draft.new, r) || effIn(saved.closeout, r) !== effIn(draft.closeout, r)) n++;
   }
   return n;
 }
 function isChanged(code){
-  return draft.promos[code] !== saved.promos[code] || draft.hide.includes(code) !== saved.hide.includes(code) || draft.new.includes(code) !== saved.new.includes(code);
+  return draft.promos[code] !== saved.promos[code] || draft.hide.includes(code) !== saved.hide.includes(code) || draft.new.includes(code) !== saved.new.includes(code) || draft.closeout.includes(code) !== saved.closeout.includes(code);
 }
 function updateBar(){
   const n = changeCount();
@@ -345,6 +350,14 @@ document.addEventListener('change', e => {
     tr.classList.toggle('changed', isChanged(code));
     updateBar();
   }
+  if (tr && e.target.classList.contains('coBox')){
+    const code = tr.dataset.sku;
+    if (code.includes('@')) splitSku(code.split('@')[0]);
+    draft.closeout = draft.closeout.filter(x => x !== code); if (e.target.checked) draft.closeout.push(code);
+    tr.querySelector('.coTag').hidden = !e.target.checked;
+    tr.classList.toggle('changed', isChanged(code));
+    updateBar();
+  }
 });
 document.addEventListener('click', e => {
   const sec = e.target.closest('section.brand'); if (!sec) return;
@@ -368,7 +381,7 @@ $('#saveBtn').addEventListener('click', async () => {
   try {
     const latest = await readSettings();
     if (latest.sha !== sha) throw Object.assign(new Error('changed'), { status:409 });
-    const out = { _how_to_use: saved._how_to_use || 'Edited from the admin page. promos = sale prices by SKU code; hide = SKU codes hidden from the menu; new = SKU codes marked NEW!.', ...draft };
+    const out = { _how_to_use: saved._how_to_use || 'Edited from the admin page. promos = sale prices by SKU code; hide = SKU codes hidden from the menu; new = SKU codes marked NEW!; closeout = SKU codes marked CLOSE OUT.', ...draft };
     const res = await gh(`/repos/${REPO.owner}/${REPO.name}/contents/${FILE}`, { method:'PUT', headers:{ 'Content-Type':'application/json' },
       body: JSON.stringify({ message:`Menu prices updated from admin page (${n} change${n===1?'':'s'})`, content: b64encode(JSON.stringify(out, null, 2) + '\n'), sha, branch: REPO.branch }) });
     sha = res.content.sha; saved = normalizeSettings(out); draft = normalizeSettings(out);
@@ -387,6 +400,7 @@ $('#brandFilter').addEventListener('change', e => { filt.brand = e.target.value;
 let t; $('#search').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { filt.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
 $('#onlySale').addEventListener('change', e => { filt.onlySale = e.target.checked; render(); });
 $('#onlyNew').addEventListener('change', e => { filt.onlyNew = e.target.checked; render(); });
+$('#onlyCo').addEventListener('change', e => { filt.onlyCo = e.target.checked; render(); });
 $('#showOut').addEventListener('change', e => { filt.showOut = e.target.checked; render(); });
 $('#connectBtn').addEventListener('click', () => { const v = $('#tokenInput').value; if (v.trim()) connect(v, $('#remember').checked); });
 $('#tokenInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#connectBtn').click(); });
