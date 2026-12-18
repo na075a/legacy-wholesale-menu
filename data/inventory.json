@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T17:01:10.605Z",
+ "generatedAt": "2026-12-18T18:01:11.104Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-18T17:01:10.993Z",
+   "syncedAt": "2026-12-18T18:01:11.406Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-18T17:01:12.090Z",
+   "syncedAt": "2026-12-18T18:01:12.529Z",
    "error": null,
    "skus": [
     {
@@ -1139,13 +1139,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 128,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 128,
+       "availableUnits": 96,
        "incomingUnits": 0
       }
      ]
@@ -1853,13 +1853,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 144,
+     "availableUnits": 112,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098889",
        "thc": 24,
-       "availableUnits": 144,
+       "availableUnits": 112,
        "incomingUnits": 0
       }
      ]
@@ -1986,13 +1986,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 432,
+     "availableUnits": 240,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010807",
        "thc": 26,
-       "availableUnits": 432,
+       "availableUnits": 240,
        "incomingUnits": 0
       }
      ]
@@ -5561,7 +5561,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-18T17:01:12.880Z",
+   "syncedAt": "2026-12-18T18:01:13.361Z",
    "error": null,
    "skus": [
     {
@@ -6555,7 +6555,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-18T17:01:14.093Z",
+   "syncedAt": "2026-12-18T18:01:14.546Z",
    "error": null,
    "skus": [
     {
