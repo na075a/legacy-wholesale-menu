@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T22:09:12.660Z",
+ "generatedAt": "2026-12-18T23:01:08.914Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-18T22:09:12.816Z",
+   "syncedAt": "2026-12-18T23:01:09.604Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-18T22:09:14.061Z",
+   "syncedAt": "2026-12-18T23:01:10.559Z",
    "error": null,
    "skus": [
     {
@@ -1163,19 +1163,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 576,
+     "availableUnits": 528,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
-       "availableUnits": 560,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030001CC2B000010867",
-       "thc": 28,
-       "availableUnits": 16,
+       "availableUnits": 528,
        "incomingUnits": 0
       }
      ]
@@ -1564,13 +1558,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 880,
+     "availableUnits": 864,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098899",
        "thc": 40,
-       "availableUnits": 880,
+       "availableUnits": 864,
        "incomingUnits": 0
       }
      ]
@@ -1670,13 +1664,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 592,
+     "availableUnits": 576,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098897",
        "thc": 28,
-       "availableUnits": 592,
+       "availableUnits": 576,
        "incomingUnits": 0
       }
      ]
@@ -2530,16 +2524,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000010862",
-       "thc": 28,
-       "availableUnits": 16,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "GH-PPJ-FLWR-3.5G-JAR-16CT",
@@ -5580,7 +5567,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-18T22:09:14.928Z",
+   "syncedAt": "2026-12-18T23:01:11.239Z",
    "error": null,
    "skus": [
     {
@@ -6574,7 +6561,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-18T22:09:16.119Z",
+   "syncedAt": "2026-12-18T23:01:12.452Z",
    "error": null,
    "skus": [
     {
