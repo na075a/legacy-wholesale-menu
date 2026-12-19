@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T15:01:10.380Z",
+ "generatedAt": "2026-12-19T16:01:09.154Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-19T15:01:10.911Z",
+   "syncedAt": "2026-12-19T16:01:09.542Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-19T15:01:11.929Z",
+   "syncedAt": "2026-12-19T16:01:10.571Z",
    "error": null,
    "skus": [
     {
@@ -1558,13 +1558,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 848,
+     "availableUnits": 864,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098899",
        "thc": 40,
-       "availableUnits": 848,
+       "availableUnits": 864,
        "incomingUnits": 0
       }
      ]
@@ -1582,9 +1582,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 48,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098876",
+       "thc": 40,
+       "availableUnits": 48,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-BB-FLWR-7G-JAR-16CT",
@@ -5560,7 +5567,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-19T15:01:12.670Z",
+   "syncedAt": "2026-12-19T16:01:11.423Z",
    "error": null,
    "skus": [
     {
@@ -6554,7 +6561,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-19T15:01:13.855Z",
+   "syncedAt": "2026-12-19T16:01:12.599Z",
    "error": null,
    "skus": [
     {
