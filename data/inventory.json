@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T05:01:10.548Z",
+ "generatedAt": "2026-12-19T06:01:10.237Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-19T05:01:11.253Z",
+   "syncedAt": "2026-12-19T06:01:10.941Z",
    "error": null,
    "skus": [
     {
@@ -284,13 +284,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1047,
+     "availableUnits": 1037,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 1047,
+       "availableUnits": 1037,
        "incomingUnits": 0
       }
      ]
@@ -869,13 +869,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1170,
+     "availableUnits": 1160,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 1170,
+       "availableUnits": 1160,
        "incomingUnits": 0
       }
      ]
@@ -893,13 +893,13 @@
      "listPrice": 10,
      "active": true,
      "isSample": false,
-     "availableUnits": 15,
+     "availableUnits": 5,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRC-013026-BBS",
        "thc": 88.45,
-       "availableUnits": 15,
+       "availableUnits": 5,
        "incomingUnits": 0
       }
      ]
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-19T05:01:12.189Z",
+   "syncedAt": "2026-12-19T06:01:11.886Z",
    "error": null,
    "skus": [
     {
@@ -1068,7 +1068,7 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 1008,
+     "availableUnits": 976,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1080,7 +1080,7 @@
       {
        "batchCode": "1A406030003C3AE000098866",
        "thc": 29,
-       "availableUnits": 48,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1139,13 +1139,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 16,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098892",
        "thc": 25,
-       "availableUnits": 32,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1163,19 +1163,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 528,
+     "availableUnits": 512,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
        "availableUnits": 512,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030001CC2B000010867",
-       "thc": 28,
-       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1670,13 +1664,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 560,
+     "availableUnits": 544,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098897",
        "thc": 28,
-       "availableUnits": 560,
+       "availableUnits": 544,
        "incomingUnits": 0
       }
      ]
@@ -2482,13 +2476,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 128,
+     "availableUnits": 112,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098872",
        "thc": 27,
-       "availableUnits": 128,
+       "availableUnits": 112,
        "incomingUnits": 0
       }
      ]
@@ -5566,7 +5560,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-19T05:01:12.878Z",
+   "syncedAt": "2026-12-19T06:01:12.549Z",
    "error": null,
    "skus": [
     {
@@ -6560,7 +6554,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-19T05:01:14.045Z",
+   "syncedAt": "2026-12-19T06:01:13.732Z",
    "error": null,
    "skus": [
     {
