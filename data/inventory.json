@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T13:01:06.184Z",
+ "generatedAt": "2026-12-21T14:01:14.494Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-21T13:01:06.855Z",
+   "syncedAt": "2026-12-21T14:01:15.124Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-21T13:01:07.837Z",
+   "syncedAt": "2026-12-21T14:01:16.156Z",
    "error": null,
    "skus": [
     {
@@ -5567,7 +5567,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-21T13:01:08.511Z",
+   "syncedAt": "2026-12-21T14:01:16.832Z",
    "error": null,
    "skus": [
     {
@@ -6561,7 +6561,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-21T13:01:09.698Z",
+   "syncedAt": "2026-12-21T14:01:18.008Z",
    "error": null,
    "skus": [
     {
@@ -7541,13 +7541,19 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 14,
+     "availableUnits": 46,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-8",
        "thc": 35.49,
        "availableUnits": 14,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "102826-8",
+       "thc": 36.25,
+       "availableUnits": 32,
        "incomingUnits": 0
       }
      ]
@@ -7727,19 +7733,13 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 125,
+     "availableUnits": 109,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-18",
        "thc": 35.24,
        "availableUnits": 109,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "100926-4",
-       "thc": 32.38,
-       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -7757,7 +7757,7 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 77,
+     "availableUnits": 93,
      "incomingUnits": 0,
      "batches": [
       {
@@ -7769,7 +7769,7 @@
       {
        "batchCode": "102826-4",
        "thc": 36.57,
-       "availableUnits": 5,
+       "availableUnits": 21,
        "incomingUnits": 0
       }
      ]
