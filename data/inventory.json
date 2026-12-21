@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T07:01:19.571Z",
+ "generatedAt": "2026-12-21T08:01:12.036Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-21T07:01:20.101Z",
+   "syncedAt": "2026-12-21T08:01:12.417Z",
    "error": null,
    "skus": [
     {
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 77,
+     "availableUnits": 57,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 77,
+       "availableUnits": 57,
        "incomingUnits": 0
       }
      ]
@@ -140,13 +140,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 3240,
+     "availableUnits": 3230,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BLC",
        "thc": 87.51,
-       "availableUnits": 3240,
+       "availableUnits": 3230,
        "incomingUnits": 0
       }
      ]
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-21T07:01:21.148Z",
+   "syncedAt": "2026-12-21T08:01:13.453Z",
    "error": null,
    "skus": [
     {
@@ -966,7 +966,7 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 656,
+     "availableUnits": 624,
      "incomingUnits": 0,
      "batches": [
       {
@@ -978,7 +978,7 @@
       {
        "batchCode": "1A406030001CC2B000011012",
        "thc": 29,
-       "availableUnits": 96,
+       "availableUnits": 64,
        "incomingUnits": 0
       }
      ]
@@ -1365,13 +1365,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 208,
+     "availableUnits": 200,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011024",
        "thc": 26,
-       "availableUnits": 208,
+       "availableUnits": 200,
        "incomingUnits": 0
       }
      ]
@@ -5567,7 +5567,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-21T07:01:21.884Z",
+   "syncedAt": "2026-12-21T08:01:14.307Z",
    "error": null,
    "skus": [
     {
@@ -6561,7 +6561,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-21T07:01:23.070Z",
+   "syncedAt": "2026-12-21T08:01:15.488Z",
    "error": null,
    "skus": [
     {
