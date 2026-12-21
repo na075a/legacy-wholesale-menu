@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T16:01:20.269Z",
+ "generatedAt": "2026-12-21T17:01:26.759Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-21T16:01:20.783Z",
+   "syncedAt": "2026-12-21T17:01:26.980Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-21T16:01:21.859Z",
+   "syncedAt": "2026-12-21T17:01:28.114Z",
    "error": null,
    "skus": [
     {
@@ -5574,7 +5574,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-21T16:01:22.578Z",
+   "syncedAt": "2026-12-21T17:01:29.002Z",
    "error": null,
    "skus": [
     {
@@ -6376,23 +6376,6 @@
      ]
     },
     {
-     "skuCode": "HH-SPR-1G-F1-I",
-     "name": "Heady Heads | Single Pre-Roll | 1g | Formula 1 | Indica",
-     "category": "SINGLE",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "1g Pre-Roll",
-     "productLine": "Single Pre-Roll - 1g",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 25,
-     "listPrice": 4.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "HH-SPR-1G-HR-H",
      "name": "Heady Heads | Single Pre-Roll | 1g | Heady Runtz | Hybrid",
      "category": "SINGLE",
@@ -6463,23 +6446,6 @@
        "incomingUnits": 0
       }
      ]
-    },
-    {
-     "skuCode": "HH-SPR-1G-SR-I",
-     "name": "Heady Heads | Single Pre-Roll | 1g | Super Runtz | Indica",
-     "category": "SINGLE",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "1g Pre-Roll",
-     "productLine": "Single Pre-Roll - 1g",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 100,
-     "listPrice": 4.5,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
     },
     {
      "skuCode": "HH-IF-3.5G-BO-I-SAMPLE",
@@ -6568,7 +6534,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-21T16:01:23.765Z",
+   "syncedAt": "2026-12-21T17:01:30.193Z",
    "error": null,
    "skus": [
     {
