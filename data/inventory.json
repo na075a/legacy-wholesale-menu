@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T15:42:33.996Z",
+ "generatedAt": "2026-12-21T16:01:20.269Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-21T15:42:34.584Z",
+   "syncedAt": "2026-12-21T16:01:20.783Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-21T15:42:35.576Z",
+   "syncedAt": "2026-12-21T16:01:21.859Z",
    "error": null,
    "skus": [
     {
@@ -3555,9 +3555,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101174",
+       "thc": 26,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-BD-FLWR-1G-MYLR-SB34",
@@ -5567,7 +5574,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-21T15:42:36.296Z",
+   "syncedAt": "2026-12-21T16:01:22.578Z",
    "error": null,
    "skus": [
     {
@@ -6561,7 +6568,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-21T15:42:37.481Z",
+   "syncedAt": "2026-12-21T16:01:23.765Z",
    "error": null,
    "skus": [
     {
