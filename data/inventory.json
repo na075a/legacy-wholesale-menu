@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T17:01:26.759Z",
+ "generatedAt": "2026-12-21T18:01:08.805Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-21T17:01:26.980Z",
+   "syncedAt": "2026-12-21T18:01:09.536Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-21T17:01:28.114Z",
+   "syncedAt": "2026-12-21T18:01:10.445Z",
    "error": null,
    "skus": [
     {
@@ -1068,19 +1068,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 976,
+     "availableUnits": 944,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098893",
        "thc": 26,
-       "availableUnits": 960,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000098866",
-       "thc": 29,
-       "availableUnits": 16,
+       "availableUnits": 944,
        "incomingUnits": 0
       }
      ]
@@ -1098,13 +1092,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 608,
+     "availableUnits": 600,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 608,
+       "availableUnits": 600,
        "incomingUnits": 0
       }
      ]
@@ -1187,13 +1181,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 112,
+     "availableUnits": 104,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011054",
        "thc": 27,
-       "availableUnits": 112,
+       "availableUnits": 104,
        "incomingUnits": 0
       }
      ]
@@ -1558,13 +1552,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 752,
+     "availableUnits": 704,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098899",
        "thc": 40,
-       "availableUnits": 752,
+       "availableUnits": 704,
        "incomingUnits": 0
       }
      ]
@@ -1582,16 +1576,9 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 48,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098876",
-       "thc": 40,
-       "availableUnits": 48,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-BB-FLWR-7G-JAR-16CT",
@@ -1784,13 +1771,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 512,
+     "availableUnits": 480,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098881",
        "thc": 24,
-       "availableUnits": 512,
+       "availableUnits": 480,
        "incomingUnits": 0
       }
      ]
@@ -5574,7 +5561,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-21T17:01:29.002Z",
+   "syncedAt": "2026-12-21T18:01:11.122Z",
    "error": null,
    "skus": [
     {
@@ -6534,7 +6521,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-21T17:01:30.193Z",
+   "syncedAt": "2026-12-21T18:01:12.312Z",
    "error": null,
    "skus": [
     {
@@ -6550,16 +6537,9 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 64,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "100926-3",
-       "thc": 24.63,
-       "availableUnits": 64,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-F-3.5-L&G",
@@ -7932,16 +7912,9 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "102826-1",
-       "thc": 34.82,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-FM-14-SF",
@@ -9297,9 +9270,16 @@
      "listPrice": 27.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 15,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "11326-2",
+       "thc": 31,
+       "availableUnits": 15,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-7-PS",
