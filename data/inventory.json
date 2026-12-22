@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T17:01:17.465Z",
+ "generatedAt": "2026-12-22T18:01:13.706Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-22T17:01:17.864Z",
+   "syncedAt": "2026-12-22T18:01:14.837Z",
    "error": null,
    "skus": [
     {
@@ -939,7 +939,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-22T17:01:18.976Z",
+   "syncedAt": "2026-12-22T18:01:15.572Z",
    "error": null,
    "skus": [
     {
@@ -1302,13 +1302,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 504,
+     "availableUnits": 488,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 504,
+       "availableUnits": 488,
        "incomingUnits": 0
       }
      ]
@@ -1831,13 +1831,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 496,
+     "availableUnits": 480,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098897",
        "thc": 28,
-       "availableUnits": 496,
+       "availableUnits": 480,
        "incomingUnits": 0
       }
      ]
@@ -5635,7 +5635,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-22T17:01:19.729Z",
+   "syncedAt": "2026-12-22T18:01:16.030Z",
    "error": null,
    "skus": [
     {
@@ -6595,7 +6595,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-22T17:01:20.912Z",
+   "syncedAt": "2026-12-22T18:01:17.323Z",
    "error": null,
    "skus": [
     {
