@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T01:01:07.468Z",
+ "generatedAt": "2026-12-22T02:01:11.589Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-22T01:01:08.202Z",
+   "syncedAt": "2026-12-22T02:01:12.249Z",
    "error": null,
    "skus": [
     {
@@ -20,13 +20,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1020,
+     "availableUnits": 990,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-120226-LPC",
        "thc": 83.33,
-       "availableUnits": 1020,
+       "availableUnits": 990,
        "incomingUnits": 0
       }
      ]
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 827,
+     "availableUnits": 807,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBS",
        "thc": 88.72,
-       "availableUnits": 827,
+       "availableUnits": 807,
        "incomingUnits": 0
       }
      ]
@@ -68,13 +68,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 17,
+     "availableUnits": 7,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-WMM",
        "thc": 83.1,
-       "availableUnits": 17,
+       "availableUnits": 7,
        "incomingUnits": 0
       }
      ]
@@ -92,13 +92,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1897,
+     "availableUnits": 1907,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-POG",
        "thc": 87.93,
-       "availableUnits": 1897,
+       "availableUnits": 1907,
        "incomingUnits": 0
       }
      ]
@@ -116,13 +116,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1267,
+     "availableUnits": 1277,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1267,
+       "availableUnits": 1277,
        "incomingUnits": 0
       }
      ]
@@ -140,13 +140,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 3190,
+     "availableUnits": 3170,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BLC",
        "thc": 87.51,
-       "availableUnits": 3190,
+       "availableUnits": 3170,
        "incomingUnits": 0
       }
      ]
@@ -164,13 +164,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 2027,
+     "availableUnits": 2037,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBK",
        "thc": 87.01,
-       "availableUnits": 2027,
+       "availableUnits": 2037,
        "incomingUnits": 0
       }
      ]
@@ -212,13 +212,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1417,
+     "availableUnits": 1407,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1417,
+       "availableUnits": 1407,
        "incomingUnits": 0
       }
      ]
@@ -236,13 +236,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 827,
+     "availableUnits": 847,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PP",
        "thc": 87.06,
-       "availableUnits": 827,
+       "availableUnits": 847,
        "incomingUnits": 0
       }
      ]
@@ -260,13 +260,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 817,
+     "availableUnits": 827,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-PL",
        "thc": 90.07,
-       "availableUnits": 817,
+       "availableUnits": 827,
        "incomingUnits": 0
       }
      ]
@@ -308,13 +308,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 707,
+     "availableUnits": 727,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-HC",
        "thc": 84.93,
-       "availableUnits": 707,
+       "availableUnits": 727,
        "incomingUnits": 0
       }
      ]
@@ -332,13 +332,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1357,
+     "availableUnits": 1367,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-WR",
        "thc": 84.4,
-       "availableUnits": 1357,
+       "availableUnits": 1367,
        "incomingUnits": 0
       }
      ]
@@ -356,13 +356,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 477,
+     "availableUnits": 457,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-BH",
        "thc": 86.96,
-       "availableUnits": 477,
+       "availableUnits": 457,
        "incomingUnits": 0
       }
      ]
@@ -380,13 +380,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 77,
+     "availableUnits": 67,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-100126-PD",
        "thc": 86.15,
-       "availableUnits": 77,
+       "availableUnits": 67,
        "incomingUnits": 0
       }
      ]
@@ -926,9 +926,26 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-22T01:01:09.157Z",
+   "syncedAt": "2026-12-22T02:01:13.225Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "SG-TRPCH-PR-0.5G-14PK-7G-16CT",
+     "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cherry 14pk 7g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "unit",
+     "productLine": "14PK",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 18,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
     {
      "skuCode": "SG-PYABMB-FLWR-7G-JAR-16CT",
      "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Papaya Bomb (16ct)",
@@ -1200,13 +1217,13 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 96,
+     "availableUnits": 88,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011063",
        "thc": 28,
-       "availableUnits": 96,
+       "availableUnits": 88,
        "incomingUnits": 0
       }
      ]
@@ -1684,9 +1701,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011021",
+       "thc": 26,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-GMO-FLWR-1G-MYLR-10CT",
@@ -1906,13 +1930,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 368,
+     "availableUnits": 352,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098881",
        "thc": 24,
-       "availableUnits": 368,
+       "availableUnits": 352,
        "incomingUnits": 0
       }
      ]
@@ -5604,7 +5628,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-22T01:01:09.807Z",
+   "syncedAt": "2026-12-22T02:01:13.898Z",
    "error": null,
    "skus": [
     {
@@ -6564,7 +6588,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-22T01:01:10.990Z",
+   "syncedAt": "2026-12-22T02:01:15.150Z",
    "error": null,
    "skus": [
     {
