@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T00:01:10.875Z",
+ "generatedAt": "2026-12-24T00:28:39.103Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-24T00:01:11.402Z",
+   "syncedAt": "2026-12-24T00:28:39.393Z",
    "error": null,
    "skus": [
     {
@@ -116,13 +116,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1227,
+     "availableUnits": 1217,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-PE",
        "thc": 88.8,
-       "availableUnits": 1227,
+       "availableUnits": 1217,
        "incomingUnits": 0
       }
      ]
@@ -212,13 +212,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1367,
+     "availableUnits": 1357,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1367,
+       "availableUnits": 1357,
        "incomingUnits": 0
       }
      ]
@@ -284,13 +284,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 917,
+     "availableUnits": 907,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 917,
+       "availableUnits": 907,
        "incomingUnits": 0
       }
      ]
@@ -940,7 +940,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-24T00:01:12.440Z",
+   "syncedAt": "2026-12-24T00:28:40.510Z",
    "error": null,
    "skus": [
     {
@@ -5711,7 +5711,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-24T00:01:13.196Z",
+   "syncedAt": "2026-12-24T00:28:41.376Z",
    "error": null,
    "skus": [
     {
@@ -6671,7 +6671,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-24T00:01:14.356Z",
+   "syncedAt": "2026-12-24T00:28:42.542Z",
    "error": null,
    "skus": [
     {
