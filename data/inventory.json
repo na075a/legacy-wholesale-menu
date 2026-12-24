@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T18:01:11.289Z",
+ "generatedAt": "2026-12-24T19:01:09.314Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-24T18:01:11.656Z",
+   "syncedAt": "2026-12-24T19:01:09.677Z",
    "error": null,
    "skus": [
     {
@@ -940,7 +940,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-24T18:01:12.775Z",
+   "syncedAt": "2026-12-24T19:01:10.762Z",
    "error": null,
    "skus": [
     {
@@ -1237,13 +1237,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 220,
+     "availableUnits": 180,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098898",
        "thc": 44,
-       "availableUnits": 220,
+       "availableUnits": 180,
        "incomingUnits": 0
       }
      ]
@@ -1261,13 +1261,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 800,
+     "availableUnits": 752,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011024",
        "thc": 26,
-       "availableUnits": 800,
+       "availableUnits": 752,
        "incomingUnits": 0
       }
      ]
@@ -1879,13 +1879,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 688,
+     "availableUnits": 656,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098897",
        "thc": 28,
-       "availableUnits": 688,
+       "availableUnits": 656,
        "incomingUnits": 0
       }
      ]
@@ -1992,16 +1992,9 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098881",
-       "thc": 24,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-AMRTMNT-PR-0.5G-14PK-7G-16CT",
@@ -5697,7 +5690,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-24T18:01:13.550Z",
+   "syncedAt": "2026-12-24T19:01:11.590Z",
    "error": null,
    "skus": [
     {
@@ -6657,7 +6650,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-24T18:01:14.728Z",
+   "syncedAt": "2026-12-24T19:01:12.766Z",
    "error": null,
    "skus": [
     {
