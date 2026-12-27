@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27T21:01:09.765Z",
+ "generatedAt": "2026-12-27T22:01:11.368Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-27T21:01:10.479Z",
+   "syncedAt": "2026-12-27T22:01:11.815Z",
    "error": null,
    "skus": [
     {
@@ -933,7 +933,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-27T21:01:11.415Z",
+   "syncedAt": "2026-12-27T22:01:12.844Z",
    "error": null,
    "skus": [
     {
@@ -1317,13 +1317,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 328,
+     "availableUnits": 128,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 328,
+       "availableUnits": 128,
        "incomingUnits": 0
       }
      ]
@@ -1474,13 +1474,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 240,
+     "availableUnits": 88,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 240,
+       "availableUnits": 88,
        "incomingUnits": 0
       }
      ]
@@ -1563,16 +1563,9 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011024",
-       "thc": 26,
-       "availableUnits": 32,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "GH-PM-FLWR-3.5G-JAR-16CT",
@@ -5643,7 +5636,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-27T21:01:12.097Z",
+   "syncedAt": "2026-12-27T22:01:13.652Z",
    "error": null,
    "skus": [
     {
@@ -6603,7 +6596,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-27T21:01:13.274Z",
+   "syncedAt": "2026-12-27T22:01:14.843Z",
    "error": null,
    "skus": [
     {
