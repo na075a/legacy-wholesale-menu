@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T19:01:09.040Z",
+ "generatedAt": "2026-12-28T19:12:38.030Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:01:09.442Z",
+   "syncedAt": "2026-12-28T19:12:38.432Z",
    "error": null,
    "skus": [
     {
@@ -933,9 +933,103 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:01:10.506Z",
+   "syncedAt": "2026-12-28T19:12:39.482Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "GH-BD-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Blue Dream (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-BD-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Sativa Blue Dream (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica GMO Garlic Cookies (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 568,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010988",
+       "thc": 30,
+       "availableUnits": 280,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030001CC2B000010983",
+       "thc": 28.5,
+       "availableUnits": 288,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-HB-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Hybrid Hash Burger (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 576,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011062",
+       "thc": 29,
+       "availableUnits": 360,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030001CC2B000010813",
+       "thc": 28,
+       "availableUnits": 216,
+       "incomingUnits": 0
+      }
+     ]
+    },
     {
      "skuCode": "SG-TRPCH-PR-0.5G-14PK-7G-16CT",
      "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cherry 14pk 7g (16ct)",
@@ -1157,36 +1251,6 @@
        "batchCode": "1A406030001CC2B000011062",
        "thc": 29,
        "availableUnits": 576,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-HB-FLWR-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Hybrid Hash Burger (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 576,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011062",
-       "thc": 29,
-       "availableUnits": 360,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030001CC2B000010813",
-       "thc": 28,
-       "availableUnits": 216,
        "incomingUnits": 0
       }
      ]
@@ -1611,36 +1675,6 @@
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
        "availableUnits": 48,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica GMO Garlic Cookies (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 568,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000010988",
-       "thc": 30,
-       "availableUnits": 280,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030001CC2B000010983",
-       "thc": 28.5,
-       "availableUnits": 288,
        "incomingUnits": 0
       }
      ]
@@ -5615,7 +5649,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:01:11.314Z",
+   "syncedAt": "2026-12-28T19:12:40.289Z",
    "error": null,
    "skus": [
     {
@@ -6575,7 +6609,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:01:12.531Z",
+   "syncedAt": "2026-12-28T19:12:41.489Z",
    "error": null,
    "skus": [
     {
