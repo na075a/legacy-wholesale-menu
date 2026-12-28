@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T19:12:38.030Z",
+ "generatedAt": "2026-12-28T20:01:12.634Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:12:38.432Z",
+   "syncedAt": "2026-12-28T20:01:12.988Z",
    "error": null,
    "skus": [
     {
@@ -44,13 +44,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 627,
+     "availableUnits": 617,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-111126-BBS",
        "thc": 88.72,
-       "availableUnits": 627,
+       "availableUnits": 617,
        "incomingUnits": 0
       }
      ]
@@ -284,13 +284,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 787,
+     "availableUnits": 687,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-MB",
        "thc": 89.79,
-       "availableUnits": 787,
+       "availableUnits": 687,
        "incomingUnits": 0
       }
      ]
@@ -933,9 +933,417 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:12:39.482Z",
+   "syncedAt": "2026-12-28T20:01:14.038Z",
    "error": null,
    "skus": [
+    {
+     "skuCode": "SG-PYAP-FLWR-28G-MYLR",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Hybrid Papaya Punch (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-JLYC-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Jelly Cake (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "28G",
+     "productLine": "28G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-BP-FLWR-7G-JAR",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Hybrid Banana Punch (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-BP-FLWR-28G-MYLR",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Hybrid Banana Punch (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "28G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-KOG-FLWR-7G-JAR",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Hybrid Kap OG (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-MM-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Hybrid Modified Mints (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "28G",
+     "productLine": "28G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-MM-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Hybrid Modified Mints (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-BB-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Blueberry Bars (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "28G",
+     "productLine": "28G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-BB-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Blueberry Bars (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-DR-FLWR-7G-JAR",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Double Runtz (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-JLYC-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Jelly Cake (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-MM-INF-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun Sungrown Diamond Infused Flower 7g Hybrid Modified Mints (16ct)",
+     "category": "OTHER",
+     "inventoryClass": "FLOWER",
+     "unit": "INF7G",
+     "productLine": "INF7G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 18,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-KLJ-INF-FLWR-7G-JAR",
+     "name": "Coastal Sun Sungrown Diamond Infused Flower 7g Sativa Key Lime Jack (16ct)",
+     "category": "OTHER",
+     "inventoryClass": "FLOWER",
+     "unit": "INF7G",
+     "productLine": "INF7G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 18,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-GMO-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica GMO Garlic Cookies (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 610,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011025",
+       "thc": 29,
+       "availableUnits": 608,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000100290",
+       "thc": 30,
+       "availableUnits": 2,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-HB-FLWR-3.5G-JAR-16CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Hybrid Hash Burger (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "3.5G",
+     "productLine": "3.5G",
+     "strainType": "Hybrid",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 576,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011062",
+       "thc": 29,
+       "availableUnits": 576,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-IND-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Indigo (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-OAS-FLWR-28G-MYLR-8CT",
+     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Oasis (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "28G",
+     "productLine": "28G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 44.85,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-OAS-FLWR-7G-JAR-16CT",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Oasis (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "7G",
+     "productLine": "7G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 64,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011056",
+       "thc": 27,
+       "availableUnits": 64,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "GH-PM-FLWR-14G-MYLR-8CT",
+     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Pack Mule (8ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "14G",
+     "productLine": "14G",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 8,
+     "listPrice": 31.2,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 48,
+     "incomingUnits": 0,
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011013",
+       "thc": 28,
+       "availableUnits": 48,
+       "incomingUnits": 0
+      }
+     ]
+    },
+    {
+     "skuCode": "SG-STRWMAC-PR-0.5G-14PK-7G-16CT",
+     "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Indica Strawnana Mac 14pk 7g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "14PK",
+     "productLine": "14PK",
+     "strainType": "Indica",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 18,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "SG-BH-FLWR-7G-JAR",
+     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Sativa Bob Hope (16ct)",
+     "category": "WHOLE_FLOWER",
+     "inventoryClass": "FLOWER",
+     "unit": "unit",
+     "productLine": "7G",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 14.95,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
+    {
+     "skuCode": "GH-NMBSNCK-PR-0.35G-10PK-3.5G-16CT",
+     "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Sativa Nimbus Snacks 10pk 3.5g (16ct)",
+     "category": "PACK",
+     "inventoryClass": "PRE_ROLL",
+     "unit": "10PK",
+     "productLine": "10PK",
+     "strainType": "Sativa",
+     "strainName": "",
+     "casePackSize": 16,
+     "listPrice": 9.6,
+     "active": true,
+     "isSample": false,
+     "availableUnits": 0,
+     "incomingUnits": 0,
+     "batches": []
+    },
     {
      "skuCode": "GH-BD-FLWR-3.5G-JAR-16CT",
      "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Blue Dream (16ct)",
@@ -1142,43 +1550,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 688,
+     "availableUnits": 640,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 688,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-GMO-FLWR-3.5G-JAR-16CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Indica GMO Garlic Cookies (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 610,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011025",
-       "thc": 29,
-       "availableUnits": 608,
-       "incomingUnits": 0
-      },
-      {
-       "batchCode": "1A406030003C3AE000100290",
-       "thc": 30,
-       "availableUnits": 2,
+       "availableUnits": 640,
        "incomingUnits": 0
       }
      ]
@@ -1232,30 +1610,6 @@
      ]
     },
     {
-     "skuCode": "GH-HB-FLWR-3.5G-JAR-16CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Hybrid Hash Burger (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "3.5G",
-     "productLine": "3.5G",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 576,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011062",
-       "thc": 29,
-       "availableUnits": 576,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
      "skuCode": "GH-SL-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Sativa Sugar Lux 2pk 1.5g (20ct)",
      "category": "INFUSED_PRE_ROLLS",
@@ -1268,13 +1622,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 40,
+     "availableUnits": 20,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098898",
        "thc": 44,
-       "availableUnits": 40,
+       "availableUnits": 20,
        "incomingUnits": 0
       }
      ]
@@ -1292,13 +1646,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 608,
+     "availableUnits": 592,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011024",
        "thc": 26,
-       "availableUnits": 608,
+       "availableUnits": 592,
        "incomingUnits": 0
       }
      ]
@@ -1321,30 +1675,6 @@
      "batches": []
     },
     {
-     "skuCode": "SG-OAS-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Oasis (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "7G",
-     "productLine": "7G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 14.95,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 80,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011056",
-       "thc": 27,
-       "availableUnits": 80,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
      "skuCode": "GH-GMO-PR-0.35G-10PK-3.5G-16CT",
      "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Indica GMO Garlic Cookies 10pk 3.5g (16ct)",
      "category": "PACK",
@@ -1357,13 +1687,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 336,
+     "availableUnits": 320,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098893",
        "thc": 26,
-       "availableUnits": 336,
+       "availableUnits": 320,
        "incomingUnits": 0
       }
      ]
@@ -1439,13 +1769,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 464,
+     "availableUnits": 432,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
-       "availableUnits": 464,
+       "availableUnits": 432,
        "incomingUnits": 0
       }
      ]
@@ -1480,13 +1810,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 312,
+     "availableUnits": 304,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011032",
        "thc": 26,
-       "availableUnits": 312,
+       "availableUnits": 304,
        "incomingUnits": 0
       }
      ]
@@ -1586,33 +1916,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 704,
+     "availableUnits": 696,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
-       "availableUnits": 704,
+       "availableUnits": 696,
        "incomingUnits": 0
       }
      ]
-    },
-    {
-     "skuCode": "SG-OAS-FLWR-28G-MYLR-8CT",
-     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Oasis (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "28G",
-     "productLine": "28G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 44.85,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
     },
     {
      "skuCode": "GH-BNJ-14G-MYLR-8CT",
@@ -1651,30 +1964,6 @@
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
        "availableUnits": 64,
-       "incomingUnits": 0
-      }
-     ]
-    },
-    {
-     "skuCode": "GH-PM-FLWR-14G-MYLR-8CT",
-     "name": "Coastal Sun OCal Greenhouse Flower 14g Mylar Indica Pack Mule (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "14G",
-     "productLine": "14G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 31.2,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 48,
-     "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030001CC2B000011013",
-       "thc": 28,
-       "availableUnits": 48,
        "incomingUnits": 0
       }
      ]
@@ -1813,23 +2102,6 @@
      "batches": []
     },
     {
-     "skuCode": "SG-BB-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Blueberry Bars (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "7G",
-     "productLine": "7G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 14.95,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "SG-TRPCHRY-PR-0.5G-14PK-7G-16CT",
      "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Sativa Tropicana Cherry 7g 14pk",
      "category": "PACK",
@@ -1871,23 +2143,6 @@
      ]
     },
     {
-     "skuCode": "SG-BB-FLWR-28G-MYLR-8CT",
-     "name": "Coastal Sun OCal Sungrown Flower 28g Mylar Indica Blueberry Bars (8ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "28G",
-     "productLine": "28G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 8,
-     "listPrice": 44.85,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "GH-CPK-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Cake Pop Kush 2pk 1.5g (20ct)",
      "category": "INFUSED_PRE_ROLLS",
@@ -1924,13 +2179,13 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 120,
+     "availableUnits": 100,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098891",
        "thc": 42,
-       "availableUnits": 120,
+       "availableUnits": 100,
        "incomingUnits": 0
       }
      ]
@@ -2071,9 +2326,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000101337",
+       "thc": 28,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-WR-PR-0.5G-14PK-7G-16CT",
@@ -2761,23 +3023,6 @@
      "strainName": "",
      "casePackSize": 16,
      "listPrice": 14.95,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "GH-NMBSNCK-PR-0.35G-10PK-3.5G-16CT",
-     "name": "Coastal Sun OCal Greenhouse Pre-roll 0.35g Sativa Nimbus Snacks 10pk 3.5g (16ct)",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "10PK",
-     "productLine": "10PK",
-     "strainType": "Sativa",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 9.6,
      "active": true,
      "isSample": false,
      "availableUnits": 0,
@@ -4261,23 +4506,6 @@
      "batches": []
     },
     {
-     "skuCode": "SG-MM-INF-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun Sungrown Diamond Infused Flower 7g Hybrid Modified Mints (16ct)",
-     "category": "OTHER",
-     "inventoryClass": "FLOWER",
-     "unit": "INF7G",
-     "productLine": "INF7G",
-     "strainType": "Hybrid",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 18,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "GH-RK-INF-PR-0.75G-2PK-1.5G",
      "name": "Coastal Sun Greenhouse Infused Pre-roll 0.75g Indica Rainbow Kush 2pk 1.5g (20ct)",
      "category": "INFUSED_PRE_ROLLS",
@@ -5050,23 +5278,6 @@
      "batches": []
     },
     {
-     "skuCode": "SG-STRWMAC-PR-0.5G-14PK-7G-16CT",
-     "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Indica Strawnana Mac 7g 14pk (16ct)",
-     "category": "PACK",
-     "inventoryClass": "PRE_ROLL",
-     "unit": "14PK",
-     "productLine": "14PK",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 18,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "SG-AOG-PR-0.5G-14PK-7G-16CT",
      "name": "Coastal Sun OCal Sungrown Pre-roll 0.5g Hybrid Alcatraz OG 7g 14pk (16ct)",
      "category": "PACK",
@@ -5441,23 +5652,6 @@
      "batches": []
     },
     {
-     "skuCode": "SG-JLYC-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Indica Jelly Cake (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "7G",
-     "productLine": "7G",
-     "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 14.95,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
      "skuCode": "GH-BNJ-FLWR-3.5G-JAR-16CT-SB34",
      "name": "Coastal Sun OCal Greenhouse Flower 3.5g Jar Sativa Banjo SB34 (16ct)",
      "category": "WHOLE_FLOWER",
@@ -5533,23 +5727,6 @@
      "unit": "7G",
      "productLine": "7G",
      "strainType": "Indica",
-     "strainName": "",
-     "casePackSize": 16,
-     "listPrice": 14.95,
-     "active": true,
-     "isSample": false,
-     "availableUnits": 0,
-     "incomingUnits": 0,
-     "batches": []
-    },
-    {
-     "skuCode": "SG-MM-FLWR-7G-JAR-16CT",
-     "name": "Coastal Sun OCal Sungrown Flower 7g Jar Hybrid Modified Mints (16ct)",
-     "category": "WHOLE_FLOWER",
-     "inventoryClass": "FLOWER",
-     "unit": "7G",
-     "productLine": "7G",
-     "strainType": "Hybrid",
      "strainName": "",
      "casePackSize": 16,
      "listPrice": 14.95,
@@ -5649,7 +5826,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:12:40.289Z",
+   "syncedAt": "2026-12-28T20:01:14.903Z",
    "error": null,
    "skus": [
     {
@@ -6609,7 +6786,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-28T19:12:41.489Z",
+   "syncedAt": "2026-12-28T20:01:16.108Z",
    "error": null,
    "skus": [
     {
