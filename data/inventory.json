@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T01:01:07.226Z",
+ "generatedAt": "2026-12-29T02:01:08.685Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-29T01:01:07.721Z",
+   "syncedAt": "2026-12-29T02:01:09.362Z",
    "error": null,
    "skus": [
     {
@@ -933,7 +933,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-29T01:01:08.776Z",
+   "syncedAt": "2026-12-29T02:01:10.389Z",
    "error": null,
    "skus": [
     {
@@ -2257,13 +2257,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 40,
+     "availableUnits": 30,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010990",
        "thc": 28,
-       "availableUnits": 40,
+       "availableUnits": 30,
        "incomingUnits": 0
       }
      ]
@@ -4044,16 +4044,9 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 10,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "1A406030003C3AE000098857",
-       "thc": 40,
-       "availableUnits": 10,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "SG-OREOZ-PR-0.5G-14PK-7G-SB34",
@@ -5784,7 +5777,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-29T01:01:09.526Z",
+   "syncedAt": "2026-12-29T02:01:11.002Z",
    "error": null,
    "skus": [
     {
@@ -6744,7 +6737,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-29T01:01:10.703Z",
+   "syncedAt": "2026-12-29T02:01:12.190Z",
    "error": null,
    "skus": [
     {
