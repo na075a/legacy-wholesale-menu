@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T21:01:09.773Z",
+ "generatedAt": "2026-12-29T21:18:02.131Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:01:10.449Z",
+   "syncedAt": "2026-12-29T21:18:02.893Z",
    "error": null,
    "skus": [
     {
@@ -551,13 +551,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 1075,
+     "availableUnits": 1065,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-OGKB",
        "thc": 76.52,
-       "availableUnits": 1075,
+       "availableUnits": 1065,
        "incomingUnits": 0
       }
      ]
@@ -879,13 +879,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 920,
+     "availableUnits": 910,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-052926-WG",
        "thc": 91.33,
-       "availableUnits": 920,
+       "availableUnits": 910,
        "incomingUnits": 0
       }
      ]
@@ -919,7 +919,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:01:11.464Z",
+   "syncedAt": "2026-12-29T21:18:03.829Z",
    "error": null,
    "skus": [
     {
@@ -2816,9 +2816,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098872",
+       "thc": 27,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-STRWMAC-INF-FLWR-1G-JAR-10CT",
@@ -2918,9 +2925,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098879",
+       "thc": 45,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-GRPGS-FLWR-7G-JAR-16CT",
@@ -5763,7 +5777,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:01:12.098Z",
+   "syncedAt": "2026-12-29T21:18:04.517Z",
    "error": null,
    "skus": [
     {
@@ -6723,7 +6737,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:01:13.263Z",
+   "syncedAt": "2026-12-29T21:18:05.642Z",
    "error": null,
    "skus": [
     {
@@ -6793,13 +6807,13 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 452,
+     "availableUnits": 420,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "121126-12",
        "thc": 34.34,
-       "availableUnits": 448,
+       "availableUnits": 416,
        "incomingUnits": 0
       },
       {
