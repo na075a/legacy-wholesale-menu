@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T15:01:11.752Z",
+ "generatedAt": "2026-12-29T16:01:12.058Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-29T15:01:12.380Z",
+   "syncedAt": "2026-12-29T16:01:12.598Z",
    "error": null,
    "skus": [
     {
@@ -926,7 +926,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-29T15:01:13.438Z",
+   "syncedAt": "2026-12-29T16:01:13.634Z",
    "error": null,
    "skus": [
     {
@@ -5763,7 +5763,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-29T15:01:14.069Z",
+   "syncedAt": "2026-12-29T16:01:14.354Z",
    "error": null,
    "skus": [
     {
@@ -6723,7 +6723,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-29T15:01:15.250Z",
+   "syncedAt": "2026-12-29T16:01:15.535Z",
    "error": null,
    "skus": [
     {
@@ -6739,9 +6739,15 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 16,
+     "availableUnits": 528,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "121126-13",
+       "thc": 30.86,
+       "availableUnits": 512,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "100926-3",
        "thc": 24.63,
@@ -6763,9 +6769,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 512,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "121126-11",
+       "thc": 29.64,
+       "availableUnits": 512,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-TS",
@@ -6810,9 +6823,15 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 22,
+     "availableUnits": 534,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "121126-16",
+       "thc": 34.69,
+       "availableUnits": 512,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "100926-4",
        "thc": 32.38,
@@ -6882,9 +6901,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 1280,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "121126-3",
+       "thc": 33.86,
+       "availableUnits": 1280,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-WR",
@@ -6899,9 +6925,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 640,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-6",
+       "thc": 31.53,
+       "availableUnits": 640,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-WCG",
@@ -6916,9 +6949,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 640,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-5",
+       "thc": 31.96,
+       "availableUnits": 640,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-BS",
@@ -6933,9 +6973,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 640,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-13",
+       "thc": 30.46,
+       "availableUnits": 640,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-ZT",
@@ -6950,9 +6997,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 640,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-12",
+       "thc": 32.83,
+       "availableUnits": 640,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-F-3.5-US",
@@ -6967,9 +7021,16 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 640,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "111226-11",
+       "thc": 31.26,
+       "availableUnits": 640,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "D-FM-14-RH",
