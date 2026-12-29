@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T21:18:02.131Z",
+ "generatedAt": "2026-12-29T22:01:12.174Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:18:02.893Z",
+   "syncedAt": "2026-12-29T22:01:12.443Z",
    "error": null,
    "skus": [
     {
@@ -919,7 +919,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:18:03.829Z",
+   "syncedAt": "2026-12-29T22:01:13.599Z",
    "error": null,
    "skus": [
     {
@@ -1333,9 +1333,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098877",
+       "thc": 26.5,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-BD-FLWR-3.5G-JAR-16CT",
@@ -1384,7 +1391,7 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 496,
+     "availableUnits": 488,
      "incomingUnits": 0,
      "batches": [
       {
@@ -1396,7 +1403,7 @@
       {
        "batchCode": "1A406030001CC2B000010983",
        "thc": 28.5,
-       "availableUnits": 216,
+       "availableUnits": 208,
        "incomingUnits": 0
       }
      ]
@@ -1659,13 +1666,19 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 208,
+     "availableUnits": 224,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098893",
        "thc": 26,
        "availableUnits": 208,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030003C3AE000098866",
+       "thc": 29,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -1683,13 +1696,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 56,
+     "availableUnits": 48,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 56,
+       "availableUnits": 48,
        "incomingUnits": 0
       }
      ]
@@ -1840,13 +1853,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 24,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011033",
        "thc": 27,
-       "availableUnits": 32,
+       "availableUnits": 24,
        "incomingUnits": 0
       }
      ]
@@ -1888,13 +1901,19 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 648,
+     "availableUnits": 664,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011057",
        "thc": 27,
        "availableUnits": 648,
+       "incomingUnits": 0
+      },
+      {
+       "batchCode": "1A406030001CC2B000010875",
+       "thc": 29,
+       "availableUnits": 16,
        "incomingUnits": 0
       }
      ]
@@ -2267,13 +2286,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 112,
+     "availableUnits": 96,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098889",
        "thc": 24,
-       "availableUnits": 112,
+       "availableUnits": 96,
        "incomingUnits": 0
       }
      ]
@@ -2492,9 +2511,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 8,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000010866",
+       "thc": 28,
+       "availableUnits": 8,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-GF-INF-PR-0.75G-2PK-1.5G-20CT",
@@ -2792,13 +2818,13 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 480,
+     "availableUnits": 496,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098859",
        "thc": 27,
-       "availableUnits": 480,
+       "availableUnits": 496,
        "incomingUnits": 0
       }
      ]
@@ -3347,9 +3373,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 16,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098861",
+       "thc": 27,
+       "availableUnits": 16,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CP-FLWR-3.5G-JAR-16CT",
@@ -5777,7 +5810,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:18:04.517Z",
+   "syncedAt": "2026-12-29T22:01:14.439Z",
    "error": null,
    "skus": [
     {
@@ -6737,7 +6770,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-29T21:18:05.642Z",
+   "syncedAt": "2026-12-29T22:01:15.650Z",
    "error": null,
    "skus": [
     {
@@ -7391,13 +7424,13 @@
      "listPrice": 50,
      "active": true,
      "isSample": false,
-     "availableUnits": 189,
+     "availableUnits": 173,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "111226-17",
        "thc": 31.25,
-       "availableUnits": 141,
+       "availableUnits": 125,
        "incomingUnits": 0
       },
       {
@@ -8422,16 +8455,9 @@
      "listPrice": 14.29,
      "active": true,
      "isSample": false,
-     "availableUnits": 4,
+     "availableUnits": 0,
      "incomingUnits": 0,
-     "batches": [
-      {
-       "batchCode": "101226-1",
-       "thc": 25.05,
-       "availableUnits": 4,
-       "incomingUnits": 0
-      }
-     ]
+     "batches": []
     },
     {
      "skuCode": "D-F-3.5-TV",
