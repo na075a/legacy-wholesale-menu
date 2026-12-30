@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T13:01:09.392Z",
+ "generatedAt": "2026-12-30T14:01:10.715Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-30T13:01:09.935Z",
+   "syncedAt": "2026-12-30T14:01:11.228Z",
    "error": null,
    "skus": [
     {
@@ -898,7 +898,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-30T13:01:10.955Z",
+   "syncedAt": "2026-12-30T14:01:12.294Z",
    "error": null,
    "skus": [
     {
@@ -914,9 +914,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 256,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011133",
+       "thc": 27,
+       "availableUnits": 256,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-JLYC-FLWR-28G-MYLR-8CT",
@@ -1013,9 +1020,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 224,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011067",
+       "thc": 27,
+       "availableUnits": 224,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-MM-FLWR-7G-JAR-16CT",
@@ -1227,9 +1241,15 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 688,
+     "availableUnits": 832,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011102",
+       "thc": 28,
+       "availableUnits": 144,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "1A406030001CC2B000011062",
        "thc": 29,
@@ -1292,9 +1312,16 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 160,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011091",
+       "thc": 26,
+       "availableUnits": 160,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-PM-FLWR-14G-MYLR-8CT",
@@ -1333,9 +1360,16 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 336,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098887",
+       "thc": 24,
+       "availableUnits": 336,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-BH-FLWR-7G-JAR",
@@ -1415,9 +1449,16 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 320,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011096",
+       "thc": 26,
+       "availableUnits": 320,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-GMO-FLWR-14G-MYLR-8CT",
@@ -1432,9 +1473,15 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 480,
+     "availableUnits": 880,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011055",
+       "thc": 29,
+       "availableUnits": 400,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "1A406030001CC2B000010988",
        "thc": 30,
@@ -1468,13 +1515,19 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 552,
+     "availableUnits": 888,
      "incomingUnits": 0,
      "batches": [
       {
+       "batchCode": "1A406030001CC2B000011102",
+       "thc": 28,
+       "availableUnits": 96,
+       "incomingUnits": 0
+      },
+      {
        "batchCode": "1A406030001CC2B000011062",
        "thc": 29,
-       "availableUnits": 352,
+       "availableUnits": 592,
        "incomingUnits": 0
       },
       {
@@ -1552,9 +1605,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 400,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098894",
+       "thc": 25,
+       "availableUnits": 400,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-KLJ-FLWR-7G-JAR-16CT",
@@ -1764,13 +1824,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 32,
+     "availableUnits": 168,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011049",
        "thc": 30,
-       "availableUnits": 32,
+       "availableUnits": 168,
        "incomingUnits": 0
       }
      ]
@@ -1805,9 +1865,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 1200,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098892",
+       "thc": 25,
+       "availableUnits": 1200,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-CK-FLWR-3.5G-JAR-16CT",
@@ -2095,13 +2162,13 @@
      "listPrice": 0.01,
      "active": true,
      "isSample": false,
-     "availableUnits": 100,
+     "availableUnits": 400,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000010988",
        "thc": 30,
-       "availableUnits": 100,
+       "availableUnits": 400,
        "incomingUnits": 0
       }
      ]
@@ -2590,9 +2657,16 @@
      "listPrice": 7.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 200,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030003C3AE000098880",
+       "thc": 41,
+       "availableUnits": 200,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-TRPCHRY-FLWR-28G-MYLR-8CT",
@@ -5837,7 +5911,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-30T13:01:11.703Z",
+   "syncedAt": "2026-12-30T14:01:13.010Z",
    "error": null,
    "skus": [
     {
@@ -6790,7 +6864,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-30T13:01:12.885Z",
+   "syncedAt": "2026-12-30T14:01:14.195Z",
    "error": null,
    "skus": [
     {
