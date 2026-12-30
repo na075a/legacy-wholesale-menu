@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T06:01:10.181Z",
+ "generatedAt": "2026-12-30T07:01:10.675Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-30T06:01:10.706Z",
+   "syncedAt": "2026-12-30T07:01:11.187Z",
    "error": null,
    "skus": [
     {
@@ -503,13 +503,13 @@
      "listPrice": 18.5,
      "active": true,
      "isSample": false,
-     "availableUnits": 717,
+     "availableUnits": 937,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MBL-090126-IG",
        "thc": 73.76,
-       "availableUnits": 717,
+       "availableUnits": 937,
        "incomingUnits": 0
       }
      ]
@@ -898,7 +898,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-30T06:01:11.752Z",
+   "syncedAt": "2026-12-30T07:01:12.275Z",
    "error": null,
    "skus": [
     {
@@ -1084,9 +1084,16 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 352,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011093",
+       "thc": 26,
+       "availableUnits": 352,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-MM-INF-FLWR-7G-JAR-16CT",
@@ -1421,13 +1428,13 @@
      "listPrice": 18,
      "active": true,
      "isSample": false,
-     "availableUnits": 544,
+     "availableUnits": 880,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030003C3AE000098896",
        "thc": 24,
-       "availableUnits": 544,
+       "availableUnits": 880,
        "incomingUnits": 0
       }
      ]
@@ -1537,9 +1544,16 @@
      "listPrice": 9.6,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 496,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011049",
+       "thc": 30,
+       "availableUnits": 496,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-HCH-FLWR-3.5G-JAR-16CT",
@@ -5726,7 +5740,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-30T06:01:12.482Z",
+   "syncedAt": "2026-12-30T07:01:12.988Z",
    "error": null,
    "skus": [
     {
@@ -6679,7 +6693,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-30T06:01:13.669Z",
+   "syncedAt": "2026-12-30T07:01:14.161Z",
    "error": null,
    "skus": [
     {
