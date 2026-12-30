@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T14:01:10.715Z",
+ "generatedAt": "2026-12-30T15:01:11.079Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-30T14:01:11.228Z",
+   "syncedAt": "2026-12-30T15:01:11.413Z",
    "error": null,
    "skus": [
     {
@@ -898,7 +898,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-30T14:01:12.294Z",
+   "syncedAt": "2026-12-30T15:01:12.515Z",
    "error": null,
    "skus": [
     {
@@ -962,9 +962,16 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 496,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011138",
+       "thc": 27,
+       "availableUnits": 496,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-BP-FLWR-28G-MYLR",
@@ -979,9 +986,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 280,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011138",
+       "thc": 27,
+       "availableUnits": 280,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-KOG-FLWR-7G-JAR",
@@ -1092,9 +1106,16 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 768,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011132",
+       "thc": 27,
+       "availableUnits": 768,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-DR-FLWR-7G-JAR",
@@ -1295,9 +1316,16 @@
      "listPrice": 44.85,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 272,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011091",
+       "thc": 26,
+       "availableUnits": 272,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "SG-OAS-FLWR-7G-JAR-16CT",
@@ -1336,9 +1364,15 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 24,
+     "availableUnits": 264,
      "incomingUnits": 0,
      "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011130",
+       "thc": 29,
+       "availableUnits": 240,
+       "incomingUnits": 0
+      },
       {
        "batchCode": "1A406030001CC2B000011013",
        "thc": 28,
@@ -1384,9 +1418,16 @@
      "listPrice": 14.95,
      "active": true,
      "isSample": false,
-     "availableUnits": 0,
+     "availableUnits": 48,
      "incomingUnits": 0,
-     "batches": []
+     "batches": [
+      {
+       "batchCode": "1A406030001CC2B000011139",
+       "thc": 27,
+       "availableUnits": 48,
+       "incomingUnits": 0
+      }
+     ]
     },
     {
      "skuCode": "GH-NMBSNCK-PR-0.35G-10PK-3.5G-16CT",
@@ -1930,13 +1971,13 @@
      "listPrice": 31.2,
      "active": true,
      "isSample": false,
-     "availableUnits": 280,
+     "availableUnits": 408,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "1A406030001CC2B000011032",
        "thc": 26,
-       "availableUnits": 280,
+       "availableUnits": 408,
        "incomingUnits": 0
       }
      ]
@@ -5911,7 +5952,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-30T14:01:13.010Z",
+   "syncedAt": "2026-12-30T15:01:13.343Z",
    "error": null,
    "skus": [
     {
@@ -6864,7 +6905,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-30T14:01:14.195Z",
+   "syncedAt": "2026-12-30T15:01:14.563Z",
    "error": null,
    "skus": [
     {
