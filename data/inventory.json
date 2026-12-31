@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T01:01:06.575Z",
+ "generatedAt": "2026-12-31T01:07:06.437Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:01:07.345Z",
+   "syncedAt": "2026-12-31T01:07:06.739Z",
    "error": null,
    "skus": [
     {
@@ -205,13 +205,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 1107,
+     "availableUnits": 1087,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-SF",
        "thc": 87.25,
-       "availableUnits": 1107,
+       "availableUnits": 1087,
        "incomingUnits": 0
       }
      ]
@@ -325,13 +325,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 877,
+     "availableUnits": 857,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-110526-WR",
        "thc": 84.4,
-       "availableUnits": 877,
+       "availableUnits": 857,
        "incomingUnits": 0
       }
      ]
@@ -891,7 +891,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:01:08.278Z",
+   "syncedAt": "2026-12-31T01:07:07.908Z",
    "error": null,
    "skus": [
     {
@@ -5927,7 +5927,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:01:08.901Z",
+   "syncedAt": "2026-12-31T01:07:08.693Z",
    "error": null,
    "skus": [
     {
@@ -6880,7 +6880,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:01:10.090Z",
+   "syncedAt": "2026-12-31T01:07:09.893Z",
    "error": null,
    "skus": [
     {
@@ -9060,13 +9060,13 @@
      "listPrice": 20,
      "active": true,
      "isSample": false,
-     "availableUnits": 44,
+     "availableUnits": 19,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "060926-5",
        "thc": 81.31,
-       "availableUnits": 44,
+       "availableUnits": 19,
        "incomingUnits": 0
       }
      ]
