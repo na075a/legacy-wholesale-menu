@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T01:07:06.437Z",
+ "generatedAt": "2026-12-31T02:01:13.162Z",
  "brands": {
   "microbar": {
    "name": "Micro Bar",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:07:06.739Z",
+   "syncedAt": "2026-12-31T02:01:13.344Z",
    "error": null,
    "skus": [
     {
@@ -20,13 +20,13 @@
      "listPrice": 15,
      "active": true,
      "isSample": false,
-     "availableUnits": 200,
+     "availableUnits": 180,
      "incomingUnits": 0,
      "batches": [
       {
        "batchCode": "MCRB-120226-LPC",
        "thc": 83.33,
-       "availableUnits": 200,
+       "availableUnits": 180,
        "incomingUnits": 0
       }
      ]
@@ -891,7 +891,7 @@
   "coastal-sun": {
    "name": "Coastal Sun",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:07:07.908Z",
+   "syncedAt": "2026-12-31T02:01:14.545Z",
    "error": null,
    "skus": [
     {
@@ -5927,7 +5927,7 @@
   "heady-heads": {
    "name": "Heady Heads",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:07:08.693Z",
+   "syncedAt": "2026-12-31T02:01:15.412Z",
    "error": null,
    "skus": [
     {
@@ -6880,7 +6880,7 @@
   "delighted": {
    "name": "Delighted",
    "status": "ok",
-   "syncedAt": "2026-12-31T01:07:09.893Z",
+   "syncedAt": "2026-12-31T02:01:16.598Z",
    "error": null,
    "skus": [
     {
